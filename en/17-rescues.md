@@ -33,6 +33,7 @@ So four friends can just do it, if they place themselves well and pull together.
 
 - **News:** where they have been and where they had to turn back ([16.21](16-a-raid-that-changes.md));
 - **A way:** the lorry no longer blocks the road;
+- **Hands:** a crew coming towards you may have cleared the trees already, or helps you to pull **[the author's idea]**;
 - **A hint** to a find ([15.13](15-finds-and-places.md));
 - **Help in return:** you meet them again two stages later, and now you are the one who is stuck;
 - **A page in the album** and the mark "Team spirit" ([14.9](14-rewards.md)).
@@ -41,7 +42,9 @@ So four friends can just do it, if they place themselves well and pull together.
 
 **17.13. Alone or together. [Proposal]** The raid knows how many cars started. A solo player meets jobs that one car can do. If they do meet a big truck, they can bring the news to the next village, and that counts too.
 
-**17.14. Try it without new code. [Proposal]** In Over the Hill, one of you drives the heaviest truck you have into deep mud, as far as it will go, and switches the engine off. The others have to get it out. Three questions for afterwards:
+**17.14. Try it without new code. [Proposal]** In Over the Hill, one of you drives the heaviest truck you have into deep mud, as far as it will go, and switches the engine off. The others have to get it out. The author doubts that light cars can move it at all. By the numbers of our test mod they can: on level ground, with the wheels turning freely, a truck of 8.8 t in wet deep mud needs about 20 kN, and every degree of slope adds 1.5. The winches there pull 32 to 44. But if its brakes are on, it needs more than twice as much.
+
+Then try it the other way round: in one of our drives the light cars stayed in the mud and the truck drove out. Three questions for afterwards:
 
 - How many winches did it take, and could you have done it with one?
 - Did everybody have something to do?

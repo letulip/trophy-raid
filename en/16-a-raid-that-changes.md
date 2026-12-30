@@ -43,40 +43,52 @@ A good route is a pleasure to drive, but after a few times you know every stone.
 
 **16.17. Build a raft and cross. [The author's idea]** When the water is too deep and the way round too long. Real crews did it, and the Range Rovers of the Darién Gap used their ladders as a deck ([7.13](07-recovery.md)).
 
-**16.18. What it takes. [Calculated]** A closed 200-litre barrel holds up about 180 kg. A car of 2.6 t with a deck of 300 kg needs at least 16 barrels just to stay afloat, a truck of 8.8 t about 50. So a light car can be ferried, and a truck has to wait for the water to go down. Unloading the car first really helps: every 180 kg is one barrel less.
+**16.18. What it takes. [Calculated]** A car of 2.6 t with a deck of 300 kg, just to stay afloat:
 
-**16.19. How it could work. [Open]** Materials lie on the bank: barrels, logs, an old pontoon. The cars cross one at a time, pulled by a winch from the other side. Somebody has to get there first. This needs proper water in our own game; we would not try it in the mod.
+| Raft of | One piece holds | Needed |
+|---|---|---|
+| Closed 200-litre barrels | about 180 kg | at least 16 |
+| Dry logs, 6 m long, 30 cm thick | about 240 kg | at least 13 |
+| Freshly cut pine | almost nothing | – |
+
+Fresh wood is full of water: in [one study](https://agris.fao.org/search/en/records/65dfe4a263b8185d9cafd632) of growing pines a cubic metre weighed 940 to 1020 kg, nearly as much as water. So dead, dry trees are what you look for. Unloading the car first really helps: every 180 kg is one barrel less.
+
+**16.19. How it could work. [Open]** Barrels and an old pontoon may lie on the bank. Or the crew cuts trees, ties them together and crosses on that **[the author's idea]**. A truck may not need a raft at all: it can simply ford. The army manual allows the M1078 [76 cm of water](https://trucks25tonv1-2.tpub.com/TM-9-2320-365-10/css/TM-9-2320-365-10_57.htm). The cars cross one at a time, pulled by a winch from the other side. Somebody has to get there first. This needs proper water in our own game; we would not try it in the mod.
 
 ## How you find out
 
-**16.20. Told at the start, or found out on the way? [Open]** The author is considering both: a briefing before the start, or "it is a raid, let them find out".
+**16.20. Every trip begins with some news. [Decided]** Before the start somebody tells you something: "They drove there not long ago, the road is fine", or "Somebody got stuck up there". The news is about a week old, so it promises nothing. Sometimes there is none at all.
 
-**16.21. Our suggestion: news grows old. [Proposal]** You get a briefing, but it is a few days old. It tells you what was, not what is. The closer the source, the more it is worth:
+**16.21. The closer the source, the more it is worth. [Proposal]** "The road is fine" was true last week. What is true today you find out on the way:
 
 | Source | What it tells | How far to trust it |
 |---|---|---|
-| Briefing at the start | "The bridge in the north was damaged" | Several days old |
+| Briefing at the start | "The bridge in the north was damaged" | About a week old |
 | People in a village | Rumours about the next stage | Yesterday |
 | A crew coming towards you | Where they had to turn back, and why | Today, but only up to that place |
 | The road itself | Fresh tracks that turn round, brown water, leaves on the ground | Now, if you notice |
 | The drone | What you see with your own eyes | Now, but only from above |
 
+Whether this depends on the mode is **[Open]**. In competition, for example, everybody could get the same news.
+
 ## The drone
 
 **16.22. We have one. [Decided]** It is the 21st century, and everybody takes a quadcopter along. You send it up and look at the road ahead. The author likes this in Over the Hill and wants to keep it.
 
-**16.23. What a real one can do. [Reference]** A small one, the [DJI Mini 4 Pro](https://www.dji.com/mini-4-pro/specs), weighs under 249 g and flies up to 34 minutes. Behind trees its signal reaches [about 0.5 to 3 km](https://www.dji.com/au/support/product/mini-4-pro). It is not waterproof: when it rains, it has to come down.
+**16.23. How it works in Over the Hill. [Reference: read from the game's settings]** It flies up to 200 m from the car. At the edge it meets an invisible dome: fly further away, and it comes down lower. At its normal speed it needs 20 seconds to the edge. The author likes the way it feels, so we take it as the basis.
 
-**16.24. The limits come from life. [Proposal]** Without limits, the drone would fly the whole stage first and leave nothing to discover. Real ones are enough:
+**16.24. We limit the distance, not the battery. [Decided]** A real small drone flies [about half an hour](https://www.dji.com/mini-4-pro/specs), but a flight in the game takes a minute, and the car charges it anyway. Counting minutes would add nothing. The distance does the work:
 
-- **Battery:** one or two flights, charged while driving. When you send it up is a decision.
-- **Trees:** in the forest the signal is short, and the road under the crowns is hidden.
-- **Rain and wind:** it stays in its box, just when you would need it most.
-- **Height:** it shows that there is water, but not how deep it is. It shows mud, but not whether it will hold you. For that somebody has to go and look.
+- **200 m is the next bend, not the whole stage.** At 8 to 10 km/h it is a little over a minute of driving.
+- **Trees hide the road.** In the forest you see crowns **[Proposal]**.
+- **Height hides depth.** You see that there is water, but not how deep it is; you see mud, but not whether it will hold you. For that somebody has to go and look **[Proposal]**.
+- **Rain keeps it in the box**, just when you would need it most. Real ones do not like water either **[Proposal]**.
 
-**16.25. A viewpoint is where you start it. [Proposal]** From an open hill it flies far; from the bottom of a forest valley it sees leaves. So viewpoints ([15.9](15-finds-and-places.md)) stay useful.
+How far exactly is **[Open]**: we do not know yet how big our maps will be. The 3 km that a real one can do would be too much.
 
-**16.26. A job for the navigator. [Proposal]** One flies, the other drives. Marks made from the drone appear on everybody's map. While someone repairs, someone else looks at the next hour ([5.4](05-game-modes.md)).
+**16.25. A viewpoint is where you start it. [Proposal]** The dome goes with the car. From an open hill it begins high and shows a whole valley; from the bottom of a forest it shows leaves. So viewpoints ([15.9](15-finds-and-places.md)) stay useful.
+
+**16.26. A job for the navigator. [Proposal]** One flies, the other drives. Marks made from the drone appear on everybody's map. While someone repairs, someone else looks at what lies ahead ([5.4](05-game-modes.md)).
 
 ## Random finds
 

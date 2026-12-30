@@ -57,8 +57,8 @@ These are the points where an opinion helps most. Answer any of them; you do not
 ## Surprises and rescues
 
 - **13.33.** The road you know is closed by trees. Is that a story or a nuisance?
-- **13.34.** Do you want to be told before the start what has happened, or find out yourself?
-- **13.35.** How far should the drone see? What would make it too strong?
+- **13.34.** Before the start you hear news that is a week old, and sometimes it is wrong. Is that part of the fun, or annoying?
+- **13.35.** In Over the Hill the drone flies up to 200 m from the car. Is that right for a raid, or should it be more or less?
 - **13.36.** How many surprises are too many for one evening?
 - **13.37.** Would you give your last spare half shaft to a stranger? What for?
 - **13.38.** Whom would you like to pull out: a small car, a bus, a tank?
