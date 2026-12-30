@@ -74,3 +74,5 @@ After the cut, the back is a place for modules: today a tray, tomorrow a closed 
 **2.15. Look first, then cut. [Proposal]** A final choice is only fair if you knew what you were choosing. The garage shows the finished car and its new numbers before the saw starts, and asks once more. The frame, the name and the raid history stay with the car.
 
 **2.16. Wheel discs are your handwriting. [Decided]** Discs are what people really change on their cars. There will be a set of them, so that two cars of the same kind never look the same.
+
+**2.17. People really do this. [Reference]** There was [a kit](https://www.fwi.co.uk/machinery/4x4s/690-conversion-kit-turns-land-rover-discoverys-into-pickup-trucks) to turn a Land Rover Discovery into a pickup: cut the floor and the roof, then close the cab with a new back wall. One owner of [a Mitsubishi Pajero](https://topwiretraveller.com/pajero-ute-conversion/) cut off the back half and used pieces of the old rear doors to finish the cab.
