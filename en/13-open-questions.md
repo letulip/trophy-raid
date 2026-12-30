@@ -1,0 +1,45 @@
+# 13. Open questions
+
+[← Back to contents](../README.md)
+
+These are the points where an opinion helps most. Answer any of them; you do not need to read everything first.
+
+## The car
+
+- **13.1.** Is choosing a cab and a rear module interesting to you, or would you rather pick a finished car?
+- **13.2.** How deep should building go: only the body, or also axles, engine, gearbox and suspension?
+- **13.3.** Should the engine and gearbox move between your cars?
+- **13.4.** Two frame classes, light and truck, or something in between as well?
+- **13.5.** Should light modules fit on a truck frame?
+
+## The garage
+
+- **13.6.** A new chassis for finishing a raid: is this enough of a reason to go on?
+- **13.7.** What do you do with an abandoned car you find: tow it, come back for it, or take parts off it?
+- **13.8.** In co-op, who gets the car you found: the finder, everybody, or the team?
+- **13.9.** Can you lose a car for good if you leave it behind?
+
+## The raid
+
+- **13.10.** 40 to 80 minutes per stage: too long, too short, right?
+- **13.11.** How many stages make a good raid?
+- **13.12.** Two kinds of camp, village and wild: does the difference make packing interesting?
+- **13.13.** What should an evacuation cost, besides driving the stage again?
+- **13.14.** Hand-made routes, or different every time?
+- **13.15.** Should weather change the road while you are in camp?
+- **13.16.** One car from start to finish: fair, or too strict?
+
+## Playing together
+
+- **13.17.** Which mode would you actually play: solo, team, everyone for themselves, team against team?
+- **13.18.** Points for hard sections, or simply time?
+- **13.19.** Equal cars in competition, or any?
+- **13.20.** What do you want to do while a friend repairs a car?
+
+## Hardness
+
+- **13.21.** Which breakdown would be a story for you, and which one would make you quit?
+- **13.22.** Fuel that burns five times faster than in life: fine, or fake?
+- **13.23.** Food and water: yes, only as weight, or not at all?
+- **13.24.** Real winches with half their pull on a full drum, and pulley blocks: interesting, or too much?
+- **13.25.** What else should be able to break: steering, springs, tyres, the frame?

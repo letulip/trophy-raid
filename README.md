@@ -1,0 +1,53 @@
+# Trophy Raid
+
+Design notes for an off-road expedition game: you build your own 4x4, load it, and take it from A to B over several days, alone or with friends.
+
+*Читать по-русски: [ru/README.md](ru/README.md)*
+
+**Status: ideas, open for discussion.** There is no game yet. Some of the rules are already being tried in a private mod for *Over the Hill* – see [What the mod already shows](en/11-what-the-mod-shows.md).
+
+## The idea in one minute
+
+- You start with one simple, short 4x4 and decide what it becomes: cab, rear module, wheels, winch, spares.
+- A raid is a long route split into stages of 40–80 minutes. You drive one car from the first stage to the last.
+- There is no garage on the way. What you packed is what you have.
+- Things wear, bend and break, but they warn you first, and you can fix them with what you carry.
+- Friends are not copies of you: one scouts, one carries spares, one carries fuel, one carries the winch.
+- The goal is an adventure, not punishment.
+
+## Where to read
+
+| # | Document | What it is about |
+|---|---|---|
+| 1 | [Vision](en/01-vision.md) | What we want to feel, and what we do not want |
+| 2 | [Build your own 4x4](en/02-build-your-own-4x4.md) | Frames, cabs, rear modules, what each choice costs |
+| 3 | [Garage and rewards](en/03-garage-and-rewards.md) | The first car, new chassis, finds, "pebbles" |
+| 4 | [The raid](en/04-the-raid.md) | Stages, camps, saving, evacuation |
+| 5 | [Game modes](en/05-game-modes.md) | Solo, team, competition |
+| 6 | [Damage and repair](en/06-damage-and-repair.md) | What breaks, how you know, how you fix it |
+| 7 | [Recovery](en/07-recovery.md) | Winches, pulley blocks, boards, ladders |
+| 8 | [Ground and tyres](en/08-ground-and-tyres.md) | Mud, moisture, digging in, tyres |
+| 9 | [Fuel and supplies](en/09-fuel-and-supplies.md) | Real consumption from our logs, what to pack |
+| 10 | [Weight and balance](en/10-weight-and-balance.md) | What modules weigh and what that does to the car |
+| 11 | [What the mod already shows](en/11-what-the-mod-shows.md) | Rules that have been driven, and rules that have not |
+| 12 | [Real expeditions](en/12-real-expeditions.md) | How it goes in real life, with sources |
+| 13 | [Open questions](en/13-open-questions.md) | **Start here if you want to argue** |
+
+## How to read the marks
+
+- **[Decided]** – the author has chosen this. It can still be challenged with a good reason.
+- **[Proposal]** – a suggestion, not agreed yet. Most were drafted with an AI assistant while talking the idea through.
+- **[Open]** – nobody knows yet.
+- **[Reference]**, **[Measured]**, **[Calculated]** – facts: from real life, from our driving logs, from our own arithmetic.
+- **[Wanted]**, **[Under consideration]**, **[Postponed]** – the author likes it, is weighing it, or has put it aside for now.
+- **[In the test mod]** – already built in the mod.
+
+Every point has a number, such as **4.3**. Use it when you comment, so everyone knows what you mean.
+
+## How to give feedback
+
+Open an issue, or just write to the author. The most useful feedback is:
+
+1. "Point 4.3 would annoy me, because…"
+2. "I would play this mode, and I would never play that one."
+3. "In real life it works differently: …"

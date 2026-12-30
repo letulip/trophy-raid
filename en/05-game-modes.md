@@ -1,0 +1,40 @@
+# 5. Game modes
+
+[← Back to contents](../README.md)
+
+**5.1. One raid, several ways to count. [Proposal]** The route, the cars and the damage are the same in every mode. Only the goal differs. Otherwise we would be making four games.
+
+**5.2. The modes. [Decided as a list]**
+
+| Mode | What decides | Saving |
+|---|---|---|
+| Solo | Getting there yourself | Yes: you can pitch a tent, and progress is kept **[Decided]** |
+| Team | All cars arrive | Can be separate options where the team saves together **[Decided]** |
+| Competition, everyone for themselves | Points or time, from A to B | None. Leave in the middle and you are out **[Decided]** |
+| Competition, team against team | The team's result | None **[Decided]** |
+
+## Solo
+
+**5.3. Getting stuck alone must have a way out. [Proposal]** A winch, boards, a repair, and in the end an evacuation. Without these, solo players will simply reload.
+
+## Team
+
+**5.4. Something to do while one repairs. [Proposal]** Scouting ahead, placing boards, helping. Waiting is the weak spot of this mode.
+
+## Competition
+
+**5.5. Points before time. [Proposal]** A race against the clock kills careful driving. So hard sections give points; an evacuation, a replaced part or outside help take them away. Time decides only a tie.
+
+**5.6. The team is as fast as its last car. [Proposal]** Then it pays to pull a teammate out instead of leaving them behind.
+
+**5.7. Helping a rival. [Proposal]** This deserves its own reward. In trophy events it can matter more than a minute's lead.
+
+**5.8. Same class or any car? [Open]** Equal cars are fair. Different cars are more interesting.
+
+## Online
+
+**5.9. Postponed. [Decided]** How players find each other and connect is a harder subject and stays aside for now.
+
+**5.10. Quitting is not the same as a lost connection. [Proposal, for later]** Someone whose internet dropped should have a few minutes to come back.
+
+**5.11. Order of work. [Proposal]** Solo first. Team next: it is nearly the same game, but it needs players to connect, so it waits for the simplest way to play with friends. Competition last.
