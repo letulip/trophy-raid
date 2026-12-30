@@ -22,8 +22,8 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 | # | Document | What it is about |
 |---|---|---|
 | 1 | [Vision](en/01-vision.md) | What we want to feel, and what we do not want |
-| 2 | [Build your own 4x4](en/02-build-your-own-4x4.md) | Frames, cabs, rear modules, what each choice costs |
-| 3 | [Garage and rewards](en/03-garage-and-rewards.md) | The first car, new chassis, finds |
+| 2 | [Build your own 4x4](en/02-build-your-own-4x4.md) | Frames, cabs, rear modules, what each choice costs, and what cannot be undone |
+| 3 | [Garage and rewards](en/03-garage-and-rewards.md) | The first car, new chassis, finds, and a garage that shows its numbers |
 | 4 | [The raid](en/04-the-raid.md) | Stages, camps, saving, evacuation |
 | 5 | [Game modes](en/05-game-modes.md) | Solo, team, competition |
 | 6 | [Damage and repair](en/06-damage-and-repair.md) | What breaks, how you know, how you fix it |
@@ -36,7 +36,7 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 | 13 | [Open questions](en/13-open-questions.md) | **Start here if you want to argue** |
 | 14 | [Rewards](en/14-rewards.md) | A plaque for the raid, parts from the road, and how the rules can be abused |
 | 15 | [Finds and places](en/15-finds-and-places.md) | Wrecks, parts, drawings, viewpoints: why to turn off the road |
-| 16 | [A raid that changes](en/16-a-raid-that-changes.md) | Chance events, the drone, the raft, and why the same route can surprise you again |
+| 16 | [A raid that changes](en/16-a-raid-that-changes.md) | Chance events, the drone, the raft, high water, and why the same route can surprise you again |
 | 17 | [Rescues](en/17-rescues.md) | Crews in trouble, and four winches for one truck |
 
 ## How to read the marks

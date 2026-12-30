@@ -23,7 +23,7 @@ A good route is a pleasure to drive, but after a few times you know every stone.
 | # | Event | Ways out | Time |
 |---|---|---|---|
 | 16.5 | Trees across the road | Saw them up and pull them away with the winch; find a way round | 5–15 min |
-| 16.6 | Flooded ford | Camp until the water goes down; look for a better place; build a raft | 10–20 min |
+| 16.6 | Flooded ford | Camp until the water goes down; look for a better place; build a raft; send the truck first (16.35) | 10–20 min |
 | 16.7 | Washed-out road | Fill it or lay ladders; hold the car on a winch and creep along the slope; go round | 5–15 min |
 | 16.8 | Broken bridge | Mend it with logs; ford beside it | 10–20 min |
 | 16.9 | Clay after rain | Wait until it dries; unload the car; go tree by tree on the winch | 10–20 min |
@@ -51,7 +51,7 @@ A good route is a pleasure to drive, but after a few times you know every stone.
 | Dry logs, 6 m long, 30 cm thick | about 240 kg | at least 13 |
 | Freshly cut pine | almost nothing | – |
 
-Fresh wood is full of water: in [one study](https://agris.fao.org/search/en/records/65dfe4a263b8185d9cafd632) of growing pines a cubic metre weighed 940 to 1020 kg, nearly as much as water. So dead, dry trees are what you look for. Unloading the car first really helps: every 180 kg is one barrel less.
+Fresh wood is full of water: in [one study](https://agris.fao.org/search/en/records/65dfe4a263b8185d9cafd632) of growing pines a cubic metre weighed 940 to 1020 kg, nearly as much as water. So dead, dry trees are what you look for. Unloading the car first really helps: every 180 kg is one barrel less. The game does not have to be this strict: any felled tree may do **[the author's view]**.
 
 **16.19. How it could work. [Open]** Barrels and an old pontoon may lie on the bank. Or the crew cuts trees, ties them together and crosses on that **[the author's idea]**. A truck may not need a raft at all: it can simply ford. The army manual allows the M1078 [76 cm of water](https://trucks25tonv1-2.tpub.com/TM-9-2320-365-10/css/TM-9-2320-365-10_57.htm). The cars cross one at a time, pulled by a winch from the other side. Somebody has to get there first. This needs proper water in our own game; we would not try it in the mod.
 
@@ -84,7 +84,7 @@ Whether this depends on the mode is **[Open]**. In competition, for example, eve
 - **Height hides depth.** You see that there is water, but not how deep it is; you see mud, but not whether it will hold you. For that somebody has to go and look **[Proposal]**.
 - **Rain keeps it in the box**, just when you would need it most. Real ones do not like water either **[Proposal]**.
 
-How far exactly is **[Open]**: we do not know yet how big our maps will be. The 3 km that a real one can do would be too much.
+So we keep the 200 m **[Decided]**. The 3 km that a real one can do would be too much.
 
 **16.25. A viewpoint is where you start it. [Proposal]** The dome goes with the car. From an open hill it begins high and shows a whole valley; from the bottom of a forest it shows leaves. So viewpoints ([15.9](15-finds-and-places.md)) stay useful.
 
@@ -139,3 +139,11 @@ How far exactly is **[Open]**: we do not know yet how big our maps will be. The 
 | 6 | Good luck: a find. Drive to the nearest viewpoint and take a photo |
 
 Drive the same route three times on different evenings. If the third time is still interesting, the idea works.
+
+## High water
+
+**16.34. The river can carry a car away. [The author's idea]** In Over the Hill the current never does that. Here a wide, full river can. In real life [30 cm of fast water](https://www.weather.gov/safety/flood-turn-around-dont-drown) is enough to carry off most cars.
+
+**16.35. The truck goes first. [The author's idea]** It is heavy, so the river cannot move it so easily. It drives across, turns the winch towards the bank and pulls the cars over one by one, or makes several trips with their loads. This is one more reason to have a truck in the group ([2.9](02-build-your-own-4x4.md)).
+
+**16.36. A snorkel makes the ford deeper, not safer. [Proposal]** With it the engine does not swallow water, so you can go deeper. But the deeper you go, the more the car floats and the less the tyres hold.

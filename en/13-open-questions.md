@@ -58,8 +58,9 @@ These are the points where an opinion helps most. Answer any of them; you do not
 
 - **13.33.** The road you know is closed by trees. Is that a story or a nuisance?
 - **13.34.** Before the start you hear news that is a week old, and sometimes it is wrong. Is that part of the fun, or annoying?
-- **13.35.** In Over the Hill the drone flies up to 200 m from the car. Is that right for a raid, or should it be more or less?
+- **13.35.** The drone flies up to 200 m from the car. In a forest it sees only the crowns. Fair, or annoying?
 - **13.36.** How many surprises are too many for one evening?
 - **13.37.** Would you give your last spare half shaft to a stranger? What for?
 - **13.38.** Whom would you like to pull out: a small car, a bus, a tank?
 - **13.39.** Building a raft: ten minutes of pleasure, or ten minutes of waiting?
+- **13.40.** You cut your five-door car into a ute, and there is no way back. Does that make the choice interesting, or would you be afraid to touch anything?

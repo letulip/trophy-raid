@@ -56,3 +56,21 @@ Wheels are interchangeable **[Decided]**, but each set may also simply stay on i
 **2.11. One best build. [Proposal]** If a raid only asks you to get through, everybody will build the same short, light car on big tyres. Long cars and campers need a reason: several days, nights, cargo, fuel, spares. That reason is the raid itself ([4. The raid](04-the-raid.md)).
 
 **2.12. Too many combinations to make. [Proposal]** Every body multiplies the art and the testing. Start small, and check first that choosing a body is interesting at all.
+
+## Some work cannot be undone
+
+**2.13. You cut it, it is cut. [The author's idea]** You have a five-door car and want a ute. So you take a saw to it. Now you have a ute, and no five-door car any more. What you do to a car can be final, as in life.
+
+**2.14. What can be undone and what cannot. [Proposal]**
+
+| You can change your mind | You cannot |
+|---|---|
+| Wheels, discs, tyres | Cutting off the back of the body |
+| A box, a bed, a tray, a tent | A cut through the floor or the frame |
+| Guards, winch, snorkel, lamps | |
+
+After the cut, the back is a place for modules: today a tray, tomorrow a closed box. So you lose one car and gain several.
+
+**2.15. Look first, then cut. [Proposal]** A final choice is only fair if you knew what you were choosing. The garage shows the finished car and its new numbers before the saw starts, and asks once more. The frame, the name and the raid history stay with the car.
+
+**2.16. Wheel discs are your handwriting. [Decided]** Discs are what people really change on their cars. There will be a set of them, so that two cars of the same kind never look the same.

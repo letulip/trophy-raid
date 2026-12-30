@@ -51,3 +51,11 @@ Smaller finds, such as a cab, a canopy or a drawing, are in [15. Finds and place
 **3.12. A big garage can kill the choice. [Proposal]** If you own the right car for every road, there is nothing to weigh up. The answer is one car per raid, and routes that contain both a tight forest and a long crossing.
 
 **3.13. Grinding. [Proposal]** Collecting is fun; driving the same thing ten times for one reward is not. One or two raids per chassis feels right.
+
+## What the garage looks like
+
+**3.14. Half a garage, half a dashboard. [The author's idea]** The car stands in the middle, and you walk the camera around it. Thin lines run from its parts to small labels with numbers: weight on the front wheels, weight on the rear wheels, the height of the centre of mass. The labels turn with the car.
+
+**3.15. Every change is seen at once. [The author's idea]** Put a box of 400 kg on the back, and the numbers move while you watch: rear axle +410 kg, front axle −10. No menu to open and no table to read.
+
+**3.16. The first version of the game is the garage. [Decided]** Before any raid, we make the garage: build a car, look at it, read its numbers. Then a yard outside, to feel the difference on the move.
