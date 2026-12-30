@@ -30,7 +30,7 @@
 
 **1.8. Co-op matters. [Decided]** Driving with friends is the first priority for the mod that tests these rules. For the game itself, online play is postponed until the basics work (see [5. Game modes](05-game-modes.md)).
 
-**1.9. The navigator. [Proposal]** Driver and navigator is a strong idea for two people, but many play alone. So one player could be both: press "send the navigator", and they get out to place boards, check a ford's depth or help with a repair. With a second player, that becomes their job.
+**1.9. The navigator. [Proposal]** Driver and navigator is a strong idea for two people, but many play alone. So one player could be both: press "send the navigator", and they get out to place boards, check a ford's depth or help with a repair. With a second player, that becomes their job. The navigator also flies the drone ([16.26](16-a-raid-that-changes.md)).
 
 **1.10. Three ways to build it. [Open]**
 

@@ -2,7 +2,7 @@
 
 [← Back to contents](../README.md)
 
-**4.1. From A to B, without a garage. [Decided]** A long route that you follow to the end, alone or as a group. You cannot go back to the garage on the way. "The player has to work out what is in the car and how far it will take them."
+**4.1. From A to B, without a garage. [Decided]** A long route that you follow to the end, alone or as a group. You cannot go back to the garage on the way. "The player has to work out what is in the car and how far it will take them." The route is known, but what happens on it is different every time ([16](16-a-raid-that-changes.md)).
 
 **4.2. One car from start to finish. [Decided]** The car you start with is the car you finish with. It collects the whole experience of the raid, and you keep it afterwards.
 

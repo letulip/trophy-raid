@@ -15,7 +15,7 @@ Mud is the main opponent. In many games it is only a number that slows you down.
 | Spinning the wheels | Digs you in |
 | Load on the wheel | More weight, deeper |
 
-**8.3. Rain changes the road. [Decided]** A dirt road that was fine in the morning may be hard in the evening. It must stay passable, but become heavy work. Mud tyres exist for this.
+**8.3. Rain changes the road. [Decided]** A dirt road that was fine in the morning may be hard in the evening. It must stay passable, but become heavy work. Mud tyres exist for this. What else the weather can do is in [16](16-a-raid-that-changes.md).
 
 **8.4. The place where only a winch helps. [Decided]** Somewhere on the route there should be clay in which the car really sits down, and only a winch or an anchor gets it out.
 

@@ -19,11 +19,11 @@
 
 ## Team
 
-**5.4. Something to do while one repairs. [Proposal]** Scouting ahead, placing boards, helping. Looking over a place off the road ([15.19](15-finds-and-places.md)). Waiting is the weak spot of this mode.
+**5.4. Something to do while one repairs. [Proposal]** Scouting ahead, placing boards, helping. Flying the drone ([16.26](16-a-raid-that-changes.md)). Looking over a place off the road ([15.19](15-finds-and-places.md)). Waiting is the weak spot of this mode.
 
 ## Competition
 
-**5.5. Points before time. [Proposal]** A race against the clock kills careful driving. So hard sections give points; an evacuation, a replaced part or outside help take them away. Time decides only a tie.
+**5.5. Points before time. [Proposal]** A race against the clock kills careful driving. So hard sections give points; an evacuation, a replaced part or outside help take them away. Time decides only a tie. All crews get the same raid number, so the same trees and the same flood ([16.3](16-a-raid-that-changes.md)).
 
 **5.6. The team is as fast as its last car. [Proposal]** Then it pays to pull a teammate out instead of leaving them behind.
 

@@ -25,7 +25,7 @@ These are the points where an opinion helps most. Answer any of them; you do not
 - **13.11.** How many stages make a good raid?
 - **13.12.** Two kinds of camp, village and wild: does the difference make packing interesting?
 - **13.13.** What should an evacuation cost, besides driving the stage again?
-- **13.14.** Hand-made routes, or different every time?
+- **13.14.** The route stays, but what happens on it changes ([16](16-a-raid-that-changes.md)). Is that enough, or should the route itself be new every time?
 - **13.15.** Should weather change the road while you are in camp?
 - **13.16.** One car from start to finish: fair, or too strict?
 
@@ -46,10 +46,20 @@ These are the points where an opinion helps most. Answer any of them; you do not
 
 ## Rewards and finds
 
-- **13.26.** Everything available from the start and only a plaque for a finished raid, or parts that you earn and find? Why?
+- **13.26.** A plaque for the raid and parts that you find on the way: does this work for you, or would you rather have everything available from the start?
 - **13.27.** Do you miss a currency if there is none?
 - **13.28.** You find a good canopy on a wreck. Do you load it and carry it for an hour, or take the drawing and drive on?
 - **13.29.** Which place would make you turn off the road: a viewpoint, a wreck, an old camp, somebody in trouble, something strange?
 - **13.30.** Hints in the world only, or marks on the map?
 - **13.31.** Should some finds be missable, so that you have to come back?
 - **13.32.** How would you cheat this system? Tell us the first trick that comes to mind.
+
+## Surprises and rescues
+
+- **13.33.** The road you know is closed by trees. Is that a story or a nuisance?
+- **13.34.** Do you want to be told before the start what has happened, or find out yourself?
+- **13.35.** How far should the drone see? What would make it too strong?
+- **13.36.** How many surprises are too many for one evening?
+- **13.37.** Would you give your last spare half shaft to a stranger? What for?
+- **13.38.** Whom would you like to pull out: a small car, a bus, a tank?
+- **13.39.** Building a raft: ten minutes of pleasure, or ten minutes of waiting?

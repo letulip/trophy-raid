@@ -4,9 +4,9 @@
 
 This chapter is about why people go on another raid and how not to turn it into a job. What exactly lies along the road is in [15. Finds and places](15-finds-and-places.md).
 
-## The main choice
+## The choice
 
-**14.1. Two ideas from the author. [Open]** Either everything in the game is available from the start, and a finished raid gives only a plaque that says "You did it", as in the Camel Trophy. Or content has to be earned, and then we have to think about people who will grind anything that can be ground.
+**14.1. Two ideas from the author. [Decided: plaques and finds]** At first there were two ways. Either everything in the game is available from the start, and a finished raid gives only a plaque that says "You did it", as in the Camel Trophy. Or content has to be earned, and then we have to think about people who will grind anything that can be ground. The author chose to combine them: a plaque for the raid, and parts that are found on the way.
 
 **14.2. Three ways to do it. [Proposal]**
 
@@ -18,10 +18,10 @@ This chapter is about why people go on another raid and how not to turn it into 
 
 **14.3. What a currency does: an example. [Reference]** By the count of a [player wiki](https://wikily.gg/over-the-hill/pebbles), Over the Hill has 3380 pebbles that can be earned once: for crates, cabins, viewpoints, trails, recovery jobs and animal photos. All upgrades for one car cost 675, for all 21 cars 14 175. The rest has to come from things that repeat, mostly meteorites at 15 to 80 pebbles each. So anybody who wants everything has to collect the same thing over and over. We have not checked these figures ourselves.
 
-**14.4. What we suggest: the plaque is the reward, the parts come from the road, and there is no currency. [Proposal]**
+**14.4. The plaque is the reward, the parts come from the road, and there is no currency. [Decided. Proposal: the details]**
 
 1. A finished raid gives a plaque and, as now planned, a new chassis ([3.6](03-garage-and-rewards.md)).
-2. Cabs, rear modules and special parts are found on the way, each of them once.
+2. Cabs, rear modules and special parts are found on the way, each of them once. Which ones and where changes from raid to raid ([16.28](16-a-raid-that-changes.md)).
 3. Spares, fuel and tyres in a village cost nothing, but there are few of them, and you have to carry them.
 
 The price of everything is weight, space and the time to fetch it. Those are already in the game, so we do not need to invent money.
@@ -56,7 +56,7 @@ None of them makes a car stronger. They are for looking at.
 
 | # | The trick | The answer |
 |---|---|---|
-| 14.12 | Drive the easiest raid again and again | Each part can be found once. A repeat gives only the marks you do not have yet |
+| 14.12 | Drive the easiest route again and again | Every raid is a little different, but each part is found only once, and an easy route has a short list ([16.28](16-a-raid-that-changes.md)). After that it gives marks and variants |
 | 14.13 | Reload until something better turns up | What lies where is decided when the raid starts, not when you open the box |
 | 14.14 | Grab the find, quit, start again | It is yours only when it reaches a camp |
 | 14.15 | Call an evacuation with the find on board | The evacuation takes the car and the crew. A heavy load stays where it was. You may come back for it |
@@ -66,6 +66,6 @@ None of them makes a car stronger. They are for looking at.
 | 14.19 | Drive in circles for hours or kilometres | We never reward hours or kilometres |
 | 14.20 | Take finds into a competition as an advantage | In competition everyone chooses from the same list |
 
-**14.21. One rule behind all of them. [Proposal]** If something can be repeated, it must not give content. If it gives content, it must not be repeatable.
+**14.21. One rule behind all of them. [Proposal]** The same thing done twice must not give content twice. A new raid on a known route is not the same thing; a reloaded one is.
 
-**14.22. What we do not know. [Open]** Is a plaque enough? Some people say yes at once; others need something new in the garage after each evening. This is the first thing to ask players.
+**14.22. What we do not know. [Open]** What happens when everything has been found: are plaques and variants enough? For some people yes; others need something new in the garage after each evening. This is the first thing to ask players.

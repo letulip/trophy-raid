@@ -49,7 +49,7 @@ We could not find the height of the centre of mass of any camper, so our calcula
 | Weight on the front axle, level ground | 37 % | 41 % |
 | Side slope before tipping, calculated | 34° | 39° |
 
-**10.5. What it felt like. [Measured, one drive]** The same class of box was a burden for the light car and hardly noticed by the heavy one. For the 110 the box is a quarter of its own weight, and the car has weaker springs and engine. The 110 swayed and climbed slowly; the 130 drove well. Afterwards the weights were corrected: the bed that a box replaces weighs about 125 kg, and it had been counted as well. So a box now adds 125 kg less than in the table. This has not been driven yet.
+**10.5. What it felt like. [Measured, one drive]** The same class of box was a burden for the light car and hardly noticed by the heavy one. For the 110 the box is a quarter of its own weight, and the car has weaker springs and engine. The 110 swayed and climbed slowly; the 130 drove well. Afterwards the weights were corrected: the bed that a box replaces, about 175 kg on the 110 and 125 on the 130, had been counted as well. So a box now adds that much less than in the table: the tent box 345 kg, the plain one 275. This has not been driven yet.
 
 **10.6. High cargo is worse than a heavy box. [Calculated]** An ordinary 110 wagon with 540 kg of things, much of it high up, tips at about 36°. That is nearly as early as the 110 with a 520 kg tent box and 293 kg more. Where the weight sits matters as much as how much there is.
 

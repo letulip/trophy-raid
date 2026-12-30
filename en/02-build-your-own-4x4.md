@@ -49,7 +49,7 @@ Wheels are interchangeable **[Decided]**, but each set may also simply stay on i
 
 **2.9. A heavy platform. [Decided as a direction, not soon]** Some players will want a real truck: a stronger frame, everything bigger and heavier, four or six wheels, with a bed, a canvas or a living module. It pays for that: if it gets stuck, light cars cannot pull it out.
 
-**2.10. The service truck. [Postponed]** A truck that carries spare parts for the whole group. Lose it and you lose everybody's parts, so its crew has to choose: go last on a proven track, or go around.
+**2.10. The service truck. [Postponed]** A truck that carries spare parts for the whole group. Lose it and you lose everybody's parts, so its crew has to choose: go last on a proven track, or go around. Rescues on the road would give it work of its own ([17.10](17-rescues.md)).
 
 ## Risks
 

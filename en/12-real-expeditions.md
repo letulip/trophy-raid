@@ -37,3 +37,13 @@ So on the hardest tracks a day is 2 to 13 km. The long Kimberley trip averaged 2
 **12.13. It can take a week.** On the Canning a tow truck once [drove six days](https://www.abc.net.au/news/2024-12-27/outback-tow-truck-driver-background-preparation-tourist-rescues/104677244) to reach a car.
 
 This is where the ladder of trouble in [4.11](04-the-raid.md) comes from.
+
+## What the Camel Trophy met on the road
+
+**12.14. Slow.** In 1989 in the Amazon the convoy once covered [4 km in 18 hours](https://www.goodwood.com/grr/race/historic/the-camel-trophy-was-a-test-of-survival/). Digging one car out of a hole took 30 to 40 minutes, with two others anchored to pull it.
+
+**12.15. By raft.** In 1980 the cars crossed a tributary of the Amazon on a [shaky wooden raft](https://www.cameltrophyclub.com/history/transamazonica-1980), after a queue of trucks.
+
+**12.16. Closed roads.** Crews who drove the 1986 Australian route again in 2012 found a [washed-out bridge](https://www.4x4australia.com.au/news/4x4-event-the-camel-trophy). One of them waded through the river beside it first, then the cars followed. In 1986 one of its roads had been closed with fallen trees by protesters.
+
+Chapter [16](16-a-raid-that-changes.md) takes its events from stories like these.

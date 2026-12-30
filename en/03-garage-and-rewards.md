@@ -20,7 +20,7 @@ Why this is better than swapping frames **[Proposal]**:
 
 ## Where new things come from
 
-**3.6. No money. [Decided]** A new chassis is earned by finishing a raid. **[Open again]** The author is also weighing another way: everything is available from the start, and a raid gives only a plaque. Both are compared in [14. Rewards](14-rewards.md).
+**3.6. No money. [Decided]** A new chassis is earned by finishing a raid. It also gives a plaque; everything else is found on the way ([14. Rewards](14-rewards.md)).
 
 **3.7. Finding a car on the way. [Decided: we want this]** You may come across an abandoned car during a raid. Because you must finish in the car you started with ([4.2](04-the-raid.md)), you cannot just switch to it. You can **[Proposal]**:
 
@@ -28,18 +28,18 @@ Why this is better than swapping frames **[Proposal]**:
 2. mark it on the map and come back later with a suitable car;
 3. take one part off it for your own car. Then it arrives in your garage without that part.
 
-Smaller finds, such as a cab, a canopy or a drawing, are in [15. Finds and places](15-finds-and-places.md).
-
 One or two per raid, never marked on the map, but with hints: a rut that turns off, a sign, a story told in a village.
 
-**3.8. "Pebbles". [Proposal]** Over the Hill has pebbles you pick up along the way. Our game could have something of its own that lies off the short route and pays for small things: spares, fuel, guards. It invites you to turn off the road and take a risk. The newer suggestion is to do without any currency and let the places themselves invite you ([14.4](14-rewards.md)).
+Smaller finds, such as a cab, a canopy or a drawing, are in [15. Finds and places](15-finds-and-places.md).
+
+**3.8. "Pebbles". [An earlier proposal, now replaced by [14.4](14-rewards.md)]** Over the Hill has pebbles you pick up along the way. Our game could have something of its own that lies off the short route and pays for small things: spares, fuel, guards. It invites you to turn off the road and take a risk. Now the places themselves do that, without any currency.
 
 **3.9. Three rewards that do not convert into each other. [Proposal]**
 
 | Reward | Where from | What for |
 |---|---|---|
-| Finished raid | Reaching the end | New chassis, new routes |
-| "Pebbles", if we keep them ([14.4](14-rewards.md)) | Off the short route | Small things in a village |
+| Finished raid | Reaching the end | New chassis, new routes, a plaque |
+| A place off the road | A detour | News, a small thing, a page in the album ([15.8](15-finds-and-places.md)) |
 | A find | Luck and attention | A special car or part that cannot be earned otherwise |
 
 **3.10. A used car. [Proposal]** A worn chassis could come earlier than a new one, but you learn what is worn only by inspecting it, or on the road.

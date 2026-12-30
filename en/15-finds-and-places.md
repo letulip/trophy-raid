@@ -37,11 +37,11 @@ So a player in a short car never leaves with nothing, and a player with a truck 
 
 | # | Place | What you find there | What it is good for |
 |---|---|---|---|
-| 15.9 | Viewpoint | The road ahead: the ford, the landslide, smoke from a camp | You plan the next hour instead of guessing |
+| 15.9 | Viewpoint | The road ahead: the ford, the landslide, smoke from a camp | You plan the next hour instead of guessing, and it is the best place to start the drone ([16.25](16-a-raid-that-changes.md)) |
 | 15.10 | Old expedition camp | A page of a diary, a cache with spares | The story of the route, and a hint to a find |
 | 15.11 | Wreck | A drawing, a part, small things | New things for the garage |
 | 15.12 | Ford or old bridge | A place to check, or a bridge to repair | A shorter way, also for those who follow |
-| 15.13 | Somebody in trouble | A stuck truck, a crew without fuel | They tell you what they have seen on the way |
+| 15.13 | Somebody in trouble | A stuck truck, a crew without fuel | They tell you what they have seen on the way. More in [17](17-rescues.md) |
 | 15.14 | A hard section off the road | A climb, a gully, a bog with a sign at the end | A mark, for those who like it hard |
 | 15.15 | A beautiful or strange place | A waterfall, ruins, an aeroplane in the jungle | A photo for the raid album |
 
@@ -53,7 +53,7 @@ So a player in a short car never leaves with nothing, and a player with a truck 
 - one or two off the road, 5 to 15 minutes each;
 - and, once or twice in the whole raid, a big find.
 
-**15.18. You cannot take everything. [Proposal]** A detour costs fuel, time and wear. If all of them fit into one run, there is no choice. So some lie on opposite sides, and the second passage of a route is not the same as the first.
+**15.18. You cannot take everything. [Proposal]** A detour costs fuel, time and wear. If all of them fit into one run, there is no choice. So some lie on opposite sides, and the second passage of a route is not the same as the first. Chance does the rest ([16.27](16-a-raid-that-changes.md)).
 
 **15.19. Good for a group. [Proposal]** While one repairs, another can drive up to the viewpoint or look over a side road. It answers [5.4](05-game-modes.md): nobody has to wait with nothing to do.
 

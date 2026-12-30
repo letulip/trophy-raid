@@ -13,6 +13,7 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 - There is no garage on the way. What you packed is what you have.
 - Things wear, bend and break, but they warn you first, and you can fix them with what you carry.
 - On the way there are places worth a detour: a viewpoint, an old camp, a wreck with a part you can take home.
+- The route stays, but every raid is different: fallen trees, a flood, a stuck truck. A drone helps you look ahead.
 - Friends are not copies of you: one scouts, one carries spares, one carries fuel, one carries the winch.
 - The goal is an adventure, not punishment.
 
@@ -22,7 +23,7 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 |---|---|---|
 | 1 | [Vision](en/01-vision.md) | What we want to feel, and what we do not want |
 | 2 | [Build your own 4x4](en/02-build-your-own-4x4.md) | Frames, cabs, rear modules, what each choice costs |
-| 3 | [Garage and rewards](en/03-garage-and-rewards.md) | The first car, new chassis, finds, "pebbles" |
+| 3 | [Garage and rewards](en/03-garage-and-rewards.md) | The first car, new chassis, finds |
 | 4 | [The raid](en/04-the-raid.md) | Stages, camps, saving, evacuation |
 | 5 | [Game modes](en/05-game-modes.md) | Solo, team, competition |
 | 6 | [Damage and repair](en/06-damage-and-repair.md) | What breaks, how you know, how you fix it |
@@ -33,8 +34,10 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 | 11 | [What the mod already shows](en/11-what-the-mod-shows.md) | Rules that have been driven, and rules that have not |
 | 12 | [Real expeditions](en/12-real-expeditions.md) | How it goes in real life, with sources |
 | 13 | [Open questions](en/13-open-questions.md) | **Start here if you want to argue** |
-| 14 | [Rewards](en/14-rewards.md) | A plaque or content to earn, and how the rules can be abused |
+| 14 | [Rewards](en/14-rewards.md) | A plaque for the raid, parts from the road, and how the rules can be abused |
 | 15 | [Finds and places](en/15-finds-and-places.md) | Wrecks, parts, drawings, viewpoints: why to turn off the road |
+| 16 | [A raid that changes](en/16-a-raid-that-changes.md) | Chance events, the drone, the raft, and why the same route can surprise you again |
+| 17 | [Rescues](en/17-rescues.md) | Crews in trouble, and four winches for one truck |
 
 ## How to read the marks
 
