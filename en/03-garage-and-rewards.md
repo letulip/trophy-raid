@@ -20,7 +20,7 @@ Why this is better than swapping frames **[Proposal]**:
 
 ## Where new things come from
 
-**3.6. No money. [Decided]** A new chassis is earned by finishing a raid. It also gives a plaque; everything else is found on the way ([14. Rewards](14-rewards.md)).
+**3.6. No money. [Open again: see [15.35](15-finds-and-places.md)]** A new chassis is earned by finishing a raid. It also gives a plaque; everything else is found on the way ([14. Rewards](14-rewards.md)).
 
 **3.7. Finding a car on the way. [Decided: we want this]** You may come across an abandoned car during a raid. Because you must finish in the car you started with ([4.2](04-the-raid.md)), you cannot just switch to it. You can **[Proposal]**:
 

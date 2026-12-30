@@ -64,4 +64,4 @@ These are the points where an opinion helps most. Answer any of them; you do not
 - **13.38.** Whom would you like to pull out: a small car, a bus, a tank?
 - **13.39.** Building a raft: ten minutes of pleasure, or ten minutes of waiting?
 - **13.40.** You cut your five-door car into a ute, and there is no way back. Does that make the choice interesting, or would you be afraid to touch anything?
-- **13.41.** Four of you bring one canopy home. Everybody can build a copy, one keeps the original. Fair, or should it be done differently?
+- **13.41.** Four of you bring one canopy home. One of you keeps it, everybody gets a copy, or you trade it at the camp and share the price equally? What would you quarrel about?

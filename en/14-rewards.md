@@ -18,7 +18,7 @@ This chapter is about why people go on another raid and how not to turn it into 
 
 **14.3. What a currency does: an example. [Reference]** By the count of a [player wiki](https://wikily.gg/over-the-hill/pebbles), Over the Hill has 3380 pebbles that can be earned once: for crates, cabins, viewpoints, trails, recovery jobs and animal photos. All upgrades for one car cost 675, for all 21 cars 14 175. The rest has to come from things that repeat, mostly meteorites at 15 to 80 pebbles each. So anybody who wants everything has to collect the same thing over and over. We have not checked these figures ourselves.
 
-**14.4. The plaque is the reward, the parts come from the road, and there is no currency. [Decided. Proposal: the details]**
+**14.4. The plaque is the reward, the parts come from the road, and there is no currency. [Decided: plaques and finds. Open again: currency]** The author now thinks that sharing finds in a group will need some currency after all ([15.35](15-finds-and-places.md)). Until then the plan was:
 
 1. A finished raid gives a plaque and, as now planned, a new chassis ([3.6](03-garage-and-rewards.md)).
 2. Cabs, rear modules and special parts are found on the way, each of them once. Which ones and where changes from raid to raid ([16.28](16-a-raid-that-changes.md)).

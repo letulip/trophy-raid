@@ -83,7 +83,7 @@ Nothing here gives points, and yet there are four decisions.
 | Everybody gets a copy | Nobody is hurt | There was one canopy, and now there are four. The find itself means nothing |
 | It belongs to the crew | Fair among old friends | What happens when the crew breaks up? |
 
-**15.24. Everybody gets the use of it, one gets the original. [Proposal]** After the raid everybody can build the same canopy, plain and new. The very one from the wreck, with its paint, dents and the name of the place, goes to one person. It is **not stronger** in anything. So nobody falls behind, and there is still something to be proud of.
+**15.24. Everybody gets the use of it, one gets the original. [One of the options. The author is not convinced: how does the original differ from the copy?]** After the raid everybody can build the same canopy, plain and new. The very one from the wreck, with its paint, dents and the name of the place, goes to one person. It is **not stronger** in anything. So nobody falls behind, and there is still something to be proud of.
 
 **15.25. Two kinds of things. [Proposal]** This is the main rule:
 
@@ -122,3 +122,39 @@ So a chassis is a job for the whole crew, and the whole crew is paid for it.
 **15.31. How many originals. [Calculated]** One or two big finds per raid, four people. After four raids that is four to eight originals, one or two for each. Rare enough to remember every one of them.
 
 **15.32. Rival crews. [Open]** In competition two crews may reach the same wreck. The first takes it, or each crew has its own? The simplest answer: in competition nobody carries anything heavy, and everyone gets the drawing.
+
+**15.33. One thing for each. [The author's idea, open]** The raid is divided into four parts, or a multiple of four, and everybody in the group gets at least one thing. Who takes what, the group decides. It may also become a source of quarrels.
+
+**15.34. Trade the wreck at the camp. [The author's idea, open]** The group drags the wreck all the way to a camp. There it can be exchanged for something useful in the game, and everybody gets drawings or something like that.
+
+**15.35. So we need a currency. Which one? [Open]** Pebbles that lie everywhere would bring the grinding back ([14.3](14-rewards.md)). What it must do:
+
+- divide one big thing equally between people;
+- come only from things that can be done once;
+- buy only what is for the garage, never fuel or spares on the road.
+
+**15.36. Shares: both ideas together. [Proposal]** There are as many big finds in a raid as there were cars at the start: four for four, one for a solo player. At the camp the group chooses for each find:
+
+| Choice | What happens |
+|---|---|
+| Keep it | One person takes the thing itself. Whoever has taken nothing yet chooses first |
+| Trade it | The workshop at the camp takes it. The find is worth 12 shares, divided equally between everybody |
+
+Any part you do not have yet costs 12 shares in the garage. If the group cannot agree, the find is traded. So nobody can be left with nothing, and there is little to quarrel about.
+
+**15.37. Does it come out even? [Calculated]**
+
+| Cars | Finds | Everything kept | Everything traded |
+|---|---|---|---|
+| 4 | 4 | One found thing each | 4 × 3 = 12 shares each: one part of your choice |
+| 3 | 3 | One found thing each | 3 × 4 = 12 shares each: one part of your choice |
+| 2 | 2 | One found thing each | 2 × 6 = 12 shares each: one part of your choice |
+| 1 | 1 | One found thing | 12 shares: one part of your choice |
+
+Both ways give the same amount. The difference is what you want: this thing now, or another one of your choice. With six parts left to find ([14.6](14-rewards.md)), that is about six raids.
+
+**15.38. Weak spots. [Open]**
+
+- Four big finds in one raid are more than the one or two in 15.17. It may become a cargo job.
+- If a drawing can still be taken for nothing (15.3), nobody needs shares. With shares, a drawing should give less, for example only a note of where the wreck lies.
+- Everybody must reach the camp with the find to have a share. What about somebody who joined halfway?
