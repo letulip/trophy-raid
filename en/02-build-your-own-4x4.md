@@ -76,3 +76,5 @@ After the cut, the back is a place for modules: today a tray, tomorrow a closed 
 **2.16. Wheel discs are your handwriting. [Decided]** Discs are what people really change on their cars. There will be a set of them, so that two cars of the same kind never look the same.
 
 **2.17. People really do this. [Reference]** There was [a kit](https://www.fwi.co.uk/machinery/4x4s/690-conversion-kit-turns-land-rover-discoverys-into-pickup-trucks) to turn a Land Rover Discovery into a pickup: cut the floor and the roof, then close the cab with a new back wall. One owner of [a Mitsubishi Pajero](https://topwiretraveller.com/pajero-ute-conversion/) cut off the back half and used pieces of the old rear doors to finish the cab.
+
+**2.18. Not the factory, but you. [Decided]** We do not ask whether such a car was ever sold. We ask whether somebody with a saw and a welder could make it, and people make almost anything. The game only sets the limits: where you may cut, what fits where and what it weighs.

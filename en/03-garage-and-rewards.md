@@ -59,3 +59,5 @@ Smaller finds, such as a cab, a canopy or a drawing, are in [15. Finds and place
 **3.15. Every change is seen at once. [The author's idea]** Put a box of 400 kg on the back, and the numbers move while you watch: rear axle +410 kg, front axle −10. No menu to open and no table to read.
 
 **3.16. The first version of the game is the garage. [Decided]** Before any raid, we make the garage: build a car, look at it, read its numbers. Then a yard outside, to feel the difference on the move.
+
+**3.17. As little on the screen as possible. [Decided]** The interface is simple and light, but it tells you what you need. The car is the main thing. You see a few numbers all the time and the rest when you point at a part.
