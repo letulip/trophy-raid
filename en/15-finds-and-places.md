@@ -158,3 +158,25 @@ Both ways give the same amount. The difference is what you want: this thing now,
 - Four big finds in one raid are more than the one or two in 15.17. It may become a cargo job.
 - If a drawing can still be taken for nothing (15.3), nobody needs shares. With shares, a drawing should give less, for example only a note of where the wreck lies.
 - Everybody must reach the camp with the find to have a share. What about somebody who joined halfway?
+
+## To whom, for what and why
+
+**15.39. How Over the Hill does it. [Reference, as the author sees it in the game]** Somebody finds a crate: everybody gets the thing from it. Somebody finds a meteorite: everybody gets the money. The group drives a trail: everybody gets the pebbles. Nobody argues, because there is nothing to divide.
+
+**15.40. Not everything has to be hauled. [The author's idea, open]** Some things are dragged, some are not, and from some you take a drawing on the spot. But a part of the raid where something is carried seems right. There will also be evacuations: Over the Hill has them too, ours will be different ([17. Rescues](17-rescues.md)).
+
+**15.41. A list to argue about. [Proposal]**
+
+| For what | What you get | Who | Why it is there |
+|---|---|---|---|
+| Reaching the end | A plaque, a new chassis | Everybody who arrived | The main goal |
+| A viewpoint, an old camp | A page in the album, news about the road | Everybody | To turn off the road |
+| A crate, a small find | A colour, a sticker, a small part | Everybody, as in Over the Hill | A pleasant surprise |
+| A wreck you can measure | A drawing | Everybody | Works alone and in a small car |
+| A wreck you must haul | The part itself | **[Open]** | Hard work for the whole group |
+| Pulling out another crew | News, a hint, help later on ([17.11](17-rescues.md)) | Everybody | To help, not to earn |
+| Fuel, a half shaft, a tyre | The thing itself | One: it is one thing | To drive on |
+
+**15.42. The simplest rule. [Proposal]** What goes to the garage, everybody gets. What is used up on the road is one thing for one car. Then a hauled part also goes to everybody, nobody has anything to quarrel about, and no currency is needed for sharing. The price of the haul is already paid: weight, time and risk. Shares (15.36) remain a spare plan, if this turns out to be dull.
+
+**15.43. How much hauling. [Proposal]** One haul in a raid of four stages, two at most, and always by choice. Everything else is found, measured or helped with on the spot. That answers the first doubt in 15.38.
