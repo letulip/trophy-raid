@@ -60,7 +60,7 @@ None of them makes a car stronger. They are for looking at.
 | 14.13 | Reload until something better turns up | What lies where is decided when the raid starts, not when you open the box |
 | 14.14 | Grab the find, quit, start again | It is yours only when it reaches a camp |
 | 14.15 | Call an evacuation with the find on board | The evacuation takes the car and the crew. A heavy load stays where it was. You may come back for it |
-| 14.16 | A friend with everything tows a beginner to the end | The plaque says so. A drawing goes to everybody who was at the place, a heavy part only to one |
+| 14.16 | A friend with everything tows a beginner to the end | The plaque says so. How a group shares its finds is in [15.23](15-finds-and-places.md) |
 | 14.17 | Look up every place on the internet | A find lies in one of several places. The hints on the route tell which |
 | 14.18 | Break a part on purpose, because a stronger one opens after that ([3.11](03-garage-and-rewards.md)) | Only breakdowns in a finished raid count, and only one per raid |
 | 14.19 | Drive in circles for hours or kilometres | We never reward hours or kilometres |

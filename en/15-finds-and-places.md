@@ -72,3 +72,53 @@ Nothing here gives points, and yet there are four decisions.
 - Did you want to turn off, or did it annoy you?
 - Did you plan spares and fuel for the detour?
 - Would you do it again if you knew the place already?
+
+## Who gets it in a group
+
+**15.23. The question. [Open]** Four friends find a wreck with a whole canopy. They load it and bring it to the camp. Whose is it? One of them takes it, everybody gets a copy, or it belongs to the crew?
+
+| Way | Good | Bad |
+|---|---|---|
+| Only one gets it | Like in life. The find has value | Three of four worked for nothing. Quarrels, especially with strangers |
+| Everybody gets a copy | Nobody is hurt | There was one canopy, and now there are four. The find itself means nothing |
+| It belongs to the crew | Fair among old friends | What happens when the crew breaks up? |
+
+**15.24. Everybody gets the use of it, one gets the original. [Proposal]** After the raid everybody can build the same canopy, plain and new. The very one from the wreck, with its paint, dents and the name of the place, goes to one person. It is **not stronger** in anything. So nobody falls behind, and there is still something to be proud of.
+
+**15.25. Two kinds of things. [Proposal]** This is the main rule:
+
+| Kind | Examples | Copies |
+|---|---|---|
+| For the road | Fuel, a half shaft, a tyre, a shackle | None. One thing is one thing. It lies in somebody's car, and the group decides who needs it more |
+| For the garage | A canopy, a cab, an engine, a chassis | Everybody can build one, the original is one |
+
+Copies of things for the road would break the idea that a group [shares the load](04-the-raid.md) instead of copying it.
+
+An engine can be both. If somebody's engine has died, the found one can go into that car at the next camp. Then the original is spent, and it belongs to them.
+
+**15.26. Who takes the original. [Proposal]** At the camp everybody presses "I want it" or "Pass".
+
+1. One wants it: it is theirs.
+2. Several want it: it goes to the one who has had the fewest originals in raids with this crew.
+3. Still equal: the game draws lots.
+
+It does not simply go to the driver who carried it. Otherwise the truck would take everything, every time. The owner can always give the original to a friend. It moves; it is not copied.
+
+**15.27. Everybody who drove the stage counts. [Proposal]** Not only those who stood at the wreck. One was repairing, another was looking for a ford: they helped too. You only have to reach the camp at the end of that stage. Otherwise everybody would run to every find together, and nobody would scout.
+
+**15.28. What is worth carrying. [Proposal]**
+
+| Find | Left it there, but drew it | Brought it to a camp |
+|---|---|---|
+| Canopy, cab, engine | Everybody can build a plain one | The same, and one person gets the original |
+| A whole chassis | Nothing: you cannot measure a frame in the mud on your knees | Everybody can build one, and one person gets the original |
+
+So a chassis is a job for the whole crew, and the whole crew is paid for it.
+
+**15.29. If somebody already has it. [Proposal]** The raid chooses its finds at the start and prefers what most of the crew does not have yet. Whoever has it already gets another version: a colour or a trim.
+
+**15.30. Until the camp it is nobody's. [Proposal]** If the driver leaves the game or loses the connection, the find does not disappear with them. It lies where the car stood, and the others can pick it up. A find brought to a camp cannot be lost any more.
+
+**15.31. How many originals. [Calculated]** One or two big finds per raid, four people. After four raids that is four to eight originals, one or two for each. Rare enough to remember every one of them.
+
+**15.32. Rival crews. [Open]** In competition two crews may reach the same wreck. The first takes it, or each crew has its own? The simplest answer: in competition nobody carries anything heavy, and everyone gets the drawing.

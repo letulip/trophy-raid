@@ -35,7 +35,7 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 | 12 | [Real expeditions](en/12-real-expeditions.md) | How it goes in real life, with sources |
 | 13 | [Open questions](en/13-open-questions.md) | **Start here if you want to argue** |
 | 14 | [Rewards](en/14-rewards.md) | A plaque for the raid, parts from the road, and how the rules can be abused |
-| 15 | [Finds and places](en/15-finds-and-places.md) | Wrecks, parts, drawings, viewpoints: why to turn off the road |
+| 15 | [Finds and places](en/15-finds-and-places.md) | Wrecks, parts, drawings, viewpoints: why to turn off the road, and how a group shares what it finds |
 | 16 | [A raid that changes](en/16-a-raid-that-changes.md) | Chance events, the drone, the raft, high water, and why the same route can surprise you again |
 | 17 | [Rescues](en/17-rescues.md) | Crews in trouble, and four winches for one truck |
 
