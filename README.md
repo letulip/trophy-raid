@@ -12,6 +12,7 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 - A raid is a long route split into stages of 40–80 minutes. You drive one car from the first stage to the last.
 - There is no garage on the way. What you packed is what you have.
 - Things wear, bend and break, but they warn you first, and you can fix them with what you carry.
+- On the way there are places worth a detour: a viewpoint, an old camp, a wreck with a part you can take home.
 - Friends are not copies of you: one scouts, one carries spares, one carries fuel, one carries the winch.
 - The goal is an adventure, not punishment.
 
@@ -32,6 +33,8 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 | 11 | [What the mod already shows](en/11-what-the-mod-shows.md) | Rules that have been driven, and rules that have not |
 | 12 | [Real expeditions](en/12-real-expeditions.md) | How it goes in real life, with sources |
 | 13 | [Open questions](en/13-open-questions.md) | **Start here if you want to argue** |
+| 14 | [Rewards](en/14-rewards.md) | A plaque or content to earn, and how the rules can be abused |
+| 15 | [Finds and places](en/15-finds-and-places.md) | Wrecks, parts, drawings, viewpoints: why to turn off the road |
 
 ## How to read the marks
 

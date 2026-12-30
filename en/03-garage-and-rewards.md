@@ -20,7 +20,7 @@ Why this is better than swapping frames **[Proposal]**:
 
 ## Where new things come from
 
-**3.6. No money. [Decided]** A new chassis is earned by finishing a raid.
+**3.6. No money. [Decided]** A new chassis is earned by finishing a raid. **[Open again]** The author is also weighing another way: everything is available from the start, and a raid gives only a plaque. Both are compared in [14. Rewards](14-rewards.md).
 
 **3.7. Finding a car on the way. [Decided: we want this]** You may come across an abandoned car during a raid. Because you must finish in the car you started with ([4.2](04-the-raid.md)), you cannot just switch to it. You can **[Proposal]**:
 
@@ -28,21 +28,23 @@ Why this is better than swapping frames **[Proposal]**:
 2. mark it on the map and come back later with a suitable car;
 3. take one part off it for your own car. Then it arrives in your garage without that part.
 
+Smaller finds, such as a cab, a canopy or a drawing, are in [15. Finds and places](15-finds-and-places.md).
+
 One or two per raid, never marked on the map, but with hints: a rut that turns off, a sign, a story told in a village.
 
-**3.8. "Pebbles". [Proposal]** Over the Hill has pebbles you pick up along the way. Our game could have something of its own that lies off the short route and pays for small things: spares, fuel, guards. It invites you to turn off the road and take a risk.
+**3.8. "Pebbles". [Proposal]** Over the Hill has pebbles you pick up along the way. Our game could have something of its own that lies off the short route and pays for small things: spares, fuel, guards. It invites you to turn off the road and take a risk. The newer suggestion is to do without any currency and let the places themselves invite you ([14.4](14-rewards.md)).
 
 **3.9. Three rewards that do not convert into each other. [Proposal]**
 
 | Reward | Where from | What for |
 |---|---|---|
 | Finished raid | Reaching the end | New chassis, new routes |
-| "Pebbles" | Off the short route | Small things in a village |
+| "Pebbles", if we keep them ([14.4](14-rewards.md)) | Off the short route | Small things in a village |
 | A find | Luck and attention | A special car or part that cannot be earned otherwise |
 
 **3.10. A used car. [Proposal]** A worn chassis could come earlier than a new one, but you learn what is worn only by inspecting it, or on the road.
 
-**3.11. The car's logbook. [Proposal]** A car does not gain "+5 strength" with experience. It has a logbook: raids, breakdowns, finds. What broke in a raid can later be reinforced in the garage. Snap the rear half shaft twice and a stronger one opens up. So every car remembers its own story.
+**3.11. The car's logbook. [Proposal]** A car does not gain "+5 strength" with experience. It has a logbook: raids, breakdowns, finds. What broke in a raid can later be reinforced in the garage. Snap the rear half shaft in two raids and a stronger one opens up. Breaking it on purpose does not help ([14.18](14-rewards.md)). So every car remembers its own story.
 
 ## Risks
 

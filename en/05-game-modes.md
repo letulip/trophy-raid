@@ -19,7 +19,7 @@
 
 ## Team
 
-**5.4. Something to do while one repairs. [Proposal]** Scouting ahead, placing boards, helping. Waiting is the weak spot of this mode.
+**5.4. Something to do while one repairs. [Proposal]** Scouting ahead, placing boards, helping. Looking over a place off the road ([15.19](15-finds-and-places.md)). Waiting is the weak spot of this mode.
 
 ## Competition
 

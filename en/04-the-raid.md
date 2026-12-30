@@ -12,7 +12,7 @@
 
 **4.5. You continue from where you stopped. [Decided, still being discussed]** Finish a stage, and the next session starts at that camp.
 
-**4.6. Almost everyone finishes. [Decided]** The question is not whether you arrive but how: on your own or with an evacuation, what is broken, how many spares are left, whom you helped. At least one stage should seriously threaten you, otherwise packing would not matter **[Proposal]**.
+**4.6. Almost everyone finishes. [Decided]** The question is not whether you arrive but how: on your own or with an evacuation, what is broken, how many spares are left, whom you helped, what you found on the way ([15](15-finds-and-places.md)). At least one stage should seriously threaten you, otherwise packing would not matter **[Proposal]**.
 
 ## Camps
 
@@ -35,7 +35,7 @@ If every camp repaired everything, spares and planning would lose their meaning.
 
 **4.11. The ladder of trouble. [Proposal]** Fixed it on the spot → limped to camp → towed by a friend → paid evacuation → left the car behind.
 
-**4.12. Evacuation. [Proposal]** It takes you to the last camp. The damage stays, and you drive the stage again. Restarting must never repair the car for free, or it would be better than repairing. "Paid" does not mean money, since there is none ([3.6](03-garage-and-rewards.md)): the price is the stage you drive again. What else it costs is **[Open]**.
+**4.12. Evacuation. [Proposal]** It takes you to the last camp. The damage stays, and you drive the stage again. Restarting must never repair the car for free, or it would be better than repairing. "Paid" does not mean money, since there is none ([3.6](03-garage-and-rewards.md)): the price is the stage you drive again. A heavy find stays behind ([14.15](14-rewards.md)). What else it costs is **[Open]**.
 
 ## In a group
 
