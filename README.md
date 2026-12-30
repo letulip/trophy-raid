@@ -38,6 +38,8 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 | 15 | [Finds and places](en/15-finds-and-places.md) | Wrecks, parts, drawings, viewpoints: why to turn off the road, and how a group shares what it finds |
 | 16 | [A raid that changes](en/16-a-raid-that-changes.md) | Chance events, the drone, the raft, high water, and why the same route can surprise you again |
 | 17 | [Rescues](en/17-rescues.md) | Crews in trouble, and four winches for one truck |
+| 18 | [The driver](en/18-the-driver.md) | Branches of skill: one fast or several slowly, and why a skill does not make the car stronger |
+| 19 | [Other games](en/19-other-games.md) | Who is close to us, what they have, what they lack, and their plans for 2027 |
 
 ## How to read the marks
 

@@ -75,7 +75,7 @@ Nothing here gives points, and yet there are four decisions.
 
 ## Who gets it in a group
 
-**15.23. The question. [Open]** Four friends find a wreck with a whole canopy. They load it and bring it to the camp. Whose is it? One of them takes it, everybody gets a copy, or it belongs to the crew?
+**15.23. The question. [Answered in 15.42]** Four friends find a wreck with a whole canopy. They load it and bring it to the camp. Whose is it? One of them takes it, everybody gets a copy, or it belongs to the crew?
 
 | Way | Good | Bad |
 |---|---|---|
@@ -173,10 +173,12 @@ Both ways give the same amount. The difference is what you want: this thing now,
 | A viewpoint, an old camp | A page in the album, news about the road | Everybody | To turn off the road |
 | A crate, a small find | A colour, a sticker, a small part | Everybody, as in Over the Hill | A pleasant surprise |
 | A wreck you can measure | A drawing | Everybody | Works alone and in a small car |
-| A wreck you must haul | The part itself | **[Open]** | Hard work for the whole group |
+| A wreck you must haul | The part itself | Everybody | Hard work for the whole group |
 | Pulling out another crew | News, a hint, help later on ([17.11](17-rescues.md)) | Everybody | To help, not to earn |
 | Fuel, a half shaft, a tyre | The thing itself | One: it is one thing | To drive on |
 
-**15.42. The simplest rule. [Proposal]** What goes to the garage, everybody gets. What is used up on the road is one thing for one car. Then a hauled part also goes to everybody, nobody has anything to quarrel about, and no currency is needed for sharing. The price of the haul is already paid: weight, time and risk. Shares (15.36) remain a spare plan, if this turns out to be dull.
+**15.42. The simplest rule. [Decided]** What goes to the garage, everybody gets. What is used up on the road is one thing for one car. Then a hauled part also goes to everybody, nobody has anything to quarrel about, and no currency is needed for sharing. The price of the haul is already paid: weight, time and risk. Shares (15.36) remain a spare plan, if this turns out to be dull.
 
 **15.43. How much hauling. [Proposal]** One haul in a raid of four stages, two at most, and always by choice. Everything else is found, measured or helped with on the spot. That answers the first doubt in 15.38.
+
+**15.44. Still open. [Open]** What does somebody get who already has this part (a possible answer is in [18.16](18-the-driver.md))? And do we need a currency for anything else besides sharing?

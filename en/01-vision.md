@@ -6,7 +6,7 @@
 
 **1.2. The feeling comes first. [Decided]** What matters is how the car stands on the ground, how it sinks into a rut, how it leans. Pictures matter less. Simple low-poly graphics are fine.
 
-**1.3. Where it stands among other games. [Decided]** Somewhere between two that exist:
+**1.3. Where it stands among other games. [Decided]** Somewhere between those that exist (more in [19. Other games](19-other-games.md)):
 
 | Game | What we like | What is missing for us |
 |---|---|---|

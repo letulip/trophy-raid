@@ -64,4 +64,10 @@ These are the points where an opinion helps most. Answer any of them; you do not
 - **13.38.** Whom would you like to pull out: a small car, a bus, a tank?
 - **13.39.** Building a raft: ten minutes of pleasure, or ten minutes of waiting?
 - **13.40.** You cut your five-door car into a ute, and there is no way back. Does that make the choice interesting, or would you be afraid to touch anything?
-- **13.41.** Four of you bring one canopy home. One of you keeps it, everybody gets a copy, or you trade it at the camp and share the price equally? What would you quarrel about?
+- **13.41.** Four of you bring one canopy home. Everybody gets the part. What should somebody get who already has it?
+
+## The driver and other games
+
+- **13.42.** Should the driver learn from raid to raid, or is it enough that you learn yourself?
+- **13.43.** Which branch would you take first: pilot, navigator, recovery, mechanic, builder or quartermaster?
+- **13.44.** What would have to be here for you to choose this game and not Off-Road With Your Friends or SnowRunner?
