@@ -6,7 +6,7 @@ Most real off-roaders share one recipe: a frame, two axles, an engine, and diffe
 
 ## The parts
 
-**2.1. The frame is the car. [Decided: it stays for a long time. Proposal: the rest]** The frame sets the wheelbase and the class of the car. It can be reinforced. A different length means a different car. Making a frame longer or shorter is not possible for now: the idea is postponed and the question is open. The frame keeps the name, the raid history and the scars.
+**2.1. The frame is the car. [Decided: it stays for a long time. Proposal: the rest]** The frame sets the wheelbase and the class of the car. It can be reinforced. A different length means a different car. Making a frame longer is not possible for now: it comes later, as a separate job in the workshop. Making it shorter is still an open question. The frame keeps the name, the raid history and the scars.
 
 **2.2. What belongs to what. [Proposal]**
 
@@ -16,11 +16,11 @@ Most real off-roaders share one recipe: a frame, two axles, an engine, and diffe
 
 Wheels are interchangeable **[Decided]**, but each set may also simply stay on its own car. Wear travels with the part: worn tyres stay worn on another car. Whether the engine and gearbox can move is **[Open]**.
 
-**2.3. Bodies and cabs. [Decided]** Single or double cab; three- or five-door body; long versions; pickup; ute; the Australian flat tray.
+**2.3. Bodies and cabs. [Decided]** Single, extended or double cab. The extended one has no rear door, only a small window. The double one has its real rear door, whole. Also a three- or five-door body; long versions; pickup; ute; the Australian flat tray.
 
 **2.4. The "chop". [Decided]** A popular real conversion: take a wagon, cut off the back, put a tray or a module there. The rear module is therefore a separate part that can be changed.
 
-**2.5. Few lengths, many combinations. [Decided: one length for each cab. Proposal: the rest]** Rear modules come in two or three standard lengths. A short module goes on the short car with a single cab and on the long one with a double cab. A long module goes only on the long car with a single cab. A short module on a long frame behind one cab looks odd, so it is not allowed. First set to try: three wheelbases, two cabs, four rears (closed body, pickup bed, tray, camper).
+**2.5. Few lengths, many combinations. [Decided: one length for each cab. Proposal: the rest]** Rear modules come in three standard lengths. The shortest, about 1.15 m, goes on the long car with a double cab. The middle one, 1.5 m, goes on the short car with a single cab and on the long one with an extended cab. The long one, 2.1 m, goes only on the long car with a single cab. A bigger cab leaves less room for cargo. A short module on a long frame behind one cab looks odd, so it is not allowed. First set to try: three wheelbases, three cabs, four rears (closed body, pickup bed, tray, camper).
 
 ## What each choice costs
 
