@@ -35,7 +35,7 @@ We are on the first step now: the garage works, the yard does not exist yet.
 | Road | One map, two roads, each can be driven both ways (20.10) | New lands |
 | Ground | Mud, rocks, a ford | Ice, sand, high water |
 | Stuck | A winch and boards | Blocks, ladders, rafts, bridges |
-| Broken | A half shaft, a tyre and a differential | The other units from chapter [6](06-damage-and-repair.md) |
+| Broken | A half shaft, a tyre and a differential. Proposal: a drowned engine too ([6.19](06-damage-and-repair.md)) | The other units from chapter [6](06-damage-and-repair.md) |
 | Looking ahead | The drone (20.13) | Marks from the drone for friends |
 | Supplies | Weight and fuel | Food and water |
 | Wrecks | Find them by ear, one on each stage, each gives a part (20.11) | Hauling: tow a wreck to the camp |

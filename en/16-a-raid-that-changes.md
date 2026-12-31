@@ -144,7 +144,7 @@ Drive the same route three times on different evenings. If the third time is sti
 
 **16.34. The river can carry a car away. [The author's idea]** In Over the Hill the current never does that. Here a wide, full river can. In real life [30 cm of fast water](https://www.weather.gov/safety/flood-turn-around-dont-drown) is enough to carry off most cars.
 
-**16.35. The truck goes first. [The author's idea]** It is heavy, so the river cannot move it so easily. It drives across, turns the winch towards the bank and pulls the cars over one by one, or makes several trips with their loads. This is one more reason to have a truck in the group ([2.9](02-build-your-own-4x4.md)).
+**16.35. The truck goes first. [The author's idea]** It is heavy, so the river cannot move it so easily. It drives across, turns the winch towards the bank and pulls the cars over one by one, or makes several trips with their loads. This is one more reason to have a truck in the group ([2.9](02-build-your-own-4x4.md)). Our two cars differ as well **[Calculated]**: in water 70 cm deep, an empty short car of 1.4 t is swept away by a current of about 2.3 m/s, and a long one with a box, 2 t, by 2.8.
 
 **16.36. A snorkel makes the ford deeper, not safer. [Proposal]** With it the engine does not swallow water, so you can go deeper. But the deeper you go, the more the car floats and the less the tyres hold.
 

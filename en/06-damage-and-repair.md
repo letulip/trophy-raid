@@ -44,3 +44,19 @@ This is how it works in the test mod. There, a "repair camp" is a short stop the
 ## What could come next
 
 **6.18. Candidates. [Open]** On real expeditions the following also break: steering rods, springs, constant-velocity joints, the frame. And tyres, all the time. Each new part has to answer one question: does it add a decision for the player, or only another thing to fix?
+
+## A drowned engine
+
+**6.19. Pulling the car out is one thing, bringing it back to life is another. [The author's idea]** If there is no snorkel and the water is deep, the engine can swallow water. If it stalls in the middle of a ford, first you have to get to the bank, and then you have to revive the engine too. Without a mechanic nearby this is hard.
+
+**6.20. How it is in real life. [Reference]** Off-roaders without a snorkel are usually rated for [500–700 mm](https://www.4x4australia.com.au/opinion/concerns-for-new-4x4s-not-fitted-with-snorkels) of water. If an engine has swallowed water, you must not simply start it again: water in the cylinders does not compress and can break it. [First people dry](https://suncruisermedia.com/blogs/off-road-essentials/curing-hydrolock/) the intake and the ignition, take out the spark plugs and push the water out with the starter. They change the oil too. We have seen excerpts from these pages.
+
+**6.21. How it could work. [Proposal]**
+
+1. **A warning.** The water comes close to the air intake, and the engine begins to choke. You can still stop or back out.
+2. **It swallowed water.** The engine stalls and does not start in the water. The game says at once: "Do not start it, dry it first".
+3. **To the bank.** With the winch: it runs on the battery.
+4. **Dry it.** One action, as with any repair (6.16), but a long one. A beginner manages in about six minutes, a mechanic twice as fast ([18.9](18-the-driver.md)).
+5. **You hurried and started it at once** – the engine is damaged and has half its power until the village.
+
+**6.22. How to avoid it. [Proposal]** Look at the depth and search for a shallower place. Drive slowly: a fast car pushes a wave in front of it. Fit big wheels, the engine is higher on them. Wait until the water goes down. Or switch the engine off beforehand and pull yourself across with the winch: an engine that is off does not swallow water. A snorkel solves all this at once, so it is a good find for the garage. But the car floats with it too ([16.36](16-a-raid-that-changes.md)).
