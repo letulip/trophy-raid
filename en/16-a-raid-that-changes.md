@@ -25,7 +25,7 @@ A good route is a pleasure to drive, but after a few times you know every stone.
 | 16.5 | Trees across the road | Saw them up and pull them away with the winch; find a way round | 5–15 min |
 | 16.6 | Flooded ford | Camp until the water goes down; look for a better place; build a raft; send the truck first (16.35) | 10–20 min |
 | 16.7 | Washed-out road | Fill it or lay ladders; hold the car on a winch and creep along the slope; go round | 5–15 min |
-| 16.8 | Broken bridge | Mend it with logs; ford beside it | 10–20 min |
+| 16.8 | Broken bridge | Mend it with logs (16.37); ford beside it | 3–20 min |
 | 16.9 | Clay after rain | Wait until it dries; unload the car; go tree by tree on the winch | 10–20 min |
 | 16.10 | A truck stuck across the road | Pull it out ([17](17-rescues.md)); go round | 10–20 min |
 | 16.11 | The village has no fuel or no half shafts | Share with friends; save; drive to another village | – |
@@ -147,3 +147,36 @@ Drive the same route three times on different evenings. If the third time is sti
 **16.35. The truck goes first. [The author's idea]** It is heavy, so the river cannot move it so easily. It drives across, turns the winch towards the bank and pulls the cars over one by one, or makes several trips with their loads. This is one more reason to have a truck in the group ([2.9](02-build-your-own-4x4.md)).
 
 **16.36. A snorkel makes the ford deeper, not safer. [Proposal]** With it the engine does not swallow water, so you can go deeper. But the deeper you go, the more the car floats and the less the tyres hold.
+
+## Bridges
+
+**16.37. Build one or repair one. [The author's idea]** On real expeditions this is normal work. You take a chainsaw, fell trees and make the crossing yourself: you mend a broken bridge or build a new one.
+
+**16.38. That is how it was. [Reference]** At the 1988 Camel Trophy on Sulawesi the teams [spent five days just opening the road](https://www.motorsportmagazine.com/archive/article/may-1988/42/camel-trophy/). In one day they sawed through more than 30 fallen trees and cleared a landslide. A bridge collapsed under the Turkish crew. The Belgians broke through the planks of another one and were pulled out with winches.
+
+**16.39. Three states of a bridge. [Proposal]**
+
+| The bridge | What to do | Time |
+|---|---|---|
+| Planks are missing | Move the ones that are left, or cover the holes with your own boards and ladders | 3–5 min |
+| A log is broken | Fell a tree and put a new log in | 10 min |
+| There is no bridge | Lay two logs under each wheel track and a deck on top. Up to six metres, no wider | 15–20 min |
+
+**16.40. Which log will hold. [Calculated]** An estimate with about a threefold margin, for one log under each wheel track and an axle in the middle:
+
+| Car | 4 m gap | 6 m gap |
+|---|---|---|
+| A 4x4, 1.5 t on the axle | 20 cm, weighs about 150 kg | 22 cm, about 270 kg |
+| A loaded truck, 5 t on the axle | 29 cm, about 330 kg | 34 cm, about 600 kg |
+
+That is where the work comes from: you choose a tree by its thickness, and then you have to bring it. You cannot carry 150 kg by hand, so you need the winch. And a bridge made for a light car will break under a truck.
+
+**16.41. How it works in the game. [Proposal]**
+
+- **You choose the tree and where it falls.** A good fall is half the job. After a bad one you drag it with the winch.
+- **You can read the bridge like the car:** it bends and cracks before it breaks. Send the light car first, or unload.
+- **Four are faster:** one saws, one pulls, one takes the log on the far bank. One person can do it all too, only longer.
+- **It stays.** Those behind you will use it, and in the next raid it may still be standing.
+- **The saw has weight,** and it needs petrol and room. Without it you look for a ford or a way round.
+
+A skilled builder does it faster ([18.7](18-the-driver.md)), but anybody can build.

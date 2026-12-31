@@ -61,3 +61,7 @@ Smaller finds, such as a cab, a canopy or a drawing, are in [15. Finds and place
 **3.16. The first version of the game is the garage. [Decided]** Before any raid, we make the garage: build a car, look at it, read its numbers. Then a yard outside, to feel the difference on the move.
 
 **3.17. As little on the screen as possible. [Decided]** The interface is simple and light, but it tells you what you need. The car is the main thing. You see a few numbers all the time and the rest when you point at a part.
+
+**3.18. Want a whole one? Take a new car. [Decided for the first version]** A cut cannot be undone ([2.13](02-build-your-own-4x4.md)). So in the garage you can always make a new car, short or long, and start again. The old one stays. Later, when there are raids, a new car will have to be earned (3.6) or put together from finds ([15.45](15-finds-and-places.md)).
+
+**3.19. General numbers in a line of their own. [The author's idea]** What belongs to the whole car does not hang around it. It stands in one place at the top of the screen: weight, clearance, approach and departure angles, the crest angle, torque. Around the car stays only what has its own place on it: weight on the axles and the centre of mass. You can hide those, and the line stays.

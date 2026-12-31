@@ -26,7 +26,7 @@ So far the whole game has been about the car. But somebody sits behind the wheel
 
 ## The branches
 
-**18.7. Six branches. [Proposal]**
+**18.7. Six branches. [Proposal, only a draft for now]** Each branch will be worked out in detail later.
 
 | Branch | Beginner | Master |
 |---|---|---|
@@ -89,6 +89,37 @@ Everybody has the same number of points. "One branch fast or several slowly" com
 | Motor Town | The driver's level grows with kilometres. Players [advise](https://steamcommunity.com/app/1369670/discussions/0/603018985919785338) racing up and down one highway | We give nothing for kilometres |
 
 For Project Zomboid and Motor Town we have seen only excerpts of the pages, not the pages themselves.
+
+## Getting tired
+
+**18.20. The pilot gets tired. [The author's idea]** Coffee or an energy drink wins you some more time. After that you have to make camp.
+
+**18.21. What it is for. [Proposal]** Without sleep, a bed in the car is only extra weight. If the driver gets tired, a night's camp has a meaning and the living module has a job ([2.11](02-build-your-own-4x4.md)). But it must not be a timer that hurries you. You drive a normal stage fresh. You get tired when things go wrong: you got stuck, dug, repaired, looked for a way round.
+
+**18.22. How much. [Proposal]** A stage is 40–80 minutes, and after a camp the driver is fresh.
+
+| What | How much it gives |
+|---|---|
+| A full rest in a camp | About 90 minutes |
+| The first coffee or energy drink | 20 minutes more |
+| The second | 10 more |
+| The third | Nothing |
+
+Coffee is made at a stop: five minutes, water and a stove. An energy drink works on the move, but you have only a few cans.
+
+**18.23. You rest as well as you sleep. [Proposal]**
+
+| Place | Rest |
+|---|---|
+| A bed in the module | Full, in any weather |
+| A tent | Full, but it has to be put up and packed |
+| The seat | Half |
+
+**18.24. What a tired driver sees. [Proposal]** First the driver yawns and takes longer with the tools. Then the edges of the screen go dark, and the eyes close for a moment. We never take the wheel away from the player, and the warning comes long before ([1.5](01-vision.md)). In a group everybody gets tired at about the same time, so they camp together. A crew of two can take turns: one drives, the other sleeps.
+
+**18.25. Coffee in real life. [Reference]** In a simulator test, caffeine and a nap of under 15 minutes, each on its own, held off sleepiness for [about an hour](https://pubmed.ncbi.nlm.nih.gov/9401427/). In another test, an energy drink after two hours on the road still helped [in the third and fourth hours](https://pubmed.ncbi.nlm.nih.gov/21063868/). We have seen only excerpts of these papers.
+
+**18.26. What we are afraid of. [Open]** Tiredness easily turns into one more dull bar. The first thing to test: is it more interesting to decide where to spend the night, or does everybody just carry a crate of cans? In a calm mode it can be switched off.
 
 ## What else to think about
 

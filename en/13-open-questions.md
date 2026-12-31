@@ -71,3 +71,10 @@ These are the points where an opinion helps most. Answer any of them; you do not
 - **13.42.** Should the driver learn from raid to raid, or is it enough that you learn yourself?
 - **13.43.** Which branch would you take first: pilot, navigator, recovery, mechanic, builder or quartermaster?
 - **13.44.** What would have to be here for you to choose this game and not Off-Road With Your Friends or SnowRunner?
+
+## Suspension, wrecks, bridges, sleep
+
+- **13.45.** Axles or independent suspension: which would you take for mud, and which for rocks? Why?
+- **13.46.** A car from four wrecks in four raids: right, too few or too many?
+- **13.47.** Fell a tree, drag it with the winch, lay the log: are twenty minutes for a bridge fun or too long?
+- **13.48.** The driver gets tired, and coffee helps only for a while. A reason to make camp, or one more annoying bar?

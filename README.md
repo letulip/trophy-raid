@@ -22,7 +22,7 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 | # | Document | What it is about |
 |---|---|---|
 | 1 | [Vision](en/01-vision.md) | What we want to feel, and what we do not want |
-| 2 | [Build your own 4x4](en/02-build-your-own-4x4.md) | Frames, cabs, rear modules, what each choice costs, and what cannot be undone |
+| 2 | [Build your own 4x4](en/02-build-your-own-4x4.md) | Frames, axles and suspension, cabs, rear modules, what each choice costs, and what cannot be undone |
 | 3 | [Garage and rewards](en/03-garage-and-rewards.md) | The first car, new chassis, finds, and a garage that shows its numbers |
 | 4 | [The raid](en/04-the-raid.md) | Stages, camps, saving, evacuation |
 | 5 | [Game modes](en/05-game-modes.md) | Solo, team, competition |
@@ -35,10 +35,10 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 | 12 | [Real expeditions](en/12-real-expeditions.md) | How it goes in real life, with sources |
 | 13 | [Open questions](en/13-open-questions.md) | **Start here if you want to argue** |
 | 14 | [Rewards](en/14-rewards.md) | A plaque for the raid, parts from the road, and how the rules can be abused |
-| 15 | [Finds and places](en/15-finds-and-places.md) | Wrecks, parts, drawings, viewpoints: why to turn off the road, and how a group shares what it finds |
-| 16 | [A raid that changes](en/16-a-raid-that-changes.md) | Chance events, the drone, the raft, high water, and why the same route can surprise you again |
+| 15 | [Finds and places](en/15-finds-and-places.md) | Wrecks, parts, drawings, viewpoints: why to turn off the road, how a group shares what it finds, and a whole car built from wrecks |
+| 16 | [A raid that changes](en/16-a-raid-that-changes.md) | Chance events, the drone, rafts and bridges, high water, and why the same route can surprise you again |
 | 17 | [Rescues](en/17-rescues.md) | Crews in trouble, and four winches for one truck |
-| 18 | [The driver](en/18-the-driver.md) | Branches of skill: one fast or several slowly, and why a skill does not make the car stronger |
+| 18 | [The driver](en/18-the-driver.md) | Branches of skill: one fast or several slowly, why a skill does not make the car stronger, and what to do when the driver is tired |
 | 19 | [Other games](en/19-other-games.md) | Who is close to us, what they have, what they lack, and their plans for 2027 |
 
 ## How to read the marks

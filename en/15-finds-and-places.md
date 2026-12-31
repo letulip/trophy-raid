@@ -181,4 +181,27 @@ Both ways give the same amount. The difference is what you want: this thing now,
 
 **15.43. How much hauling. [Proposal]** One haul in a raid of four stages, two at most, and always by choice. Everything else is found, measured or helped with on the spot. That answers the first doubt in 15.38.
 
-**15.44. Still open. [Open]** What does somebody get who already has this part (a possible answer is in [18.16](18-the-driver.md))? And do we need a currency for anything else besides sharing?
+**15.44. Still open. [Open]** What does somebody get who already has this part (possible answers are in 15.47 and [18.16](18-the-driver.md))? And do we need a currency for anything else besides sharing?
+
+## A car built from wrecks
+
+**15.45. A whole car, piece by piece. [The author's idea]** As in Test Drive Unlimited 2: you find old wrecks along the roads, and step by step they become a car. Here each wreck gives its own part, and a real car grows in the garage: first a bare frame on stands, then axles, an engine, a cab.
+
+**15.46. How many parts. [Proposal]** Four: the frame, the axles, the engine with its gearbox, the cab. A raid has one haul, two at most (15.43), and everybody gets it (15.42).
+
+| Parts | Raids with one haul each | Hours, roughly |
+|---|---|---|
+| 4 | 4 | 16 |
+| 6 | 6 | 24 |
+| 10 | 10 | 40 |
+
+A raid here is four stages of an hour. Four parts are a real goal, but not an endless one. Ten are already a job.
+
+**15.47. How it lives with the rest. [Proposal]**
+
+- **An ordinary car** comes for a raid ([3.6](03-garage-and-rewards.md)). **Wrecks build a special one** that you cannot get any other way: an old expedition car, a truck, one with unusual axles.
+- **There are no spare parts of it.** A wreck gives the part you do not have yet. You found the cab before the frame? It waits in a corner of the garage.
+- **The raid itself tells you where to look:** a diary in an old camp, a rumour in a village, the view from a lookout. No need to search the map blindly.
+- **Small parts come off on the spot,** but the frame has to be carried or towed. That is the last, big raid for it.
+
+**15.48. What we do not know. [Open]** Friends are missing different parts: what does one shared wreck give? The simplest answer is that each gets their own. And does the car stay rusty until you restore it yourself?

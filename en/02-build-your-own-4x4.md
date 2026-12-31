@@ -6,7 +6,7 @@ Most real off-roaders share one recipe: a frame, two axles, an engine, and diffe
 
 ## The parts
 
-**2.1. The frame is the car. [Decided: it stays for a long time. Proposal: the rest]** The frame sets the wheelbase and the class of the car. It can be reinforced, but not stretched: a different length means a different car. The frame keeps the name, the raid history and the scars.
+**2.1. The frame is the car. [Decided: it stays for a long time. Proposal: the rest]** The frame sets the wheelbase and the class of the car. It can be reinforced. A different length means a different car. Making a frame longer or shorter is not possible for now: the idea is postponed and the question is open. The frame keeps the name, the raid history and the scars.
 
 **2.2. What belongs to what. [Proposal]**
 
@@ -20,7 +20,7 @@ Wheels are interchangeable **[Decided]**, but each set may also simply stay on i
 
 **2.4. The "chop". [Decided]** A popular real conversion: take a wagon, cut off the back, put a tray or a module there. The rear module is therefore a separate part that can be changed.
 
-**2.5. Few lengths, many combinations. [Proposal]** Rear modules come in two or three standard lengths. A short module fits behind a two-seat cab or a double cab. First set to try: three wheelbases, two cabs, four rears (closed body, pickup bed, tray, camper).
+**2.5. Few lengths, many combinations. [Decided: one length for each cab. Proposal: the rest]** Rear modules come in two or three standard lengths. A short module goes on the short car with a single cab and on the long one with a double cab. A long module goes only on the long car with a single cab. A short module on a long frame behind one cab looks odd, so it is not allowed. First set to try: three wheelbases, two cabs, four rears (closed body, pickup bed, tray, camper).
 
 ## What each choice costs
 
@@ -78,3 +78,37 @@ After the cut, the back is a place for modules: today a tray, tomorrow a closed 
 **2.17. People really do this. [Reference]** There was [a kit](https://www.fwi.co.uk/machinery/4x4s/690-conversion-kit-turns-land-rover-discoverys-into-pickup-trucks) to turn a Land Rover Discovery into a pickup: cut the floor and the roof, then close the cab with a new back wall. One owner of [a Mitsubishi Pajero](https://topwiretraveller.com/pajero-ute-conversion/) cut off the back half and used pieces of the old rear doors to finish the cab.
 
 **2.18. Not the factory, but you. [Decided]** We do not ask whether such a car was ever sold. We ask whether somebody with a saw and a welder could make it, and people make almost anything. The game only sets the limits: where you may cut, what fits where and what it weighs.
+
+## Frame, axles, suspension
+
+**2.19. How the car is put together. [Decided]** The frame is the base. The axles hang under it between the wheels, and the suspension joins them to the frame. The body stands on top, and under it the frame can hardly be seen.
+
+**2.20. Kinds of suspension. [The author's idea; the second kind is a proposal]**
+
+| Front | Rear | Who is built this way |
+|---|---|---|
+| Axle on leaf springs | Axle on leaf springs | The [M1078](https://en.wikipedia.org/wiki/Family_of_Medium_Tactical_Vehicles) truck |
+| Axle on coil springs | Axle on coil springs | [Suzuki Jimny](https://en.wikipedia.org/wiki/Suzuki_Jimny), [Ineos Grenadier](https://en.wikipedia.org/wiki/Ineos_Grenadier) |
+| Independent | Axle on leaf springs | The author's own third kind |
+| Independent | Independent | [Humvee](https://en.wikipedia.org/wiki/Humvee) |
+
+**2.21. And today? [Reference]** There is no single recipe:
+
+- The Land Cruiser 250 and its bigger relative, the 300 series: [independent in front, an axle on coil springs at the back](https://autos.yahoo.com/look-under-2024-toyota-land-200000932.html). The [new Pajero](https://en.wikipedia.org/wiki/Mitsubishi_Pajero) is described the same way.
+- Land Cruiser 70: [axles at both ends, coil springs in front, leaf springs at the back](https://www.carexpert.com.au/toyota/landcruiser-70-series/2024/gxl/handling-and-mechanics).
+- The new [Defender](https://en.wikipedia.org/wiki/Land_Rover_Defender_%28L663%29) has no frame at all: its body carries the load.
+
+So the axle and the spring are two different choices: what holds the wheels, and what it hangs on.
+
+**2.22. What each one costs. [Proposal]** There should be no winner.
+
+| | Good at | Pays with |
+|---|---|---|
+| Axles | One wheel goes up, the other goes down, and the room under the axle does not change with the load. Easier to repair | The differential hangs low and hits rocks. A heavy axle jumps on bumps |
+| Independent | The differential sits up at the frame, softer on bumps | Load and sag eat the clearance. More parts that can bend |
+| Leaf springs | Carry a load well, simple, one leaf can be replaced | Hard when empty |
+| Coil springs | Long travel, softer | A heavy module needs other, stiffer ones |
+
+**2.23. Portal axles. [The author's idea, some day]** Such an axle has a gear at each wheel, so the axle itself sits higher than the wheel centres. A [Unimog](https://www.mercedes-benz-trucks.com/en_AU/models/unimog-off-road/driving-concept/portal-axles.html) is made like this, and a Humvee has similar gears in its hubs: its clearance is [41 cm](https://en.wikipedia.org/wiki/Humvee). The price could be weight, costly mistakes and four more units that heat up and leak. A rare find, not a part from the list.
+
+**2.24. Can you change the suspension? [Open]** In the first version of the garage, as often as you like, to compare. Later there are two ways: it stays with the frame for good (2.2), or it is a big job in the workshop. In real life people do put an axle in place of independent suspension, but that means welding, not one evening with spanners.
