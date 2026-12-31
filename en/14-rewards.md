@@ -50,6 +50,8 @@ None of them makes a car stronger. They are for looking at.
 
 **14.10. Grinders are welcome here. [Proposal]** Somebody who loves repeating can collect marks: the same raid alone, in a short car, without a single village repair. It gives them a goal and takes nothing from anybody else.
 
+**14.23. See all the sights. [Decided: there will be such an achievement. Proposal: what counts]** Every map has a few places that are always there ([15.57](15-finds-and-places.md)). Find them all and photograph each one, and you get the achievement. A photo counts if both the place and your car are in it. The first car will not reach the hardest ones, so the collection takes more than one raid.
+
 ## How the rules can be abused
 
 **14.11. Weak spots and answers. [Proposal]**

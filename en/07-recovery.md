@@ -81,3 +81,12 @@ These are the best figures, with the rope nearly all out. With a full drum, coun
 **7.15. A light car cannot save a truck. [Proposal]** The truck needs 86 kN out of mud to the hubs. By our estimate a 2.6-tonne car holds on to the ground with 23 kN at best; after that it slides towards the truck. It takes blocks, or several cars tied to trees.
 
 **7.16. No trees around? [Reference]** Another car, a buried log, or a ground anchor of 14–18 kg.
+
+## A clay descent
+
+**7.17. Down by yourself, back on the winch. [Decided: we want such descents. Proposal: how]** A side road ends in a steep clay descent. The car slides down by itself, but it will not climb back up the clay.
+
+- **The way back is from tree to tree.** The rope is 27 m long (7.8), so strong trees stand along the descent no more than 20–25 m apart. Two hundred metres take about ten pulls.
+- **You can see it in advance:** the rut is smooth, no tracks lead up, and a tree has a groove from a rope.
+- **There is always a second way out,** but you have to know it or find it.
+- **The raid road has none of this,** only the side roads do ([21.4](21-first-map.md)).

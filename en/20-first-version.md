@@ -138,7 +138,7 @@ When the skills arrive, a beginner's card will be simpler than the one everybody
 
 The lower one makes two stages. The upper one is longer, so we divide it into three instead of cutting it short: whoever chooses the ridge drives longer. The camps are in place now, the raids are counted again in 20.21, and every stage is laid out in chapter [21](21-first-map.md). The road between the camps we invent. The mountains come from open height maps, and the ruts, rocks and fords are made by hand. The lengths are from [OpenStreetMap](https://www.openstreetmap.org/copyright).
 
-**20.19. Wrecks where a car could really have been left. [The author's idea]** At a ford, below a cliff, in an overgrown clearing. Under this pass hikers [found](https://privetsochi.ru/blog/walking/75493.html) abandoned guns and a GAZ-AA truck in 1974. So far this is the only account of it. But a good story starts with a find like that.
+**20.19. Wrecks where a car could really have been left. [The author's idea]** At a ford, below a cliff, in an overgrown clearing. Under this pass hikers [found](https://privetsochi.ru/blog/walking/75493.html) abandoned guns and a GAZ-AA truck in 1974. So far this is the only account of it. But a good story starts with a find like that. The truck always stands in the same place **[Decided]**: it is a sight ([15.57](15-finds-and-places.md)), not a random wreck.
 
 **20.20. What comes after it. [The author's idea]** The second map is the "110th winter road", an old road north of Lake Baikal. It was [cut through in 1975](https://promalp.baikal.ru/content/ne-tolko-110-y-km-ili-dyuzhina-vpechatleniy-ot-poezdki-vokrug-baykala) for the building of the BAM railway. The third is the country right by Baikal where the Camel Trophy passed in 1990. They meet at a barge across the lake, between Ust-Barguzin and the village of Zama: one raid ends with loading, the other begins with unloading **[Decided]**. This crossing is invented, although trucks for the BAM really were [loaded onto barges](https://arigus.tv/news/society/135476-doroga-na-bam-million-kilometrov-za-plechami/) in Ust-Barguzin. We come back to Baikal when the first map is sorted out.
 
@@ -150,7 +150,7 @@ This is a start, not a law: we will drive the map and correct it.
 
 There are now 12 ways from A to B in one direction: the shortest is 13 km, the longest 28 **[Calculated]**. The difficulty of the side roads is worked out from the relief; nobody has checked it in a car yet.
 
-**20.22. You turned off, you found something. [Decided: we start with this]** There are 24 places for wrecks, but only one wreck per stage in a raid. So most of the time there is none at the end of a side road. Driving a kilometre and a half over rocks to an empty clearing hurts. That is why every place always has something, and a wreck comes on top of it:
+**20.22. You turned off, you found something. [Decided: we start with this]** There are 23 places where a wreck may stand, but only one wreck per stage in a raid. The GAZ-AA is not one of them; it is always there. So most of the time there is none at the end of a side road. Driving a kilometre and a half over rocks to an empty clearing hurts. That is why every place always has something, and a wreck comes on top of it:
 
 | Place | What is always there |
 |---|---|
@@ -170,6 +170,7 @@ The page and the plaque are given once; the view and the hint, every time.
 | The sound of a chainsaw | The road is being cleared, or there are loggers ahead |
 | Muddy water in a ford | Somebody has just crossed, or it is raining upstream |
 | A light at night | The village is not far now |
+| A red light on a mast | The pass is there **[Decided]** |
 
 **20.24. Who comes here. [Decided: we start with this]** People who have something to do on this pass. Each knows their own piece of the road:
 
@@ -191,9 +192,11 @@ A car, a voice on the radio and a light in a window are enough to begin with. Pe
 
 | When | What |
 |---|---|
-| Together with the map | The village, the ranger post, bridges, cabins, the clearing, memorials, signs and views |
+| Together with the map | The village, the ranger post, bridges, cabins, the clearing, memorials, signs and views, the mast with a red light |
 | In the first version | The traces from 20.23, forest sounds, birds, a voice on the radio, a random wreck |
 | After the first drives | A stuck crew (20.15), deer and boars |
 | Later | A timber truck that drives itself, people who walk |
+
+We draw all of this ourselves, and the small things as a set in which each one has variants **[Decided]**.
 
 A car that drives itself through mud and rocks is the most expensive thing on this list. So at first everybody you meet is standing still.

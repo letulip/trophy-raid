@@ -50,7 +50,7 @@ These are the points where an opinion helps most. Answer any of them; you do not
 - **13.27.** Do you miss a currency if there is none?
 - **13.28.** You find a good canopy on a wreck. Do you load it and carry it for an hour, or take the drawing and drive on?
 - **13.29.** Which place would make you turn off the road: a viewpoint, a wreck, an old camp, somebody in trouble, something strange?
-- **13.30.** Hints in the world only, or marks on the map?
+- **13.30.** Hints in the world only, or marks on the map? For now we have decided on both ([16.42](16-a-raid-that-changes.md)).
 - **13.31.** Should some finds be missable, so that you have to come back?
 - **13.32.** How would you cheat this system? Tell us the first trick that comes to mind.
 

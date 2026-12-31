@@ -13,6 +13,7 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 - There is no garage on the way. What you packed is what you have.
 - Things wear, bend and break, but they warn you first, and you can fix them with what you carry.
 - On the way there are places worth a detour: a viewpoint, an old camp, a wreck with a part you can take home.
+- Not every road is on the map. You find the others yourself or hear about them from people.
 - The route stays, but every raid is different: fallen trees, a flood, a stuck truck. A drone helps you look ahead.
 - Friends are not copies of you: one scouts, one carries spares, one carries fuel, one carries the winch.
 - The goal is an adventure, not punishment.
@@ -27,16 +28,16 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 | 4 | [The raid](en/04-the-raid.md) | Stages, camps, saving, evacuation |
 | 5 | [Game modes](en/05-game-modes.md) | Solo, team, competition, and what happens when the car with the spares stops |
 | 6 | [Damage and repair](en/06-damage-and-repair.md) | What breaks, how you know, how you fix it |
-| 7 | [Recovery](en/07-recovery.md) | Winches, pulley blocks, boards, ladders |
+| 7 | [Recovery](en/07-recovery.md) | Winches, pulley blocks, boards, ladders, and a clay descent with no way back except on the winch |
 | 8 | [Ground and tyres](en/08-ground-and-tyres.md) | Mud, digging in, tyres, sixteen surfaces, what rain and sun do to them, and who has it harder in a convoy |
 | 9 | [Fuel and supplies](en/09-fuel-and-supplies.md) | Real consumption from our logs, what to pack |
 | 10 | [Weight and balance](en/10-weight-and-balance.md) | What modules weigh and what that does to the car |
 | 11 | [What the mod already shows](en/11-what-the-mod-shows.md) | Rules that have been driven, and rules that have not |
 | 12 | [Real expeditions](en/12-real-expeditions.md) | How it goes in real life, with sources |
 | 13 | [Open questions](en/13-open-questions.md) | **Start here if you want to argue** |
-| 14 | [Rewards](en/14-rewards.md) | A plaque for the raid, parts from the road, and how the rules can be abused |
-| 15 | [Finds and places](en/15-finds-and-places.md) | Wrecks, parts, drawings, viewpoints: why to turn off the road, how a group shares what it finds, and wrecks you find by ear that open new cars |
-| 16 | [A raid that changes](en/16-a-raid-that-changes.md) | Chance events, the drone, rafts and bridges, high water, and why the same route can surprise you again |
+| 14 | [Rewards](en/14-rewards.md) | A plaque for the raid, parts from the road, an achievement for all the sights of a map, and how the rules can be abused |
+| 15 | [Finds and places](en/15-finds-and-places.md) | Wrecks, parts, drawings, viewpoints: why to turn off the road, how a group shares what it finds, wrecks you find by ear that open new cars, and roads that are not on the map |
+| 16 | [A raid that changes](en/16-a-raid-that-changes.md) | Chance events, hints on the map and when they are wrong, the drone, rafts and bridges, high water, and why the same route can surprise you again |
 | 17 | [Rescues](en/17-rescues.md) | Crews in trouble, and four winches for one truck |
 | 18 | [The driver](en/18-the-driver.md) | Branches of skill: one fast or several slowly, why a skill does not make the car stronger, what a beginner and a master see, and what to do when the driver is tired |
 | 19 | [Other games](en/19-other-games.md) | Who is close to us, what they have, what they lack, and their plans for 2027 |

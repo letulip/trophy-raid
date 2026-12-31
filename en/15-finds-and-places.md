@@ -45,7 +45,7 @@ So a player in a short car never leaves with nothing, and a player with a truck 
 | 15.14 | A hard section off the road | A climb, a gully, a bog with a sign at the end | A mark, for those who like it hard |
 | 15.15 | A beautiful or strange place | A waterfall, ruins, an aeroplane in the jungle | A photo for the raid album |
 
-**15.16. How you learn about it. [Proposal]** Not from an icon on the map, but from the world: a rut that turns off, a sign, a photograph in a village, a flash of metal on a slope, a story from somebody you helped. The map gets its mark only after you have been there.
+**15.16. How you learn about it. [Proposal]** Not from an icon on the map, but from the world: a rut that turns off, a sign, a photograph in a village, a flash of metal on a slope, a story from somebody you helped. The map gets its mark when you have been there or when people have told you about the place ([16.42](16-a-raid-that-changes.md)).
 
 **15.17. How many. [Proposal]** For one stage of 40 to 80 minutes:
 
@@ -236,3 +236,27 @@ A driver needs about as long to learn everything ([18.11](18-the-driver.md)).
 **15.54. A saw for the first raid. [The author's idea]** You cannot cut a car at once, only after you finish the first raid. This is the right order **[the AI helper's opinion]**: first you get to know the car whole, and then you decide what to cut off it for good ([2.13](02-build-your-own-4x4.md)). If you want everything at once, there is the open garage ([14.5](14-rewards.md)).
 
 **15.55. A new place every time, but you can always get there. [Decided: random and within reach. Proposal: how]** We choose the places by hand, five on each stage, and chance decides which one has the wreck today. Every place is tested on the short car without a single found part, in both directions. And from at least one point of the road you can hear the hum. The same place never comes up twice in a row. The first map also has hard places, for a prepared car: [20.21](20-first-version.md).
+
+## What is not on the map
+
+**15.56. Not every road is on the map. [Decided: we hide about two thirds. Proposal: how]** An expedition is there to find ways, not just to drive along a map. If you do not search, you lose nothing: the raid is drawn whole, from village to village.
+
+| On the map | What it is |
+|---|---|
+| A solid line | The raid road, the camps, the villages |
+| An old dashed line | There was a road. Whether you can drive it now, nobody knows |
+| Nothing | Most side roads. Drive one yourself, and its line appears and stays for good |
+
+You learn about a hidden road from people ([16.42](16-a-raid-that-changes.md)) or from traces: wood chips, a rut, a piece of cable.
+
+**15.57. The sights. [Decided: always there, a few on each map. The author likes these five so far]** A wreck is in a new place every time, but the sights never move. They are not on the map. For the Grachevsky pass:
+
+| What | Where |
+|---|---|
+| A dolmen: a small stone house with a round window | Beyond the village on the pass |
+| A collapsed wooden bridge of a narrow-gauge railway | On the old embankment at the mouth of the gorge |
+| A fire tower, higher than the forest | On the summit by camp 1 |
+| A geologists' tunnel with a mine cart | In the gorge east of camp 2 |
+| The 1942 GAZ-AA truck | By the last climb ([21.10](21-first-map.md)) |
+
+One for each level of difficulty, from easy to almost impassable **[Proposal]**. The truck was found by hikers ([20.19](20-first-version.md)); we invented the other four. All five together give an achievement ([14.23](14-rewards.md)).

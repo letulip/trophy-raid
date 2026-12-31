@@ -149,8 +149,8 @@ The landslide is real: in 1999 the cyclists took [50 minutes](https://leoisakov.
 |---|---|---|
 | 0–0.2 | Up to 20° at once | The clearing below is the last good place to get ready |
 | 0.3–1.6 | **Rock steps one after another, +260 m** | Low range, lockers, you choose every rock |
-| 1.1 | The turn to the 1942 GAZ-AA truck, 400 m | The main prize of the map, with the hardest way in |
-| 1.3–1.6 | The pipeline clearing, the gas workers' cabin, a view | The forest has ended, there is sky all around |
+| 1.1 | The turn to the 1942 GAZ-AA truck, 400 m | The main prize of the map, always there. The way in is the hardest |
+| 1.3–1.6 | The pipeline clearing, the gas workers' cabin, a view. A mast with a red light stands nearby **[Decided]** | The forest has ended, there is sky all around. This is the light you were driving to |
 | 1.7 | The top, 1355 m | The hardest part is behind you |
 | 1.7–2.5 | A level ridge, rocks in black soil | Slippery, but no longer frightening |
 | 2.5 | The memorials | You stop |
@@ -176,12 +176,12 @@ The short way takes nothing from you: it is easier and quicker, but it has no vi
 | Stage | Easy places | Hard ones |
 |---|---|---|
 | L1 | The gardens behind the village, the clearing above the camp | The road above the village, the end of the old trail |
-| L2 | The level saddle | The old campsite across the river, the clearing on the ridge, the GAZ-AA |
+| L2 | The level saddle | The old campsite across the river, the clearing on the ridge |
 | U1 | The flat place above the river, the clearing beyond the gully | The felling site, the loggers' road |
 | U2 | The end of the logging track by camp 1 | The summit with a road, the lower log yard, the steep track |
 | U3 | The forest behind the ridge | The ledge below the summit, the far ledge, the level spur |
 
-The short way has an easy place of its own, the logging track at Ambar-Depe. Three more, the farthest ones, are for those who want more.
+The short way has an easy place of its own, the logging track at Ambar-Depe. Three more, the farthest ones, are for those who want more. That makes 23. The GAZ-AA does not count: it is always there ([15.57](15-finds-and-places.md)).
 
 **21.13. In what order to build. [Proposal]**
 

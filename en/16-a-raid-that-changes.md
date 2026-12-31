@@ -71,6 +71,24 @@ Fresh wood is full of water: in [one study](https://agris.fao.org/search/en/reco
 
 Whether this depends on the mode is **[Open]**. In competition, for example, everybody could get the same news.
 
+**16.42. A hint shows on the map. [Decided: a piece of the map lights up or a mark appears. Proposal: which]** Somebody tells you about a place and points at the map. The mark stays, and next to it is written who said it and when:
+
+| Mark | When |
+|---|---|
+| A piece of road, the first 400–600 m from the turn | They have driven there themselves |
+| A circle half a kilometre wide | They know only roughly: the place is somewhere inside |
+| A cross | There is no way through |
+
+From there you search yourself.
+
+**16.43. The map and the people are sometimes wrong. [Decided: yes, they can be. Proposal: how to keep it fair]** The map is old, a local mixed up the turns, or a landslide came down after you talked. To keep it an adventure and not a trick:
+
+- **The raid can always be driven.** Such mistakes happen only on side roads.
+- **You can hear and see the doubt.** An old road is a dashed line. "We drove it yesterday": trust it. "Somebody drove there five years ago, I think": check it.
+- **No more than one wrong hint in a raid.**
+- **A mistake costs time, not the car.** You see the trouble before the point of no return.
+- **You correct the map.** You got as far as the landslide, so you put a cross there.
+
 ## The drone
 
 **16.22. We have one. [Decided]** It is the 21st century, and everybody takes a quadcopter along. You send it up and look at the road ahead. The author likes this in Over the Hill and wants to keep it.
