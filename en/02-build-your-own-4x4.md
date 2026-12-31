@@ -12,7 +12,7 @@ Most real off-roaders share one recipe: a frame, two axles, an engine, and diffe
 
 | Stays with the frame | Moved between cars in the garage | Carried on the road |
 |---|---|---|
-| Wheelbase, class, reinforcements, axles, suspension | Cab, rear module, wheels, winch, guards | Spares, fuel, water, blocks, boards |
+| Wheelbase, class, reinforcements | Suspension with its axles, cab, rear module, wheels, winch, guards | Spares, fuel, water, blocks, boards |
 
 Wheels are interchangeable **[Decided]**, but each set may also simply stay on its own car. Wear travels with the part: worn tyres stay worn on another car. Whether the engine and gearbox can move is **[Open]**.
 
@@ -111,4 +111,13 @@ So the axle and the spring are two different choices: what holds the wheels, and
 
 **2.23. Portal axles. [The author's idea, some day]** Such an axle has a gear at each wheel, so the axle itself sits higher than the wheel centres. A [Unimog](https://www.mercedes-benz-trucks.com/en_AU/models/unimog-off-road/driving-concept/portal-axles.html) is made like this, and a Humvee has similar gears in its hubs: its clearance is [41 cm](https://en.wikipedia.org/wiki/Humvee). The price could be weight, costly mistakes and four more units that heat up and leak. A rare find, not a part from the list.
 
-**2.24. Can you change the suspension? [Open]** In the first version of the garage, as often as you like, to compare. Later there are two ways: it stays with the frame for good (2.2), or it is a big job in the workshop. In real life people do put an axle in place of independent suspension, but that means welding, not one evening with spanners.
+**2.24. You can change the suspension. [Decided: it can be changed. Proposal: where, and what it costs]** Only in the garage, not on a raid.
+
+| For | Against |
+|---|---|
+| One car can be prepared for different raids | The car loses its character: one thing today, another tomorrow |
+| You are not afraid to try and compare | One more thing to think about before every raid |
+
+To let the car stay itself, suspensions can be opened like parts: you start with one and find the others.
+
+**2.25. The garage shows what it gives. [Decided]** Put a suspension on, and you see how far the car sinks under its load, how high one wheel can go while the others stay on the ground, and how much clearance is left. So you know what to expect before the raid. Then you can drive out next to the garage and try what you have built ([3.16](03-garage-and-rewards.md)).

@@ -75,6 +75,6 @@ These are the points where an opinion helps most. Answer any of them; you do not
 ## Suspension, wrecks, bridges, sleep
 
 - **13.45.** Axles or independent suspension: which would you take for mud, and which for rocks? Why?
-- **13.46.** A car from four wrecks in four raids: right, too few or too many?
+- **13.46.** You find wrecks by ear: 10 for the long car, 14 for the longest, 20 for the truck. Right, too few or too many?
 - **13.47.** Fell a tree, drag it with the winch, lay the log: are twenty minutes for a bridge fun or too long?
 - **13.48.** The driver gets tired, and coffee helps only for a while. A reason to make camp, or one more annoying bar?

@@ -181,27 +181,44 @@ Both ways give the same amount. The difference is what you want: this thing now,
 
 **15.43. How much hauling. [Proposal]** One haul in a raid of four stages, two at most, and always by choice. Everything else is found, measured or helped with on the spot. That answers the first doubt in 15.38.
 
-**15.44. Still open. [Open]** What does somebody get who already has this part (possible answers are in 15.47 and [18.16](18-the-driver.md))? And do we need a currency for anything else besides sharing?
+**15.44. Still open. [Open]** What does somebody get who already has this part (a possible answer is in [18.16](18-the-driver.md))? And do we need a currency for anything else besides sharing?
 
-## A car built from wrecks
+## Wrecks that open new cars
 
-**15.45. A whole car, piece by piece. [The author's idea]** As in Test Drive Unlimited 2: you find old wrecks along the roads, and step by step they become a car. Here each wreck gives its own part, and a real car grows in the garage: first a bare frame on stands, then axles, an engine, a cab.
+**15.45. Find a wreck by ear. [The author's idea]** As in Test Drive Unlimited 2. The wreck is not on the map, and it does not glow. But when you are near, it hums, much like a meteorite in Over the Hill: the closer you are, the louder it gets. You find it and see: "3 of 10". You get no parts for it, only the count goes up.
 
-**15.46. How many parts. [Proposal]** Four: the frame, the axles, the engine with its gearbox, the cab. A raid has one haul, two at most (15.43), and everybody gets it (15.42).
+**15.46. Enough of them open a car. [The author's idea: the order and 10–20 wrecks. Proposal: how many for which]** You get a new frame, and you build a car on it from the start. Each next one is longer and needs more wrecks.
 
-| Parts | Raids with one haul each | Hours, roughly |
+| Car | Like the Defender | Wrecks |
 |---|---|---|
-| 4 | 4 | 16 |
-| 6 | 6 | 24 |
-| 10 | 10 | 40 |
+| Short | 90 | You have it from the start |
+| Long | 110 | 10 |
+| The longest | 130 | 14 |
+| Truck | – | 20 |
 
-A raid here is four stages of an hour. Four parts are a real goal, but not an endless one. Ten are already a job.
+**15.47. Find it, strip it, tow it. [The author's idea; the count is a proposal]** What you can do depends on the wreck:
 
-**15.47. How it lives with the rest. [Proposal]**
+| Wreck | What to do with it | Counts as |
+|---|---|---|
+| Old, rusty, no wheels | Just find it, you will not move it | 1 |
+| It has a good part | Take the part off, load it and bring it to the camp | 3 |
+| Still on its wheels | Tow it to the camp | 3 |
 
-- **An ordinary car** comes for a raid ([3.6](03-garage-and-rewards.md)). **Wrecks build a special one** that you cannot get any other way: an old expedition car, a truck, one with unusual axles.
-- **There are no spare parts of it.** A wreck gives the part you do not have yet. You found the cab before the frame? It waits in a corner of the garage.
-- **The raid itself tells you where to look:** a diary in an old camp, a rumour in a village, the view from a lookout. No need to search the map blindly.
-- **Small parts come off on the spot,** but the frame has to be carried or towed. That is the last, big raid for it.
+If you drop the load on the way, you keep one point for the find. There is still one haul in a raid, two at most (15.43).
 
-**15.48. What we do not know. [Open]** Friends are missing different parts: what does one shared wreck give? The simplest answer is that each gets their own. And does the car stay rusty until you restore it yourself?
+**15.48. How many raids that is. [Calculated]** If a raid has four wrecks, one on each stage:
+
+| Car | Only finding, 4 a raid | With one haul, 6 a raid |
+|---|---|---|
+| Long, 10 | 2–3 raids | 2 |
+| The longest, 14 | 3–4 | 2–3 |
+| Truck, 20 | 5 | 3–4 |
+| All, 44 | 11, about 44 hours | 7–8, about 30 hours |
+
+A driver needs about as long to learn everything ([18.11](18-the-driver.md)).
+
+**15.49. In a group. [Proposal]** One finds it, and it counts for everybody, like a crate in Over the Hill (15.39). Each player has their own count: for a beginner the same wreck goes towards the long car, for an old hand towards the truck. So nobody has to argue about whose part it is.
+
+**15.50. Stop and listen. [Proposal]** The engine is noisy. Switch it off and stand for a while, and you hear the hum from further away. The drone cannot hear a wreck, but sometimes you can see one from the air. In every raid the wrecks are in new places ([16.27](16-a-raid-that-changes.md)), so a map from the internet will not help.
+
+**15.51. Still open. [Open]** Before this, a finished raid gave you a new chassis ([3.6](03-garage-and-rewards.md)). If wrecks open the cars, what does the raid itself give: a plaque and the next route, or a few points towards the same count as well? And what does somebody hunt for who already has the truck?

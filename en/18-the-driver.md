@@ -92,20 +92,20 @@ For Project Zomboid and Motor Town we have seen only excerpts of the pages, not 
 
 ## Getting tired
 
-**18.20. The pilot gets tired. [The author's idea]** Coffee or an energy drink wins you some more time. After that you have to make camp.
+**18.20. The pilot gets tired. [The author's idea]** Coffee or an energy drink gives 3–4 more hours of game time. That can be enough to reach the camp at the end of the stage without putting up your own. After that you need rest.
 
 **18.21. What it is for. [Proposal]** Without sleep, a bed in the car is only extra weight. If the driver gets tired, a night's camp has a meaning and the living module has a job ([2.11](02-build-your-own-4x4.md)). But it must not be a timer that hurries you. You drive a normal stage fresh. You get tired when things go wrong: you got stuck, dug, repaired, looked for a way round.
 
-**18.22. How much. [Proposal]** A stage is 40–80 minutes, and after a camp the driver is fresh.
+**18.22. Hours in the game and real minutes. [The author's idea: a day is an hour and twenty minutes at the wheel. Calculated]** Of that day the driver is awake for 16 hours, and the night in the camp passes at once. So an hour in the game is five real minutes.
 
-| What | How much it gives |
-|---|---|
-| A full rest in a camp | About 90 minutes |
-| The first coffee or energy drink | 20 minutes more |
-| The second | 10 more |
-| The third | Nothing |
+| What | In the game | In real time |
+|---|---|---|
+| Fresh after a night | 16 hours | 80 minutes |
+| The first coffee or energy drink | 4 hours more | 20 minutes |
+| The second | 2 hours more | 10 minutes |
+| The third | Nothing | – |
 
-Coffee is made at a stop: five minutes, water and a stove. An energy drink works on the move, but you have only a few cans.
+A stage takes 40–80 minutes, so without trouble you do not even need coffee. Coffee is made at a stop, with water and a stove. An energy drink works on the move, but you have only a few cans.
 
 **18.23. You rest as well as you sleep. [Proposal]**
 
@@ -113,11 +113,22 @@ Coffee is made at a stop: five minutes, water and a stove. An energy drink works
 |---|---|
 | A bed in the module | Full, in any weather |
 | A tent | Full, but it has to be put up and packed |
-| The seat | Half |
+| The seat | Half: 8 hours instead of 16 |
 
-**18.24. What a tired driver sees. [Proposal]** First the driver yawns and takes longer with the tools. Then the edges of the screen go dark, and the eyes close for a moment. We never take the wheel away from the player, and the warning comes long before ([1.5](01-vision.md)). In a group everybody gets tired at about the same time, so they camp together. A crew of two can take turns: one drives, the other sleeps.
+**18.24. What happens without rest. [Proposal]** Every step comes with a warning ([1.5](01-vision.md)).
 
-**18.25. Coffee in real life. [Reference]** In a simulator test, caffeine and a nap of under 15 minutes, each on its own, held off sleepiness for [about an hour](https://pubmed.ncbi.nlm.nih.gov/9401427/). In another test, an energy drink after two hours on the road still helped [in the third and fourth hours](https://pubmed.ncbi.nlm.nih.gov/21063868/). We have seen only excerpts of these papers.
+| Awake for | What happens |
+|---|---|
+| Up to 16 hours | Everything as usual |
+| 16–20 hours | The driver yawns. Work with tools takes half as long again, the hints are rougher, the edges of the screen go dark |
+| 20–24 hours | The driver nods: the screen goes black for a moment. Rarely at first, then more often |
+| Over 24 hours | They drive until they stop. Once the car stands, they fall asleep in the seat |
+
+Coffee moves every step back by its own hours. We never take the wheel away from the player: the driver does not fall asleep on the move. The punishment is not a crash but the place. You sleep where you stopped: on a slope, in mud, by a river that will rise in the night. And you get only half a rest.
+
+In a group everybody gets tired at about the same time, so they camp together. A crew of two can take turns: one drives, the other sleeps.
+
+**18.25. In real life. [Reference]** After 17–19 hours without sleep, people did some tests [no better than with 0.05% alcohol in the blood](https://pmc.ncbi.nlm.nih.gov/articles/PMC1739867). In a simulator, caffeine and a nap of under 15 minutes, each on its own, held off sleepiness for [about an hour](https://pubmed.ncbi.nlm.nih.gov/9401427/). An energy drink after two hours on the road still helped [in the third and fourth hours](https://pubmed.ncbi.nlm.nih.gov/21063868/). We have seen only excerpts of these papers. So four hours from one cup is generous, but right for a game.
 
 **18.26. What we are afraid of. [Open]** Tiredness easily turns into one more dull bar. The first thing to test: is it more interesting to decide where to spend the night, or does everybody just carry a crate of cans? In a calm mode it can be switched off.
 
