@@ -146,7 +146,7 @@ The lower one makes two stages. The upper one is longer, so we divide it into th
 
 This is a start, not a law: we will drive the map and correct it.
 
-**20.21. A map to explore. [Decided]** Village B stands on the pass. Around the raid roads there are 87 km of side roads: old logging tracks, trails, dead ends. They range from easy to almost impassable. If you did not turn off, you found nothing, and that is fine. Any car can drive the raid roads **[Proposal]**.
+**20.21. A map to explore. [Decided]** Village B stands on the pass. Around the raid roads there are 89 km of side roads: old logging tracks, trails, dead ends. They range from easy to almost impassable. If you did not turn off, you found nothing, and that is fine. Any car can drive the raid roads **[Proposal]**.
 
 There are now 12 ways from A to B in one direction: the shortest is 13 km, the longest 28 **[Calculated]**. The difficulty of the side roads is worked out from the relief; nobody has checked it in a car yet.
 
