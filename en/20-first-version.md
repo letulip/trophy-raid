@@ -121,6 +121,8 @@ The cause comes from what really happened: for the same half shaft it may also b
 
 When the skills arrive, a beginner's card will be simpler than the one everybody had. So that a player loses nothing, points for the stages already driven will be given from the logbook (20.14) **[Proposal]**.
 
+**20.29. The car is always in sight. [Decided]** You drive into thick forest and the branches cover the car: a see-through spot opens around it, as in Over the Hill. Only what stands between the camera and the car is hidden, the forest behind it stays. A trunk you can hit never disappears completely.
+
 **20.15. Rescuing another crew. [Open]** The smallest version: sometimes a stuck car stands on a stage. You pull it out with the same winch, and a mark appears on the plaque. Almost everything for this will be there already: the car, the mud, the cable. We suggest deciding after the first drives on the map: if pulling somebody else's car feels good, it goes into the release.
 
 **20.16. The yard with physics. [Decided: we start on it right after the cut]** A ramp, a side slope, a crest, planks, rocks, a strip of mud where you can change the moisture, a tree for the winch, and a ford where you can change the water level. That a car sinks in mud, that a heavy one sinks deeper, and that speed helps you across, we have already calculated and driven in the trial mod ([8](08-ground-and-tyres.md)). We build on our own calculations, not on the code or the numbers of Over the Hill.
