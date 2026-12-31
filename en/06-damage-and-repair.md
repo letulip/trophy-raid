@@ -51,12 +51,13 @@ This is how it works in the test mod. There, a "repair camp" is a short stop the
 
 **6.20. How it is in real life. [Reference]** Off-roaders without a snorkel are usually rated for [500–700 mm](https://www.4x4australia.com.au/opinion/concerns-for-new-4x4s-not-fitted-with-snorkels) of water. If an engine has swallowed water, you must not simply start it again: water in the cylinders does not compress and can break it. [First people dry](https://suncruisermedia.com/blogs/off-road-essentials/curing-hydrolock/) the intake and the ignition, take out the spark plugs and push the water out with the starter. They change the oil too. We have seen excerpts from these pages.
 
-**6.21. How it could work. [Proposal]**
+**6.21. How it works. [Decided]** In real life you must not start an engine with water in the cylinders at all, it would be ruined at once. The game is softer: it simply does not start until you dry it, and trying does no harm.
 
 1. **A warning.** The water comes close to the air intake, and the engine begins to choke. You can still stop or back out.
-2. **It swallowed water.** The engine stalls and does not start in the water. The game says at once: "Do not start it, dry it first".
+2. **It swallowed water.** The engine stalls. The game says at once what happened and what to do.
 3. **To the bank.** With the winch: it runs on the battery.
-4. **Dry it.** One action, as with any repair (6.16), but a long one. A beginner manages in about six minutes, a mechanic twice as fast ([18.9](18-the-driver.md)).
-5. **You hurried and started it at once** – the engine is damaged and has half its power until the village.
+4. **The camp.** You set up camp and dry the engine: take it apart, dry it, put it back together. This is one action (6.16), and time in the camp runs faster. It is the same alone and in co-op.
+
+You pay with daylight: about four hours go by on the game's clock, or two with a good mechanic ([18.9](18-the-driver.md)). The numbers are a **[Proposal]**. How this works in an online competition we decide later: there you cannot speed up time for everybody.
 
 **6.22. How to avoid it. [Proposal]** Look at the depth and search for a shallower place. Drive slowly: a fast car pushes a wave in front of it. Fit big wheels, the engine is higher on them. Wait until the water goes down. Or switch the engine off beforehand and pull yourself across with the winch: an engine that is off does not swallow water. A snorkel solves all this at once, so it is a good find for the garage. But the car floats with it too ([16.36](16-a-raid-that-changes.md)).
