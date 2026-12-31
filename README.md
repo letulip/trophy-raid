@@ -28,7 +28,7 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 | 5 | [Game modes](en/05-game-modes.md) | Solo, team, competition, and what happens when the car with the spares stops |
 | 6 | [Damage and repair](en/06-damage-and-repair.md) | What breaks, how you know, how you fix it |
 | 7 | [Recovery](en/07-recovery.md) | Winches, pulley blocks, boards, ladders |
-| 8 | [Ground and tyres](en/08-ground-and-tyres.md) | Mud, moisture, digging in, tyres, and who has it harder in a convoy |
+| 8 | [Ground and tyres](en/08-ground-and-tyres.md) | Mud, digging in, tyres, sixteen surfaces, what rain and sun do to them, and who has it harder in a convoy |
 | 9 | [Fuel and supplies](en/09-fuel-and-supplies.md) | Real consumption from our logs, what to pack |
 | 10 | [Weight and balance](en/10-weight-and-balance.md) | What modules weigh and what that does to the car |
 | 11 | [What the mod already shows](en/11-what-the-mod-shows.md) | Rules that have been driven, and rules that have not |

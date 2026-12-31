@@ -40,4 +40,76 @@ Real life is like that: clay soil loses strength under wheels, so the army metho
 
 This gives a convoy decisions: follow the track or drive beside it on whole ground, send the heavy car first or last, lay a log road for everybody. And the way back along your own tracks becomes a different road.
 
+## Surfaces and weather
+
+**8.12. You should feel what you drive on. [The author's idea]** Earth, clay, gravel, a dirt road with stones: each behaves in its own way. The sun dries them, the rain soaks them, and the car slides forward and sideways differently. The main thing is to pass on everything a person feels at the wheel.
+
+**8.13. One number is not enough. [Proposal]** Grip is only a part of it. A surface also differs in this:
+
+| Property | What the driver feels |
+|---|---|
+| How it lets go | Softly and early on dry earth, at once on wet clay |
+| What is left while sliding | Nearly the same on gravel, clearly less on wet earth |
+| How it rolls | Throttle off: on a packed road you go on, in sand you stop |
+| How far it lets you in | Clay, sand and snow let the wheel inside, rock does not |
+| Roughness | Washboard shakes, stones rock the car, roots throw it up |
+| Whether it sticks | Clay fills the tread, and a mud tyre becomes bald until it throws the lumps off |
+| How it dries | Sand in a day, clay takes longer |
+
+**8.14. Which surfaces we need. [Proposal]** Twelve for the first map and four for later.
+
+| Surface | Dry | After rain |
+|---|---|---|
+| Packed earth | Holds well, dusty | Slippery, but you can pass |
+| Clay road | Hard, almost like stone | Soap on top, hard below: you go sideways although you do not sink |
+| Mud | A crust, soft below | The wheel goes in, momentum helps |
+| Deep clay | Mud tyres get through | You sit on the axles, then the winch |
+| Packed gravel | An even rustle, brakes worse than earth | Hardly changes, the water runs off |
+| Loose gravel | The car floats and runs wide in a bend | The same |
+| Dirt road with stones | Shakes, you pick your line | Slippery between the stones, the stones hold |
+| Scree, big rocks | The stones move under the wheel | They slide on each other too |
+| Rock slab | Holds best of all | Holds worse, and very badly where there is moss |
+| River pebbles | They roll, the wheel digs | The same under water, and the stones are slick |
+| Grass on a slope | Holds until you tear the turf | Slippery, and there is clay under the turf |
+| Roots, leaves, wet wood | Throws the car up | A root across the slope takes the car sideways |
+
+For later: sand, packed snow, loose snow, ice.
+
+**8.15. There is wet and wet. [Proposal]** Moisture is two numbers, not one:
+
+- **A film on top.** It appears within minutes of rain and dries within hours. It makes the road slippery.
+- **Water inside.** It gathers for hours and leaves for days. It makes the road soft.
+
+So the same clay gives four different roads:
+
+| On top | Inside | What it is |
+|---|---|---|
+| Dry | Dry | You drive as on stone |
+| Wet | Dry | The rain has just begun: slippery, but you do not sink |
+| Wet | Wet | Soaked: both slippery and deep |
+| Dry | Wet | The treacherous one: it looks like a crust, and the wheel falls through |
+
+**8.16. How long it dries. [Calculated by the [FAO method](https://www.fao.org/4/x0490e/x0490e0c.htm)]** The top 10 cm of bare earth. The sun takes away 4.5 mm a day, as in the example of the method; for the shade of a forest we took a quarter of that, which is an estimate.
+
+| Soil | To soak it with 5 mm of rain an hour | Half dry in the sun | In the shade |
+|---|---|---|---|
+| Sand | 2 hours | 1 day | 3–4 days |
+| Sandy loam | 3–4 hours | Under two days | 7 days |
+| Clay | 5 hours | 2–3 days | 10 days |
+
+So the sunny side of a ridge and the forest side are two different roads. Waiting until noon helps against the film, but not against soaked clay. How much water runs down the slope and sinks deeper is not counted here.
+
+**8.17. Warm and cold. [Proposal, after the first map]** There was frost at night: in the morning the clay carries the car like a road, and by noon it has let go. So leaving early is a decision too. Ice close to thawing is more slippery than in hard frost.
+
+**8.18. Where to take the numbers. [Reference]** We did not find a ready library that could be taken whole. In pieces there is this:
+
+- **Grip and rolling:** a [summary table](https://hpwizard.com/tire-friction-coefficient.html) from Wong's book and the Bosch handbook. Dry earth 0.68, wet 0.55, gravel 0.60, packed snow 0.20, ice 0.10. These are ordinary tyres, not off-road ones.
+- **Sinking and ruts:** [Project Chrono](https://api.projectchrono.org/vehicle_terrain.html), an open program for vehicle simulation. It counts how the ground is pressed down and pushed up at the sides. It knows nothing about moisture.
+- **Drying:** the FAO method from 8.16.
+- **Other games:** we look at which properties they find necessary at all. [BeamNG](https://documentation.beamng.com/modding/levels/level_formats/groundmodels/), for example, has an open description. We do not take their numbers.
+
+Wet grass, roots, loose gravel and the clay film are not in these tables. For them we put an estimate and tune it at the wheel.
+
+## How hard
+
 **8.10. How punishing? [Open]** Fully wet mud without speed was unplayable in an early test, even on mud tyres. Now momentum gets you across a short piece. Where the limit should be is a question for players.
