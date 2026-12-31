@@ -155,6 +155,7 @@ There are now 12 ways from A to B in one direction: the shortest is 13 km, the l
 | Place | What is always there |
 |---|---|
 | A cliff, a summit, a ledge | A view: from above you see the ford or the next camp |
+| The far ledge and the level spur by U3 | Nothing useful to see from there, so a page and a plaque |
 | A felling site, a log yard, a logging track | Logs, a rusty cable, a loggers' cabin |
 | An old campsite, a clearing | A fireplace and a page for the album |
 | The hardest ones | A plaque: somebody got here |
@@ -184,7 +185,7 @@ The page and the plaque are given once; the view and the hint, every time.
 
 A car, a voice on the radio and a light in a window are enough to begin with. People do not have to walk yet, so 17.15 gets the simple answer.
 
-**20.25. Animals only in the distance. [Decided: we start with this]** A deer on the ridge, boars by the water at dawn, jackals at night, birds that rise over the forest where somebody is driving. You cannot hit them, and there is no hunting. They leave when they hear an engine, so seeing them is a reason to switch it off and stand still. Then you also hear a wreck from further away ([15.50](15-finds-and-places.md)).
+**20.25. Animals only in the distance. [Decided: we start with this]** A deer on a ridge (there are good ones by L2, U2 and U3), boars by the water at dawn, jackals at night, birds that rise over the forest where somebody is driving. Of a bear there are only tracks. You cannot hit the animals, and there is no hunting. They leave when they hear an engine, so seeing them is a reason to switch it off and stand still. Then you also hear a wreck from further away ([15.50](15-finds-and-places.md)).
 
 **20.26. The memory of the war is not loot. [Decided: we start with this]** There was fighting here in 1942–43, and memorials stand by the pass. In the game you stop at such a place and read; it gives no reward. The GAZ-AA from 20.19 is still the main find of the map, but it stands on a forest road, not among graves.
 

@@ -8,7 +8,7 @@ The Grachevsky Pass: why we chose it and who lives there is in [20.18](20-first-
 
 ## In general
 
-**21.1. What is real and what is invented. [Reference]** The lines of the roads, the heights, the slopes, the streams and the turn-offs are real, from open maps. The mud, the rocks, the ledges, the depth of the water and what stands where, we invent. We lean on the accounts of people who have been there: [UAZ](https://www.uaz.ru/blog/press/test-of-the-expedition-version-uaz-patriot-at-grachevsky-pass), [Za Rulem magazine](https://www.zr.ru/content/articles/913031-uaz-patriot-ehkspediciya-test-drajv/) and [cyclists in 1999](https://leoisakov.ru/zapkavkaz1999html). We found no account of anybody driving the upper road by car.
+**21.1. What is real and what is invented. [Reference]** The lines of the roads, the heights, the slopes, the streams and the turn-offs are real, from open maps. The mud, the rocks, the ledges, the depth of the water and what stands where, we invent. We lean on the accounts of people who have been there: [UAZ](https://www.uaz.ru/blog/press/test-of-the-expedition-version-uaz-patriot-at-grachevsky-pass), [Za Rulem magazine](https://www.zr.ru/content/articles/913031-uaz-patriot-ehkspediciya-test-drajv/) and [cyclists in 1999](https://leoisakov.ru/zapkavkaz1999html). We found no account of anybody driving the upper road by car. What you see from where is calculated from the heights. The calculation knows nothing of the forest, so it has to be cleared where there is a view.
 
 **21.2. Five stages and a shared end. [Calculated]** The time is at 8–10 km/h, stops included.
 
@@ -56,7 +56,7 @@ Everything harder lives on the side roads.
 | 0–1 | Forest, a climb of 94 m | You get used to the weight and the pull |
 | 1.2–1.7 | A level place where water stands: puddles and holes | You choose a rut. Here you can get stuck for the first time; a tree is near |
 | 2–3 | Up again, to 11° | Low range for the first time |
-| 3.0–3.3 | A gap in the forest, you see the valley | You stop. A good place to send up the drone |
+| 3.0–3.3 | A gap in the forest: the lamp of camp 1 and the loggers' smoke on the other slope | You stop. A good place to send up the drone |
 | 3.0–4.5 | The road is cut into the slope, the river is below on the left | You drive steadily and do not hurry |
 | 4.6 | **An old bridge with a ford beside it** | You decide: a bridge with a few planks missing, or 50 cm of water |
 | 4.7 | The turn to the long link to the upper road | You can change roads (21.11) |
@@ -66,13 +66,14 @@ Everything harder lives on the side roads.
 - **Whom you meet:** hikers in the camp. They saw something rusty in the forest.
 - **On the way back:** all downhill. The bridge comes almost at once, and the puddles at the end, when you have already relaxed.
 
-**21.6. L2: up the river. [Proposal]** The deepest forest on the map. There are no views, but this is the best place to hear a wreck.
+**21.6. L2: up the river. [Proposal]** The deepest forest on the map. There is only one view, but this is the best place to hear a wreck.
 
 | Km | What is there | What you do |
 |---|---|---|
 | 0.2 | The turn to the "Across the river" ring, then a ford, 40 cm | You wet the wheels before the mud |
 | 0.3–0.9 | **A level flood plain, deep mud** in two pieces | You rush it, go around over the tussocks, or use the winch |
 | 1.7 | A fork: an old campsite across the river and the "Past the pass" trail | The trail is almost 2 km shorter than the raid, but almost impassable |
+| 2.0 | A gap: the red light of the mast and smoke on the pass | You see where you are going |
 | 2.0–3.6 | A ledge on a slope of 30–37°, short bumps up to 19° | You keep the wheels on the crests of the ruts |
 | 2.5 | The turn to the short link to the upper road | You can change roads (21.11) |
 | 3.7 and 4.3 | Two streams, wet rocks | You choose a line |
@@ -93,7 +94,7 @@ Everything harder lives on the side roads.
 | 0.2–0.7 | Three turn-offs in a row: the felling site, the clearing beyond the gully, the Eastern ring | You can turn off while the car is whole and the tank is full |
 | 0.7–2.5 | A smooth road, 3–5° | The only place where you can drive fast |
 | 2.5–5.0 | **A long climb, +430 m,** up to 20° in places | Low range, steady throttle, do not stop on the clay |
-| 3.8 | A gap, you see the valley | There is a level place to stand |
+| 3.9 | A gap: below is the village you started from, far away the mast on the pass | You stop |
 | 4.8–5.0 | The widest view on the map | You stop and send up the drone |
 | 5.0–5.6 | A level ridge | The car cools down, and so do you |
 | 5.7–6.0 | The last step, up to 19° | The same once more, but now side-on to the slope |
@@ -110,7 +111,7 @@ Everything harder lives on the side roads.
 | 0–0.5 | A descent at once, up to 18° | You remember that you climbed up here yesterday |
 | 0.6–1.6 | **A ledge on a slope of up to 44°, one bump after another** | Leaning and twisting together: here you see what suspension travel is for |
 | 1.6–2.1 | The ledge is more level | A rest |
-| 2.3–2.6 | An open ridge, a view | You stop |
+| 2.3–2.6 | An open ridge, a view. The lamp of camp 2 is ahead | You stop |
 | 2.8–3.0 | The steepest climb on the map, we soften it to 20° | A short run-up, you enter from a bend |
 | 3.1 | Ambar-Depe: a clearing, an old campsite | The short link from below comes out here too |
 | 3.4–3.7 | The saw: down, up, down again | A long car can sit down on the crest |
@@ -127,7 +128,7 @@ Everything harder lives on the side roads.
 | Km | What is there | What you do |
 |---|---|---|
 | 0–1.8 | Up along the ridge, by 100 m | Two turn-offs close by: the far ledge and the ledge below the summit |
-| 1.4–1.9 | The ridge, a view | Mountains all around. The pass is still hidden behind the ridge, 8 km to go |
+| 1.0–1.9 | The ridge, a view. Up to 1.5 you see both upper camps | Mountains all around, you see where you drove. The pass is still hidden behind the ridge, 8 km to go |
 | 1.9 | A hut with a chimney, the highest point of the road, 1351 m | An old campsite, a page for the album |
 | 2.3–4.0 | **A ledge below the summit, a slope of up to 40°, a landslide in the middle** | Half a kilometre of narrow road. Somebody goes and looks, at least with the drone |
 | 4.3 | The turn to the Southern ring | You can get to the pass that way too |
@@ -150,9 +151,9 @@ The landslide is real: in 1999 the cyclists took [50 minutes](https://leoisakov.
 | 0–0.2 | Up to 20° at once | The clearing below is the last good place to get ready |
 | 0.3–1.6 | **Rock steps one after another, +260 m** | Low range, lockers, you choose every rock |
 | 1.1 | The turn to the 1942 GAZ-AA truck, 400 m | The main prize of the map, always there. The way in is the hardest |
-| 1.3–1.6 | The pipeline clearing, the gas workers' cabin, a view. A mast with a red light stands nearby **[Decided]** | The forest has ended, there is sky all around. This is the light you were driving to |
+| 1.3–1.6 | The pipeline clearing, the gas workers' cabin, a view. A mast with a red light stands nearby **[Decided]** | The forest has ended, there is sky all around. This is the light you were driving to. Below you see the mud of L2 |
 | 1.7 | The top, 1355 m | The hardest part is behind you |
-| 1.7–2.5 | A level ridge, rocks in black soil | Slippery, but no longer frightening |
+| 1.7–2.5 | A level ridge, rocks in black soil. The village shows only at 2.2 | Slippery, but no longer frightening |
 | 2.5 | The memorials | You stop |
 | 2.6 | Village B, lights, the ranger | The plaque |
 
@@ -176,7 +177,7 @@ The short way takes nothing from you: it is easier and quicker, but it has no vi
 | Stage | Easy places | Hard ones |
 |---|---|---|
 | L1 | The gardens behind the village, the clearing above the camp | The road above the village, the end of the old trail |
-| L2 | The level saddle | The old campsite across the river, the clearing on the ridge |
+| L2 | The level saddle | The old campsite across the river (a 50 cm ford, closed after rain), the clearing on the ridge |
 | U1 | The flat place above the river, the clearing beyond the gully | The felling site, the loggers' road |
 | U2 | The end of the logging track by camp 1 | The summit with a road, the lower log yard, the steep track |
 | U3 | The forest behind the ridge | The ledge below the summit, the far ledge, the level spur |
