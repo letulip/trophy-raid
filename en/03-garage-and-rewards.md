@@ -20,7 +20,7 @@ Why this is better than swapping frames **[Proposal]**:
 
 ## Where new things come from
 
-**3.6. A raid gives a plaque and a new route, wrecks give cars. [Decided]** New cars are opened by the wrecks you find on the road ([15.45](15-finds-and-places.md)). Parts are found on the way too ([14. Rewards](14-rewards.md)). You can drive a raid again. There is no money, and whether a currency is needed for anything else is still open ([15.44](15-finds-and-places.md)).
+**3.6. A raid gives a plaque and a new route, wrecks give cars. [Decided]** New cars are opened by the wrecks you find on the road ([15.45](15-finds-and-places.md)), and each of them gives a part as well. The first raid gives you the saw ([15.54](15-finds-and-places.md)). You can drive a raid again. There is no money, and whether a currency is needed for anything else is still open ([15.44](15-finds-and-places.md)).
 
 **3.7. Finding a car on the way. [Decided: we want this]** You may come across an abandoned car during a raid. Because you must finish in the car you started with ([4.2](04-the-raid.md)), you cannot just switch to it. You can **[Proposal]**:
 
@@ -39,7 +39,7 @@ Smaller finds, such as a cab, a canopy or a drawing, are in [15. Finds and place
 | Reward | Where from | What for |
 |---|---|---|
 | Finished raid | Reaching the end | A plaque and a new route |
-| Wreck | You heard it and found it | The count towards the next car ([15.46](15-finds-and-places.md)) |
+| Wreck | You heard it and found it | A part and the count towards the next car ([15.52](15-finds-and-places.md)) |
 | A place off the road | A detour | News, a small thing, a page in the album ([15.8](15-finds-and-places.md)) |
 | A find | Luck and attention | A special car or part that cannot be earned otherwise |
 

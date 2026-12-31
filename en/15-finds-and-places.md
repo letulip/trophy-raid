@@ -170,7 +170,7 @@ Both ways give the same amount. The difference is what you want: this thing now,
 | For what | What you get | Who | Why it is there |
 |---|---|---|---|
 | Reaching the end | A plaque, a new route | Everybody who arrived | The main goal |
-| Finding a wreck by ear (15.45) | The count towards the next car | Everybody | To let the garage grow |
+| Finding a wreck by ear (15.45) | A part and the count towards the next car | Everybody | To let the garage grow |
 | A viewpoint, an old camp | A page in the album, news about the road | Everybody | To turn off the road |
 | A crate, a small find | A colour, a sticker, a small part | Everybody, as in Over the Hill | A pleasant surprise |
 | A wreck you can measure | A drawing | Everybody | Works alone and in a small car |
@@ -186,7 +186,7 @@ Both ways give the same amount. The difference is what you want: this thing now,
 
 ## Wrecks that open new cars
 
-**15.45. Find a wreck by ear. [The author's idea]** As in Test Drive Unlimited 2. The wreck is not on the map, and it does not glow. But when you are near, it hums, much like a meteorite in Over the Hill: the closer you are, the louder it gets. You find it and see: "3 of 10". You get no parts for it, only the count goes up.
+**15.45. Find a wreck by ear. [The author's idea]** As in Test Drive Unlimited 2. The wreck is not on the map, and it does not glow. But when you are near, it hums, much like a meteorite in Over the Hill: the closer you are, the louder it gets. You find it and see: "3 of 10". There you got no parts for it, only the count went up. Here every wreck gives a part as well (15.52).
 
 **15.46. Enough of them open a car. [The author's idea: the order and 10–20 wrecks. Proposal: how many for which]** You get a new frame, and you build a car on it from the start. Each next one is longer and needs more wrecks.
 
@@ -197,29 +197,42 @@ Both ways give the same amount. The difference is what you want: this thing now,
 | The longest | 130 | 14 |
 | Truck | – | 20 |
 
-**15.47. Find it, strip it, tow it. [The author's idea; the count is a proposal]** What you can do depends on the wreck:
+**15.47. Find it, strip it, tow it. [The author's idea; the count is a proposal]** Any wreck gives a part for the garage. But it counts towards the new car in different ways:
 
 | Wreck | What to do with it | Counts as |
 |---|---|---|
 | Old, rusty, no wheels | Just find it, you will not move it | 1 |
-| It has a good part | Take the part off, load it and bring it to the camp | 3 |
-| Still on its wheels | Tow it to the camp | 3 |
+| There is something to take off | Take it off, load it and bring it to the camp | 2 |
+| Still on its wheels | Tow it to the camp | 2 |
 
-If you drop the load on the way, you keep one point for the find. There is still one haul in a raid, two at most (15.43).
+If you drop the load on the way, you keep one point for the find, and the part. There is still one haul in a raid, two at most (15.43).
 
-**15.48. How many raids that is. [Calculated]** If a raid has four wrecks, one on each stage:
+**15.48. How many raids that is. [Decided: one wreck on each stage. Calculated]** For a raid of four stages:
 
-| Car | Only finding, 4 a raid | With one haul, 6 a raid |
+| Car | Only finding, 4 a raid | With one haul, 5 a raid |
 |---|---|---|
 | Long, 10 | 2–3 raids | 2 |
-| The longest, 14 | 3–4 | 2–3 |
-| Truck, 20 | 5 | 3–4 |
-| All, 44 | 11, about 44 hours | 7–8, about 30 hours |
+| The longest, 14 | 3–4 | 3 |
+| Truck, 20 | 5 | 4 |
+| All, 44 | 11, about 44 hours | 9, about 36 hours |
 
 A driver needs about as long to learn everything ([18.11](18-the-driver.md)).
 
-**15.49. In a group. [Proposal]** One finds it, and it counts for everybody, like a crate in Over the Hill (15.39). Each player has their own count: for a beginner the same wreck goes towards the long car, for an old hand towards the truck. So nobody has to argue about whose part it is.
+**15.49. In a group. [Proposal]** One finds it, and it counts for everybody, like a crate in Over the Hill (15.39). Each player has their own count: for a beginner the same wreck goes towards the long car, for an old hand towards the truck. And each gets a part that they do not have yet. So nobody has to argue about whose part it is.
 
 **15.50. Stop and listen. [Proposal]** The engine is noisy. Switch it off and stand for a while, and you hear the hum from further away. The drone cannot hear a wreck, but sometimes you can see one from the air. In every raid the wrecks are in new places ([16.27](16-a-raid-that-changes.md)), so a map from the internet will not help.
 
 **15.51. A raid does not give a car. [Decided]** A finished raid gives a plaque and a new route ([3.6](03-garage-and-rewards.md)), and wrecks open the cars. What somebody hunts for who already has the truck is **[Open]**.
+
+**15.52. Every wreck gives a part. [The author's idea]** One gives a pickup bed, another a tray, a third a box, a fourth a suspension, a fifth an engine. And when the count is full, a whole new car opens. So every find changes something in the garage and does not just add one to a number.
+
+**15.53. How it works. [Proposal]**
+
+- **The part is always new to you,** with no repeats ([16.28](16-a-raid-that-changes.md)). Which one it is, you learn on the spot.
+- **It opens for good and for all your cars.** You found a box? You have both the short one and the long one.
+- **The first two are always for the rear:** a tray and a pickup bed. Then after the first raid you have something to put where you cut (15.54).
+- **There are not enough big parts for 44 wrecks.** After them come discs, lamps, guards, paint. Whether that is enough to keep searching is **[Open]**.
+
+**15.54. A saw for the first raid. [The author's idea]** You cannot cut a car at once, only after you finish the first raid. This is the right order **[the AI helper's opinion]**: first you get to know the car whole, and then you decide what to cut off it for good ([2.13](02-build-your-own-4x4.md)). If you want everything at once, there is the open garage ([14.5](14-rewards.md)).
+
+**15.55. A new place every time, but you can always get there. [Decided: random and within reach. Proposal: how]** We choose the places by hand, five on each stage, and chance decides which one has the wreck today. Every place is tested on the short car without a single found part, in both directions. And from at least one point of the road you can hear the hum. The same place never comes up twice in a row.
