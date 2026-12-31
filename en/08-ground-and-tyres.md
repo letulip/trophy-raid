@@ -29,4 +29,15 @@ Mud is the main opponent. In many games it is only a number that slows you down.
 
 **8.9. The ground as a shape. [Proposal, for our own game]** If the ground has a real surface that is pushed down and has its own strength, then "sitting on the axles" and "the rut holds you" come by themselves. This is the main reason to think about our own game one day: a mod cannot reshape the ground of another game.
 
+**8.11. Is it easier to be first or last? [Proposal, after a player's comment]** A player noticed that driving through their own ruts in mud felt harder than driving through untouched mud. In the test mod the ground does not remember tracks, so there it was most likely an impression. But the thought is right, and our own game will work that way:
+
+| Ground | What every next car does |
+|---|---|
+| Mud that has dried a little | Packs it. Rolling in a ready rut is easier, and the rut holds you sideways |
+| Wet clay | Churns it. The rut gets deeper with every pass, and the last car sits on its axles where the first one got through |
+
+Real life is like that: clay soil loses strength under wheels, so the army method tests it [before and after kneading](https://armyengineer.tpub.com/En5341a/En5341a0121.htm). We saw an excerpt from that page.
+
+This gives a convoy decisions: follow the track or drive beside it on whole ground, send the heavy car first or last, lay a log road for everybody. And the way back along your own tracks becomes a different road.
+
 **8.10. How punishing? [Open]** Fully wet mud without speed was unplayable in an early test, even on mud tyres. Now momentum gets you across a short piece. Where the limit should be is a question for players.

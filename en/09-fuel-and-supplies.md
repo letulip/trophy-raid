@@ -33,3 +33,5 @@
 **9.7. Do people need to eat and drink in the game? [Open]** Water and food could make long raids deeper, or become a chore. The simplest version: they are only weight that a longer raid requires.
 
 **9.8. Refuelling on the way. [Proposal]** In villages, from a friend's cans, or from supplies left behind by someone ([15.10](15-finds-and-places.md)). A village gives them free, but has few ([14.4](14-rewards.md)).
+
+**9.9. Fuel trailers at the cabins. [A player's idea, postponed]** A trailer stands at every cabin, and nobody knows beforehand how much fuel is in it. For now it waits: people will carry fuel with them anyway.

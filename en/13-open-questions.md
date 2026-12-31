@@ -84,3 +84,9 @@ These are the points where an opinion helps most. Answer any of them; you do not
 - **13.49.** One map with two roads, one car in two lengths, wrecks found by ear ([20](20-first-version.md)). Would you play that for ten hours?
 - **13.50.** What is missing from this list, without which there is no point in playing? And what is too much?
 - **13.51.** You can cut a car only after the first raid, and every part comes from a wreck that you found. Is that a good goal, or would you rather build anything from the first minute?
+
+## In a convoy
+
+- **13.52.** Every car is built for its own job, and one has stopped. Would you carry two of everything important, or take the risk?
+- **13.53.** On wet clay the last car has it hardest. Is that an interesting choice for a convoy, or a punishment for the last one?
+- **13.54.** Something broke, and the game explains why in three lines. Would you read it? And if only the mechanic sees it and tells you?

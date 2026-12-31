@@ -25,10 +25,10 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 | 2 | [Build your own 4x4](en/02-build-your-own-4x4.md) | Frames, axles and suspension, cabs, rear modules, what each choice costs, and what cannot be undone |
 | 3 | [Garage and rewards](en/03-garage-and-rewards.md) | The first car, where new ones come from, finds, and a garage that shows its numbers |
 | 4 | [The raid](en/04-the-raid.md) | Stages, camps, saving, evacuation |
-| 5 | [Game modes](en/05-game-modes.md) | Solo, team, competition |
+| 5 | [Game modes](en/05-game-modes.md) | Solo, team, competition, and what happens when the car with the spares stops |
 | 6 | [Damage and repair](en/06-damage-and-repair.md) | What breaks, how you know, how you fix it |
 | 7 | [Recovery](en/07-recovery.md) | Winches, pulley blocks, boards, ladders |
-| 8 | [Ground and tyres](en/08-ground-and-tyres.md) | Mud, moisture, digging in, tyres |
+| 8 | [Ground and tyres](en/08-ground-and-tyres.md) | Mud, moisture, digging in, tyres, and who has it harder in a convoy |
 | 9 | [Fuel and supplies](en/09-fuel-and-supplies.md) | Real consumption from our logs, what to pack |
 | 10 | [Weight and balance](en/10-weight-and-balance.md) | What modules weigh and what that does to the car |
 | 11 | [What the mod already shows](en/11-what-the-mod-shows.md) | Rules that have been driven, and rules that have not |
@@ -38,7 +38,7 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 | 15 | [Finds and places](en/15-finds-and-places.md) | Wrecks, parts, drawings, viewpoints: why to turn off the road, how a group shares what it finds, and wrecks you find by ear that open new cars |
 | 16 | [A raid that changes](en/16-a-raid-that-changes.md) | Chance events, the drone, rafts and bridges, high water, and why the same route can surprise you again |
 | 17 | [Rescues](en/17-rescues.md) | Crews in trouble, and four winches for one truck |
-| 18 | [The driver](en/18-the-driver.md) | Branches of skill: one fast or several slowly, why a skill does not make the car stronger, and what to do when the driver is tired |
+| 18 | [The driver](en/18-the-driver.md) | Branches of skill: one fast or several slowly, why a skill does not make the car stronger, what a specialist sees, and what to do when the driver is tired |
 | 19 | [Other games](en/19-other-games.md) | Who is close to us, what they have, what they lack, and their plans for 2027 |
 | 20 | [The first version](en/20-first-version.md) | The smallest piece that can be played: what is in it, what waits, the real place of the first map and who lives on it |
 | 21 | [The first map, stage by stage](en/21-first-map.md) | Both roads by the kilometre: what stands in the way, whom you meet, what may happen, and in what order to build it |

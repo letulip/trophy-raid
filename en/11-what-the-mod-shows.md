@@ -23,7 +23,7 @@ To test the rules without building a game, there is a private mod for *Over the 
 |---|---|---|
 | 11.9 | Gearbox overheating | Whether it feels fair |
 | 11.10 | Holes in the fuel tank | Whether they happen often enough to matter |
-| 11.11 | Mud with friends in one session | Whether every player sees and feels the same |
+| 11.11 | Mud with friends in one session | Whether every player sees and feels the same. One player felt that their own ruts were harder; ruts in our own game are in [8.11](08-ground-and-tyres.md) |
 | 11.12 | How much deeper a module makes you sink | Needs the same place, the same moisture, with and without the box |
 
 ## Try the raid without any new code

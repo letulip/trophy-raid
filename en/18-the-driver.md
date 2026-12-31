@@ -50,6 +50,39 @@ So far the whole game has been about the car. But somebody sits behind the wheel
 | 4 | Takes a spare for the road off a wreck, such as a half shaft. A wreck gives everybody a part for the garage ([15.52](15-finds-and-places.md)) |
 | 5 | Restores a worn part in a wild camp |
 
+## What a specialist sees
+
+**18.27. A diagnosis right in the field. [The author's idea]** Somebody who knows machines understands at once why it broke and what that leads to. And the game can explain in a few words how the thing works: a small lesson along the way.
+
+**18.28. A card: three lines. [Proposal]** For example, a front half shaft has snapped:
+
+- **Why:** a jerk with the differential locked.
+- **What it leads to:** unlocked, the front axle does not pull at all. Locked, all the pull goes through the other half shaft, and that one may snap next.
+- **What to do:** fit the spare, or lock the centre differential and drive on gently with the rear axle.
+
+For the curious the card opens a few more lines: what a locked differential is for in the first place.
+
+**18.29. A card for everybody. [Proposal]** The world and the car are the same for all, but each person notices their own things. That is what makes specialists different.
+
+| Branch | When it appears | What it says | What is seen on the screen |
+|---|---|---|---|
+| Pilot | The car has nearly gone over | Which wheel was in the air and what saved it | An arc with the angle and what is left |
+| Navigator | A ford, clay or a fork ahead | Where it is shallower, and how one can tell | Marks on the map and on the ground |
+| Recovery | About to pull | Why the cable pulls less with a full drum | The line of the cable and its load |
+| Mechanic | Something is broken or about to break | The cause, what it leads to, what to do | The part on the drawing of the car |
+| Builder | The road has ended | How long the logs must be, and how many | The outline of a bridge or a log road |
+| Quartermaster | Packing, a camp, a climb ahead | Whether the fuel will last and what to move | How far the fuel will take you |
+
+**18.30. So that it does not annoy. [Proposal]**
+
+- **Not while driving.** On the move there is only a small sign. The card opens when you have stopped and pressed "look closer" yourself.
+- **Once.** A card you know does not jump out again; it is kept in the notebook.
+- **A beginner learns the same, only later.** In the field they see what broke, and why comes in the evening, in the camp. Everybody still gets the warning of danger (18.6).
+- **In a group, by voice.** The specialist sees the card and tells the others, or shows it to everybody with one button. The button is for those who play without a microphone.
+- **Only the truth.** A card explains the rules the game really counts by. Real advice for a real car comes only with a link to its source.
+
+**18.31. Where to begin. [Proposal]** With the mechanic: the game already knows why a part broke, it only has to say so. No branches are needed for that, so everybody can have these cards in the [first version](20-first-version.md), and specialists can take them over later.
+
 ## How they grow
 
 **18.10. Points for stages, not for kilometres. [Proposal]** A finished stage gives 3 points. You can put them only into branches that you used on that stage. So there is no need to hook the cable to one tree a hundred times, or to race up and down a highway. The rule is the same as for rewards: the same thing twice does not count ([14.21](14-rewards.md)).
