@@ -123,7 +123,7 @@ In the yard you only try the car. Driving there changes nothing: no points, no w
 | Lower | 10.5 km | Along the river: forest, clay, five fords |
 | Upper | 18.4 km | On the slope and the ridge: steeper, higher and always leaning |
 
-The lower one makes two stages. The upper one is longer, so we divide it into three instead of cutting it short: whoever chooses the ridge drives longer. The camps are in place now, and the raids are counted again in 20.21. The road between the camps we invent. The mountains come from open height maps, and the ruts, rocks and fords are made by hand. The lengths are from [OpenStreetMap](https://www.openstreetmap.org/copyright).
+The lower one makes two stages. The upper one is longer, so we divide it into three instead of cutting it short: whoever chooses the ridge drives longer. The camps are in place now, the raids are counted again in 20.21, and every stage is laid out in chapter [21](21-first-map.md). The road between the camps we invent. The mountains come from open height maps, and the ruts, rocks and fords are made by hand. The lengths are from [OpenStreetMap](https://www.openstreetmap.org/copyright).
 
 **20.19. Wrecks where a car could really have been left. [The author's idea]** At a ford, below a cliff, in an overgrown clearing. Under this pass hikers [found](https://privetsochi.ru/blog/walking/75493.html) abandoned guns and a GAZ-AA truck in 1974. So far this is the only account of it. But a good story starts with a find like that.
 

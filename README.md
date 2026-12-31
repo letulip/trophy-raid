@@ -41,6 +41,7 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 | 18 | [The driver](en/18-the-driver.md) | Branches of skill: one fast or several slowly, why a skill does not make the car stronger, and what to do when the driver is tired |
 | 19 | [Other games](en/19-other-games.md) | Who is close to us, what they have, what they lack, and their plans for 2027 |
 | 20 | [The first version](en/20-first-version.md) | The smallest piece that can be played: what is in it, what waits, the real place of the first map and who lives on it |
+| 21 | [The first map, stage by stage](en/21-first-map.md) | Both roads by the kilometre: what stands in the way, whom you meet, what may happen, and in what order to build it |
 
 ## How to read the marks
 
