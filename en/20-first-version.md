@@ -42,6 +42,7 @@ We are on the first step now: the garage works, the yard does not exist yet.
 | Surprises | Wrecks in new places and one event: fallen trees | The rest of chapter [16](16-a-raid-that-changes.md) |
 | Reward | A plaque, a new route, and the saw for the first raid | New lands |
 | Saving | In the camp | A tent anywhere |
+| Computers | Windows and Mac (20.17) | – |
 
 **20.5. What is not there. [Decided: driver skills and playing online come later. Proposal: tiredness too]** Every one of these ideas is good, but the loop closes without them. Rescuing other crews is still a question (20.15).
 
@@ -110,3 +111,20 @@ In the yard you only try the car. Driving there changes nothing: no points, no w
 **20.15. Rescuing another crew. [Open]** The smallest version: sometimes a stuck car stands on a stage. You pull it out with the same winch, and a mark appears on the plaque. Almost everything for this will be there already: the car, the mud, the cable. We suggest deciding after the first drives on the map: if pulling somebody else's car feels good, it goes into the release.
 
 **20.16. The yard with physics. [Decided: we start on it right after the cut]** A ramp, a side slope, a crest, planks, rocks, a strip of mud where you can change the moisture, a tree for the winch, and a ford where you can change the water level. That a car sinks in mud, that a heavy one sinks deeper, and that speed helps you across, we have already calculated and driven in the trial mod ([8](08-ground-and-tyres.md)). We build on our own calculations, not on the code or the numbers of Over the Hill.
+
+## Computers and maps
+
+**20.17. Windows and Mac from the start. [Decided]** We build and test the game on both systems from the first day, and it should come out on both. This is cheaper than moving it over later: every new thing is tried on two computers at once. For the Mac the program must also be signed and [sent to Apple for a check](https://developer.apple.com/developer-id); we leave that for the release.
+
+**20.18. The first map is a real place. [Decided: the place, and that both roads stay whole]** The Grachevsky Pass in the Caucasus. A military road crossed it [in 1942](https://svastour.ru/kavkaz/voina.htm), and today people go there to test their cars. It suits us because it has two roads:
+
+| Road | Length | What it is like |
+|---|---|---|
+| Lower | 10.5 km | Along the river: forest, clay, five fords |
+| Upper | 18.4 km | On the slope and the ridge: steeper, higher and always leaning |
+
+The lower one makes two stages. The upper one is longer, so we divide it into three instead of cutting it short: whoever chooses the ridge drives longer. We will count the raids in 20.10 again when the camps are in place. The road between the camps we invent. The mountains come from open height maps, and the ruts, rocks and fords are made by hand. The lengths are from [OpenStreetMap](https://www.openstreetmap.org/copyright).
+
+**20.19. Wrecks where a car could really have been left. [The author's idea]** At a ford, below a cliff, in an overgrown clearing. Under this pass hikers [found](https://privetsochi.ru/blog/walking/75493.html) abandoned guns and a GAZ-AA truck in 1974. So far this is the only account of it. But a good story starts with a find like that.
+
+**20.20. What comes after it. [The author's idea]** The second map is the "110th winter road", an old road north of Lake Baikal. It was [cut through in 1975](https://promalp.baikal.ru/content/ne-tolko-110-y-km-ili-dyuzhina-vpechatleniy-ot-poezdki-vokrug-baykala), when the ice on the lake did not form. The third is the country right by Baikal where the Camel Trophy passed in 1990. We would like them to meet at one point, where one raid ends and another begins. In real life there are about 330 km and the lake itself between them, so we are still looking for the meeting place.
