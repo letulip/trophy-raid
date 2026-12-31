@@ -35,3 +35,5 @@
 **9.8. Refuelling on the way. [Proposal]** In villages, from a friend's cans, or from supplies left behind by someone ([15.10](15-finds-and-places.md)). A village gives them free, but has few ([14.4](14-rewards.md)).
 
 **9.9. Fuel trailers at the cabins. [A player's idea, postponed]** A trailer stands at every cabin, and nobody knows beforehand how much fuel is in it. For now it waits: people will carry fuel with them anyway.
+
+**9.10. The load and the engine change consumption. [Decided]** A loaded car burns more, and every engine does it in its own way ([2.26](02-build-your-own-4x4.md)): the diesel the least, the petrol six the most. Fuel is counted from what the engine really gives, so hills, mud and extra weight show on the tank by themselves. By a first estimate a full load adds 13–23%.

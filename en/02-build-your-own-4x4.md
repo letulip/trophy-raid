@@ -121,3 +121,15 @@ So the axle and the spring are two different choices: what holds the wheels, and
 To let the car stay itself, suspensions can be opened like parts: you start with one and find the others.
 
 **2.25. The garage shows what it gives. [Decided]** Put a suspension on, and you see how far the car sinks under its load, how high one wheel can go while the others stay on the ground, and how much clearance is left. So you know what to expect before the raid. Then you can drive out next to the garage and try what you have built ([3.16](03-garage-and-rewards.md)).
+
+## Engine
+
+**2.26. Three engines, each with its own character. [Decided: they differ. How exactly: proposal]** Not only the numbers differ, but the way the car drives, down to slightly different gearing.
+
+| Engine | How it drives | What it costs |
+|---|---|---|
+| Petrol, 4 cylinders | Light nose, likes to rev | In sticky ground you have to keep it revving |
+| Diesel, 4 cylinders | Pulls from the very bottom, holds well downhill, goes further on a tank | Heavy nose, slow to answer |
+| Petrol, 6 cylinders | Strong and smooth, carries a load most easily | Burns the most, spins the wheels easily |
+
+How much each of them burns is in [9.10](09-fuel-and-supplies.md).
