@@ -35,7 +35,7 @@ We are on the first step now: the garage works, the yard does not exist yet.
 | Road | One map, two roads, each can be driven both ways (20.10) | New lands |
 | Ground | Mud, rocks, a ford | Ice, sand, high water |
 | Stuck | A winch and boards | Blocks, ladders, rafts, bridges |
-| Broken | A half shaft, a tyre, a differential and a drowned engine ([6.19](06-damage-and-repair.md)) | The other units from chapter [6](06-damage-and-repair.md) |
+| Broken | A half shaft, a tyre, a differential and a drowned engine ([6.19](06-damage-and-repair.md)). A card: why it broke and what it leads to (20.28) | The other units from chapter [6](06-damage-and-repair.md). A master's advice |
 | Looking ahead | The drone (20.13) | Marks from the drone for friends |
 | Supplies | Weight and fuel | Food and water |
 | Wrecks | Find them by ear, one on each stage, each gives a part (20.11) | Hauling: tow a wreck to the camp |
@@ -107,6 +107,19 @@ A snorkel is needed too. **[Proposal]** Let the second finished raid give it, as
 | No points yet | From the first day the game writes down in a logbook what you used on a stage. Points can be given from it later |
 
 In the yard you only try the car. Driving there changes nothing: no points, no wear, no finds.
+
+**20.28. The card about a break. [Decided: the cause and what it leads to, no advice. The texts are a proposal]** In the first version everybody sees it, and no skill is needed for it.
+
+| What broke | Why, for example | What it leads to |
+|---|---|---|
+| Half shaft | A jerk with the lock on | This wheel does not pull any more. The whole load of the axle goes through the other half shaft |
+| Differential | One wheel was spinning for long while the other stood still | It has seized: the axle stays locked until it is repaired, steering is heavier |
+| Tyre | A sharp rock at speed | The car sits lower on this corner, with less clearance |
+| Engine | Water reached the air intake | It will not start until it is dried. To the bank only by winch |
+
+The cause comes from what really happened: for the same half shaft it may also be long heavy work. How to repair it is seen on the repair button itself. But how to drive so that it does not happen again, the card does not say: that is a master's job ([18.32](18-the-driver.md)).
+
+When the skills arrive, a beginner's card will be simpler than the one everybody had. So that a player loses nothing, points for the stages already driven will be given from the logbook (20.14) **[Proposal]**.
 
 **20.15. Rescuing another crew. [Open]** The smallest version: sometimes a stuck car stands on a stage. You pull it out with the same winch, and a mark appears on the plaque. Almost everything for this will be there already: the car, the mud, the cable. We suggest deciding after the first drives on the map: if pulling somebody else's car feels good, it goes into the release.
 

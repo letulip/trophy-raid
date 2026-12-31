@@ -81,7 +81,7 @@ For the curious the card opens a few more lines: what a locked differential is f
 - **In a group, by voice.** The specialist sees the card and tells the others, or shows it to everybody with one button. The button is for those who play without a microphone.
 - **Only the truth.** A card explains the rules the game really counts by. Real advice for a real car comes only with a link to its source.
 
-**18.31. Where to begin. [Proposal]** With the mechanic: the game already knows why a part broke, it only has to say so. No branches are needed for that, so everybody can have these cards in the [first version](20-first-version.md), and specialists can take them over later.
+**18.31. Where to begin. [Decided]** With the mechanic: the game already knows why a part broke, it only has to say so. No branches are needed for that, so in the first version everybody sees the card about a break. It speaks with the voice of somebody experienced: the cause and what it leads to. There is no advice in it; that comes together with the skills ([20.28](20-first-version.md)).
 
 **18.32. The more experience, the more exact. [The author's idea; the steps and the examples are a proposal]** A beginner understands only roughly, a master understands exactly and has advice for the next time. One and the same snapped half shaft:
 
