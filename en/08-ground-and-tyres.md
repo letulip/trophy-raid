@@ -110,6 +110,13 @@ So the sunny side of a ridge and the forest side are two different roads. Waitin
 
 Wet grass, roots, loose gravel and the clay film are not in these tables. For them we put an estimate and tune it at the wheel.
 
+**8.19. The world answers the car. [The author's idea]** A stone, a stump or a log is not a wall. If the angles of the car and the bite of its tyres allow it, you can climb it. The rules:
+
+- **What you see is what you touch.** There are no invisible walls: the car stops against the stone, not against the air beside it.
+- **Light things fly, heavy ones shift, rooted ones stand.** A barrel or a bench flies off, a boulder stays where it is.
+- **A dry, even stone holds.** The tyre bites its edge, and from there the height of the stone and the angles of the car decide.
+- **A mossy stone never holds.** The wheel slips off it on any tyres. You can see the moss in advance, so it is a choice and not a trap.
+
 ## How hard
 
 **8.10. How punishing? [Open]** Fully wet mud without speed was unplayable in an early test, even on mud tyres. Now momentum gets you across a short piece. Where the limit should be is a question for players.
