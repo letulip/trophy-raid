@@ -38,7 +38,7 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 | 15 | [Finds and places](en/15-finds-and-places.md) | Wrecks, parts, drawings, viewpoints: why to turn off the road, how a group shares what it finds, and wrecks you find by ear that open new cars |
 | 16 | [A raid that changes](en/16-a-raid-that-changes.md) | Chance events, the drone, rafts and bridges, high water, and why the same route can surprise you again |
 | 17 | [Rescues](en/17-rescues.md) | Crews in trouble, and four winches for one truck |
-| 18 | [The driver](en/18-the-driver.md) | Branches of skill: one fast or several slowly, why a skill does not make the car stronger, what a specialist sees, and what to do when the driver is tired |
+| 18 | [The driver](en/18-the-driver.md) | Branches of skill: one fast or several slowly, why a skill does not make the car stronger, what a beginner and a master see, and what to do when the driver is tired |
 | 19 | [Other games](en/19-other-games.md) | Who is close to us, what they have, what they lack, and their plans for 2027 |
 | 20 | [The first version](en/20-first-version.md) | The smallest piece that can be played: what is in it, what waits, the real place of the first map and who lives on it |
 | 21 | [The first map, stage by stage](en/21-first-map.md) | Both roads by the kilometre: what stands in the way, whom you meet, what may happen, and in what order to build it |

@@ -43,12 +43,12 @@ So far the whole game has been about the car. But somebody sits behind the wheel
 
 | Level | What they can do |
 |---|---|
-| 0 | Knows that something in front is wrong. Changes a part in six minutes |
-| 1 | Knows which unit it is |
+| 0 | Sees what broke, like everybody. Changes a part in six minutes |
+| 1 | Tells by ear which unit is about to give up, and roughly why |
 | 2 | Changes a part in three minutes |
 | 3 | Makes a temporary fix that gets you to the camp |
 | 4 | Takes a spare for the road off a wreck, such as a half shaft. A wreck gives everybody a part for the garage ([15.52](15-finds-and-places.md)) |
-| 5 | Restores a worn part in a wild camp |
+| 5 | Restores a worn part in a wild camp. Says how to drive so that it does not happen again (18.32) |
 
 ## What a specialist sees
 
@@ -77,11 +77,43 @@ For the curious the card opens a few more lines: what a locked differential is f
 
 - **Not while driving.** On the move there is only a small sign. The card opens when you have stopped and pressed "look closer" yourself.
 - **Once.** A card you know does not jump out again; it is kept in the notebook.
-- **A beginner learns the same, only later.** In the field they see what broke, and why comes in the evening, in the camp. Everybody still gets the warning of danger (18.6).
+- **Everybody gets the warning of danger (18.6).** The skill decides how exactly you understand the cause and what you advise (18.32).
 - **In a group, by voice.** The specialist sees the card and tells the others, or shows it to everybody with one button. The button is for those who play without a microphone.
 - **Only the truth.** A card explains the rules the game really counts by. Real advice for a real car comes only with a link to its source.
 
 **18.31. Where to begin. [Proposal]** With the mechanic: the game already knows why a part broke, it only has to say so. No branches are needed for that, so everybody can have these cards in the [first version](20-first-version.md), and specialists can take them over later.
+
+**18.32. The more experience, the more exact. [The author's idea; the steps and the examples are a proposal]** A beginner understands only roughly, a master understands exactly and has advice for the next time. One and the same snapped half shaft:
+
+| Who | What they say |
+|---|---|
+| Beginner, levels 0–1 | "The half shaft snapped. Too much load, probably." And repairs it |
+| Experienced, 2–3 | "A jerk with the axle locked. Now all the pull goes through the other one, so go easy on it" |
+| Master, 4–5 | "A jerk with the lock on, one and a half times what it can hold. Move off gently first, then add throttle, and it would have survived" |
+
+**18.33. The same for every branch. [Proposal]** The numbers here are only examples.
+
+| Branch | Beginner | Experienced | Master |
+|---|---|---|---|
+| Pilot | "We nearly went over" | "The rear left was in the air, about five degrees to spare" | "It is the load on the roof. Take two cans down and you will pass here calmly" |
+| Navigator | "Knee-deep, I guess" | "Some 40–60 centimetres, shallower on the left" | "50 at the far bank, firm bottom. Keep upstream, there is a hole below" |
+| Recovery | "Should pull us out" | "It will go hard, better through a block" | "A straight pull is not enough. Through a block there is plenty, and take the tree on the right" |
+| Mechanic | "The load, probably" | "A jerk with the lock on" | "And here is how to avoid it next time" |
+| Builder | "Two or three logs" | "Two, about five metres each" | "Two of five metres, and start from the bank that is firmer" |
+| Quartermaster | "The fuel should last" | "It lasts to the camp, but only just" | "Some six litres will be left. By the upper road it is not enough" |
+
+**18.34. A beginner can be wrong, but does not lie. [The author's idea that the navigator makes mistakes; how exactly is a proposal]** A new navigator said "knee-deep", and it is waist-deep. To make that an adventure and not a cheat:
+
+- **You can see that it is a guess.** A beginner says "I guess" and "by eye", and their mark on the map has a question mark. A master says a number.
+- **A guess can be checked.** Measure the ford with a stick, drive up slowly, look from the drone, look for tracks. Checking costs time, and time is exactly what the skill saves.
+- **Danger is never hidden.** When the water gets close to the air intake, everybody gets the warning, and there is still time to back out ([6.21](06-damage-and-repair.md)).
+- **The mistake is not random.** In the same place the same driver is wrong in the same way, so it is no use asking again until the answer is good.
+
+**18.35. What you do not use does not grow. [The author's idea]** A navigator learns by judging fords, a mechanic by crawling under the car. Points for a stage already go only into the branches that you used (18.10). **[Proposal]** To use a branch means to make a guess and find out how it really was: you said forty, you drove through, it was sixty. Right or wrong does not matter: mistakes teach too. But one and the same ford counts once per stage.
+
+**18.36. A master's advice is a calculation. [Proposal]** The game knows how strong the jerk was and how much the half shaft could hold. So it can count the same moment again without the lock, or with the extra cans down low, and say how it would have ended. If nothing would have helped, the master says so: "Nothing to be done here, the part had served its time."
+
+**18.37. And if there is no master in the group? [Proposal]** The full story can be heard in a village: the local mechanic looks at the broken part and tells it all like a master. So even somebody alone, at level zero, will understand everything in time, only not at once and not in the field. What was told stays in the notebook.
 
 ## How they grow
 

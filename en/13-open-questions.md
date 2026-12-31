@@ -90,3 +90,4 @@ These are the points where an opinion helps most. Answer any of them; you do not
 - **13.52.** Every car is built for its own job, and one has stopped. Would you carry two of everything important, or take the risk?
 - **13.53.** On wet clay the last car has it hardest. Is that an interesting choice for a convoy, or a punishment for the last one?
 - **13.54.** Something broke, and the game explains why in three lines. Would you read it? And if only the mechanic sees it and tells you?
+- **13.55.** A new navigator said "knee-deep", and it was waist-deep. A story for the campfire, or a reason never to listen to them again?
