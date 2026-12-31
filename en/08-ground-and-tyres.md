@@ -21,7 +21,7 @@ Mud is the main opponent. In many games it is only a number that slows you down.
 
 **8.5. Sideways matters too. [In the test mod]** A wheel sunk in mud also holds the car sideways. Without this the car slid off slopes as if on ice.
 
-**8.6. Tyres are a choice, not a ladder. [Decided]** All-terrain and mud tyres, and tyre pressure, should each feel different in dry and wet mud. In dry deep mud, mud tyres sit deeper but pull better. In real life, crews run 32–36 psi on smooth gravel, 25–28 off-road and 15–26 on sand.
+**8.6. Tyres are a choice, not a ladder. [Decided]** There are two kinds, all-terrain and mud-terrain, and no road tyres. A car on either of them must drive well. Mud-terrain bites a little more and behaves a little better on difficult, slippery ground. All-terrain and mud tyres, and tyre pressure, should each feel different in dry and wet mud. In dry deep mud, mud tyres sit deeper but pull better. In real life, crews run 32–36 psi on smooth gravel, 25–28 off-road and 15–26 on sand.
 
 **8.7. Bigger tyres cost something. [In the test mod]** They give clearance, but they load the half shafts more and raise the car.
 
