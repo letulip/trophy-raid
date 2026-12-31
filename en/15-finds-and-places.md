@@ -169,7 +169,8 @@ Both ways give the same amount. The difference is what you want: this thing now,
 
 | For what | What you get | Who | Why it is there |
 |---|---|---|---|
-| Reaching the end | A plaque, a new chassis | Everybody who arrived | The main goal |
+| Reaching the end | A plaque, a new route | Everybody who arrived | The main goal |
+| Finding a wreck by ear (15.45) | The count towards the next car | Everybody | To let the garage grow |
 | A viewpoint, an old camp | A page in the album, news about the road | Everybody | To turn off the road |
 | A crate, a small find | A colour, a sticker, a small part | Everybody, as in Over the Hill | A pleasant surprise |
 | A wreck you can measure | A drawing | Everybody | Works alone and in a small car |
@@ -221,4 +222,4 @@ A driver needs about as long to learn everything ([18.11](18-the-driver.md)).
 
 **15.50. Stop and listen. [Proposal]** The engine is noisy. Switch it off and stand for a while, and you hear the hum from further away. The drone cannot hear a wreck, but sometimes you can see one from the air. In every raid the wrecks are in new places ([16.27](16-a-raid-that-changes.md)), so a map from the internet will not help.
 
-**15.51. Still open. [Open]** Before this, a finished raid gave you a new chassis ([3.6](03-garage-and-rewards.md)). If wrecks open the cars, what does the raid itself give: a plaque and the next route, or a few points towards the same count as well? And what does somebody hunt for who already has the truck?
+**15.51. A raid does not give a car. [Decided]** A finished raid gives a plaque and a new route ([3.6](03-garage-and-rewards.md)), and wrecks open the cars. What somebody hunts for who already has the truck is **[Open]**.

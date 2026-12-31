@@ -20,7 +20,7 @@ This chapter is about why people go on another raid and how not to turn it into 
 
 **14.4. The plaque is the reward, the parts come from the road, and there is no currency. [Decided: plaques and finds. Open again: currency]** The author now thinks that sharing finds in a group will need some currency after all ([15.35](15-finds-and-places.md)). Until then the plan was:
 
-1. A finished raid gives a plaque and, as now planned, a new chassis ([3.6](03-garage-and-rewards.md)).
+1. A finished raid gives a plaque and a new route, and wrecks open new cars ([3.6](03-garage-and-rewards.md)).
 2. Cabs, rear modules and special parts are found on the way, each of them once. Which ones and where changes from raid to raid ([16.28](16-a-raid-that-changes.md)).
 3. Spares, fuel and tyres in a village cost nothing, but there are few of them, and you have to carry them.
 

@@ -20,7 +20,7 @@ Why this is better than swapping frames **[Proposal]**:
 
 ## Where new things come from
 
-**3.6. No money. [Open again: see [15.35](15-finds-and-places.md)]** A new chassis is earned by finishing a raid. It also gives a plaque; everything else is found on the way ([14. Rewards](14-rewards.md)). The author's new idea is that found wrecks open new cars ([15.45](15-finds-and-places.md)). What the raid itself gives then is not decided.
+**3.6. A raid gives a plaque and a new route, wrecks give cars. [Decided]** New cars are opened by the wrecks you find on the road ([15.45](15-finds-and-places.md)). Parts are found on the way too ([14. Rewards](14-rewards.md)). You can drive a raid again. There is no money, and whether a currency is needed for anything else is still open ([15.44](15-finds-and-places.md)).
 
 **3.7. Finding a car on the way. [Decided: we want this]** You may come across an abandoned car during a raid. Because you must finish in the car you started with ([4.2](04-the-raid.md)), you cannot just switch to it. You can **[Proposal]**:
 
@@ -34,11 +34,12 @@ Smaller finds, such as a cab, a canopy or a drawing, are in [15. Finds and place
 
 **3.8. "Pebbles". [An earlier proposal, now replaced by [14.4](14-rewards.md)]** Over the Hill has pebbles you pick up along the way. Our game could have something of its own that lies off the short route and pays for small things: spares, fuel, guards. It invites you to turn off the road and take a risk. Now the places themselves do that, without any currency.
 
-**3.9. Three rewards that do not convert into each other. [Proposal]**
+**3.9. Four rewards that do not convert into each other. [Proposal]**
 
 | Reward | Where from | What for |
 |---|---|---|
-| Finished raid | Reaching the end | New chassis, new routes, a plaque |
+| Finished raid | Reaching the end | A plaque and a new route |
+| Wreck | You heard it and found it | The count towards the next car ([15.46](15-finds-and-places.md)) |
 | A place off the road | A detour | News, a small thing, a page in the album ([15.8](15-finds-and-places.md)) |
 | A find | Luck and attention | A special car or part that cannot be earned otherwise |
 
@@ -50,7 +51,7 @@ Smaller finds, such as a cab, a canopy or a drawing, are in [15. Finds and place
 
 **3.12. A big garage can kill the choice. [Proposal]** If you own the right car for every road, there is nothing to weigh up. The answer is one car per raid, and routes that contain both a tight forest and a long crossing.
 
-**3.13. Grinding. [Proposal]** Collecting is fun; driving the same thing ten times for one reward is not. One or two raids per chassis feels right.
+**3.13. Grinding. [Proposal]** Collecting is fun; driving the same thing ten times for one reward is not. Two or three raids to the next car feels right.
 
 ## What the garage looks like
 
@@ -62,6 +63,6 @@ Smaller finds, such as a cab, a canopy or a drawing, are in [15. Finds and place
 
 **3.17. As little on the screen as possible. [Decided]** The interface is simple and light, but it tells you what you need. The car is the main thing. You see a few numbers all the time and the rest when you point at a part.
 
-**3.18. Want a whole one? Take a new car. [Decided for the first version]** A cut cannot be undone ([2.13](02-build-your-own-4x4.md)). So in the garage you can always make a new car, short or long, and start again. The old one stays. Later, when there are raids, a new car will have to be earned: with a raid (3.6) or with the wrecks you find ([15.45](15-finds-and-places.md)).
+**3.18. Want a whole one? Take a new car. [Decided for the first version]** A cut cannot be undone ([2.13](02-build-your-own-4x4.md)). So in the garage you can always make a new car, short or long, and start again. The old one stays. Later, when there are raids, a new car will have to be earned with the wrecks you find ([15.45](15-finds-and-places.md)).
 
 **3.19. General numbers in a line of their own. [The author's idea]** What belongs to the whole car does not hang around it. It stands in one place at the top of the screen: weight, clearance, approach and departure angles, the crest angle, torque. Around the car stays only what has its own place on it: weight on the axles and the centre of mass. You can hide those, and the line stays.

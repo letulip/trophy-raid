@@ -14,7 +14,7 @@ These are the points where an opinion helps most. Answer any of them; you do not
 
 ## The garage
 
-- **13.6.** A new chassis for finishing a raid: is this enough of a reason to go on?
+- **13.6.** A raid gives a plaque and a new route, and wrecks open the cars. Is this enough of a reason to go on?
 - **13.7.** What do you do with an abandoned car you find: tow it, come back for it, or take parts off it?
 - **13.8.** In co-op, who gets the car you found: the finder, everybody, or the team?
 - **13.9.** Can you lose a car for good if you leave it behind?
@@ -78,3 +78,8 @@ These are the points where an opinion helps most. Answer any of them; you do not
 - **13.46.** You find wrecks by ear: 10 for the long car, 14 for the longest, 20 for the truck. Right, too few or too many?
 - **13.47.** Fell a tree, drag it with the winch, lay the log: are twenty minutes for a bridge fun or too long?
 - **13.48.** The driver gets tired, and coffee helps only for a while. A reason to make camp, or one more annoying bar?
+
+## The first version
+
+- **13.49.** One route, one car in two lengths, wrecks found by ear ([20](20-first-version.md)). Would you play that for three evenings?
+- **13.50.** What is missing from this list, without which there is no point in playing? And what is too much?
