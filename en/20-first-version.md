@@ -131,11 +131,13 @@ The lower one makes two stages. The upper one is longer, so we divide it into th
 
 ## Life on the first map
 
+This is a start, not a law: we will drive the map and correct it.
+
 **20.21. A map to explore. [Decided]** Village B stands on the pass. Around the raid roads there are 87 km of side roads: old logging tracks, trails, dead ends. They range from easy to almost impassable. If you did not turn off, you found nothing, and that is fine. Any car can drive the raid roads **[Proposal]**.
 
 There are now 12 ways from A to B in one direction: the shortest is 13 km, the longest 28 **[Calculated]**. The difficulty of the side roads is worked out from the relief; nobody has checked it in a car yet.
 
-**20.22. You turned off, you found something. [Proposal]** There are 24 places for wrecks, but only one wreck per stage in a raid. So most of the time there is none at the end of a side road. Driving a kilometre and a half over rocks to an empty clearing hurts. That is why every place always has something, and a wreck comes on top of it:
+**20.22. You turned off, you found something. [Decided: we start with this]** There are 24 places for wrecks, but only one wreck per stage in a raid. So most of the time there is none at the end of a side road. Driving a kilometre and a half over rocks to an empty clearing hurts. That is why every place always has something, and a wreck comes on top of it:
 
 | Place | What is always there |
 |---|---|
@@ -146,7 +148,7 @@ There are now 12 ways from A to B in one direction: the shortest is 13 km, the l
 
 The page and the plaque are given once; the view and the hint, every time.
 
-**20.23. The wild stays wild. [Proposal]** No more than one meeting per stage, and one stage with none at all. The rest of the life here is seen and heard through its traces. They are easier to make than people, and each one tells you something:
+**20.23. The wild stays wild. [Decided: we start with this]** No more than one meeting per stage, and one stage with none at all. The rest of the life here is seen and heard through its traces. They are easier to make than people, and each one tells you something:
 
 | Trace | What it tells you |
 |---|---|
@@ -156,7 +158,7 @@ The page and the plaque are given once; the view and the hint, every time.
 | Muddy water in a ford | Somebody has just crossed, or it is raining upstream |
 | A light at night | The village is not far now |
 
-**20.24. Who comes here. [Proposal]** People who have something to do on this pass. Each knows their own piece of the road:
+**20.24. Who comes here. [Decided: we start with this]** People who have something to do on this pass. Each knows their own piece of the road:
 
 | Who | Where | What they know |
 |---|---|---|
@@ -168,11 +170,11 @@ The page and the plaque are given once; the view and the hint, every time.
 
 A car, a voice on the radio and a light in a window are enough to begin with. People do not have to walk yet, so 17.15 gets the simple answer.
 
-**20.25. Animals only in the distance. [Proposal]** A deer on the ridge, boars by the water at dawn, jackals at night, birds that rise over the forest where somebody is driving. You cannot hit them, and there is no hunting. They leave when they hear an engine, so seeing them is a reason to switch it off and stand still. Then you also hear a wreck from further away ([15.50](15-finds-and-places.md)).
+**20.25. Animals only in the distance. [Decided: we start with this]** A deer on the ridge, boars by the water at dawn, jackals at night, birds that rise over the forest where somebody is driving. You cannot hit them, and there is no hunting. They leave when they hear an engine, so seeing them is a reason to switch it off and stand still. Then you also hear a wreck from further away ([15.50](15-finds-and-places.md)).
 
-**20.26. The memory of the war is not loot. [Proposal]** There was fighting here in 1942–43, and memorials stand by the pass. In the game you stop at such a place and read; it gives no reward. The GAZ-AA from 20.19 is still the main find of the map, but it stands on a forest road, not among graves.
+**20.26. The memory of the war is not loot. [Decided: we start with this]** There was fighting here in 1942–43, and memorials stand by the pass. In the game you stop at such a place and read; it gives no reward. The GAZ-AA from 20.19 is still the main find of the map, but it stands on a forest road, not among graves.
 
-**20.27. In what order. [Proposal]**
+**20.27. In what order. [Decided: we start with this]**
 
 | When | What |
 |---|---|
