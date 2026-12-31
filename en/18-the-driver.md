@@ -35,7 +35,7 @@ So far the whole game has been about the car. But somebody sits behind the wheel
 | **Recovery** | Hooks the cable to a tree and pulls | Rigs a pulley block, makes an anchor where there are no trees, knows beforehand whether the cable will hold |
 | **Mechanic** | Changes a part by following hints, slowly | Finds the fault by ear, repairs faster, makes a temporary fix that lasts to the camp |
 | **Builder** | Lays sand ladders | Quickly puts together a small bridge, a log road, a ramp or a raft ([16](16-a-raid-that-changes.md)) |
-| **Quartermaster** | Sees the total weight of the car | Sees where the centre of mass will move, and works out fuel and reserves to the next camp more exactly |
+| **Quartermaster** | Sees how much fuel and how many spares are left | Works out exactly whether they last to the next camp, and says what to move before a climb. In the garage everybody sees all the numbers |
 
 **18.8. Why not four. [Proposal]** Four is possible too: navigator together with quartermaster, recovery together with builder. But with six, even a group of four always has a job that nobody is really good at. It is easier to begin with four and split them when it gets crowded.
 
@@ -47,7 +47,7 @@ So far the whole game has been about the car. But somebody sits behind the wheel
 | 1 | Knows which unit it is |
 | 2 | Changes a part in three minutes |
 | 3 | Makes a temporary fix that gets you to the camp |
-| 4 | Takes a part off a wreck that will still serve |
+| 4 | Takes a spare for the road off a wreck, such as a half shaft. A wreck gives everybody a part for the garage ([15.52](15-finds-and-places.md)) |
 | 5 | Restores a worn part in a wild camp |
 
 ## How they grow

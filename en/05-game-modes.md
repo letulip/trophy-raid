@@ -37,4 +37,4 @@
 
 **5.10. Quitting is not the same as a lost connection. [Proposal, for later]** Someone whose internet dropped should have a few minutes to come back.
 
-**5.11. Order of work. [Proposal]** Solo first. Team next: it is nearly the same game, but it needs players to connect, so it waits for the simplest way to play with friends. Competition last.
+**5.11. Order of work. [Decided]** Solo first. Team next: it is nearly the same game, but it needs players to connect, so it waits for the simplest way to play with friends. Competition last.

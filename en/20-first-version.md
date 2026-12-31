@@ -14,13 +14,13 @@ build a car → try it next to the garage → drive a raid → find wrecks and p
 
 If something is not in this loop, it is not in the first version, however good it is.
 
-**20.3. Three steps. [Proposal]**
+**20.3. Three steps. [Decided: the order, and that the minimum is the beta and the release]**
 
 | Step | What you can do | Who it is for |
 |---|---|---|
 | 1. Garage and yard | Build a car and feel the difference on the move | For us |
-| 2. The first loop | Everything in 20.2 on one map | **This is the minimum.** For us and a couple of friends |
-| 3. Together | The same loop with friends | The first thing to show to other people |
+| 2. The first loop | Everything in 20.2 on one map, alone | **This is the minimum:** first a beta, then the release |
+| 3. Together | The same loop with friends, then competitions | For everybody who already has the game |
 
 We are on the first step now: the garage works, the yard does not exist yet.
 
@@ -36,28 +36,25 @@ We are on the first step now: the garage works, the yard does not exist yet.
 | Ground | Mud, rocks, a ford | Ice, sand, high water |
 | Stuck | A winch and boards | Blocks, ladders, rafts, bridges |
 | Broken | A half shaft, a tyre and a differential | The other units from chapter [6](06-damage-and-repair.md) |
+| Looking ahead | The drone (20.13) | Marks from the drone for friends |
 | Supplies | Weight and fuel | Food and water |
 | Wrecks | Find them by ear, one on each stage, each gives a part (20.11) | Hauling: tow a wreck to the camp |
 | Surprises | Wrecks in new places and one event: fallen trees | The rest of chapter [16](16-a-raid-that-changes.md) |
 | Reward | A plaque, a new route, and the saw for the first raid | New lands |
 | Saving | In the camp | A tent anywhere |
 
-**20.5. What is not there. [Proposal]** Driver skills, tiredness, the drone, rescuing other crews, competitions. Every one of these ideas is good, but the loop closes without them.
+**20.5. What is not there. [Decided: driver skills and playing online come later. Proposal: tiredness too]** Every one of these ideas is good, but the loop closes without them. Rescuing other crews is still a question (20.15).
 
 **20.6. How long you can play it. [Calculated]** A stage is 40–60 minutes and one wreck. The long frame needs ten, so it opens after ten stages, which is 7–10 hours. And almost every hour a new part appears in the garage. This list has exactly ten parts too (20.11), so there are no empty wrecks before the long car.
 
 ## How to get there
 
-**20.7. The least clear thing first. [Proposal]** The garage is already clear. The main question is the driving: how the car behaves in mud, on rocks and under a load. If that is not interesting, nothing else will help ([1.2](01-vision.md)). So as soon as the cut works on one car, we make the yard, and the other models and the trucks wait.
+**20.7. The least clear thing first. [Decided]** The garage is already clear. The main question is the driving: how the car behaves in mud, on rocks and under a load. If that is not interesting, nothing else will help ([1.2](01-vision.md)). So as soon as the cut works on one car, we make the yard, and the other models and the trucks wait.
 
-**20.8. When do friends come in? [Open]** Co-op matters most ([1.8](01-vision.md)), and in Expeditions it came too late ([19.11](19-other-games.md)). But a network together with the physics of a car is the hardest part.
+**20.8. One player first, together later. [Decided]** We work on the game for one player, and build co-op and competitions after that. So that we do not have to redo things, we do two of them at once **[Proposal]**:
 
-| Way | Good | Bad |
-|---|---|---|
-| The loop for one player first, and we test the network with two cars in the yard | We learn sooner whether the game is interesting. We choose physics that suit a network from the start | For the first months you play alone |
-| The loop for two from the start | The main thing is tested from the beginning | It takes longer to reach the first raid, and mistakes are harder to find |
-
-We suggest the first way, but other people should see the game only when it has co-op.
+- we choose car physics that suit a network, and test them with two cars in the yard;
+- we say honestly on the game's page that there is no co-op yet. Expeditions came out without it, and [players did not forget that](19-other-games.md).
 
 **20.9. It is ready when. [Proposal]**
 
@@ -90,3 +87,24 @@ With the cross road there are four ways from A to B, and eight if you count the 
 The last part and the long car come together, with the tenth wreck.
 
 **20.12. A broken differential. [Proposal]** Nobody changes it on the road: it is heavy, and nobody carries a spare. The axle simply stops pulling ([6.5](06-damage-and-repair.md)), and you drive to the camp on the other one. They repair it there. A half shaft and a tyre you change yourself, if you took spares.
+
+## The drone, the driver, a rescue and the yard
+
+**20.13. The drone is in the minimum. [Decided]** It is really a camera that flies around the car. Up to 200 metres, as in [16.24](16-a-raid-that-changes.md). Everybody has it from the first day, and no skill is needed for it. From above you see the road, but not the depth.
+
+**20.14. Driver skills do not clash with the minimum. [Checked against chapter [18](18-the-driver.md)]** They are not in it, but they can be added later without breaking anything. This is what it takes **[Proposal]**:
+
+| What the minimum has | Why it does not clash with the skills |
+|---|---|
+| Everybody sees all the numbers in the garage | The quartermaster helps on the road, not in the garage. This is corrected in [18.7](18-the-driver.md) |
+| A wreck gives everybody a part for the garage | A mechanic will also take a spare for the road off it. This is corrected in [18.9](18-the-driver.md) |
+| Anybody can change a half shaft and a tyre | A master does it faster; it is not that a beginner cannot |
+| There are no pulley blocks, only the winch | So every deep mud needs a tree within reach of the cable |
+| A camp after every stage | A stage is shorter than a driver's strength for a day. Nothing is lost without tiredness |
+| No points yet | From the first day the game writes down in a logbook what you used on a stage. Points can be given from it later |
+
+In the yard you only try the car. Driving there changes nothing: no points, no wear, no finds.
+
+**20.15. Rescuing another crew. [Open]** The smallest version: sometimes a stuck car stands on a stage. You pull it out with the same winch, and a mark appears on the plaque. Almost everything for this will be there already: the car, the mud, the cable. We suggest deciding after the first drives on the map: if pulling somebody else's car feels good, it goes into the release.
+
+**20.16. The yard with physics. [Decided: we start on it right after the cut]** A ramp, a side slope, a crest, planks, rocks and a strip of mud where you can change the moisture. That a car sinks in mud, that a heavy one sinks deeper, and that speed helps you across, we have already calculated and driven in the trial mod ([8](08-ground-and-tyres.md)). We build on our own calculations, not on the code or the numbers of Over the Hill.
