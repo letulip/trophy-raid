@@ -82,6 +82,10 @@ These are the best figures, with the rope nearly all out. With a full drum, coun
 
 **7.16. No trees around? [Reference]** Another car, a buried log, or a ground anchor of 14–18 kg.
 
+**7.18. We take the anchor. [Decided]** The anchor is carried in the car, and it is what we use where there are no trees. A log can be buried too, if there is one nearby.
+
+**7.19. A spare wheel instead of an anchor. [Open]** As the author tells it, the Camel Trophy had no anchors: they buried a wheel, and three people held it while the car climbed out. The first version does not need this. But once we come to driving with friends, it could make a good scene: no anchor, but a spare wheel and a crew.
+
 ## A clay descent
 
 **7.17. Down by yourself, back on the winch. [Decided: we want such descents. Proposal: how]** A side road ends in a steep clay descent. The car slides down by itself, but it will not climb back up the clay.

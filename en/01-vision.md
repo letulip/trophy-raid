@@ -41,3 +41,5 @@
 | Our own game | Everything as intended | Years of work |
 
 The current plan is to try rules in the mod and think about our own game alongside.
+
+**1.11. Old cars, modern gear. [Decided]** This is a restomod: an old 4x4 rebuilt with modern parts and gear.
