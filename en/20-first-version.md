@@ -10,7 +10,7 @@ There are already enough ideas for a big game. This chapter is about the smalles
 
 **20.2. The loop. [Proposal]** The minimum version is ready when this whole loop closes:
 
-build a car → try it next to the garage → drive a raid → find wrecks and parts → put them on → open the long frame → build a new car → go again.
+build a car → try it next to the garage → drive a raid → find wrecks and parts → put them on → open a new model → build a new car → go again.
 
 If something is not in this loop, it is not in the first version, however good it is.
 
@@ -26,11 +26,11 @@ We are on the first step now: the garage works, the yard does not exist yet.
 
 ## What is in it
 
-**20.4. The list. [Decided: the cars, what happens on the road, what breaks, the wrecks. Proposal: the rest]**
+**20.4. The list. [Decided: what happens on the road, what breaks, the wrecks. The cars: a new idea of the author's. Proposal: the rest]**
 
 | Part | In the minimum | Later |
 |---|---|---|
-| Cars | One model, short and long | Other models, the longest one, a truck |
+| Cars | Three models: you choose one at the start, wrecks open the other two ([15.59](15-finds-and-places.md)) **[The author's idea; how many models is a proposal]** | The other models, the longest one, a truck |
 | Building | The cut, a tray, a pickup bed, a box, a box with a tent, four suspensions, three kinds of wheels and three engines | Discs, paint, guards, a living module |
 | Road | One map, two roads, each can be driven both ways (20.10) | New lands |
 | Ground | Mud, rocks, a ford | Ice, sand, high water |
@@ -46,7 +46,7 @@ We are on the first step now: the garage works, the yard does not exist yet.
 
 **20.5. What is not there. [Decided: driver skills and playing online come later. Proposal: tiredness too]** Every one of these ideas is good, but the loop closes without them. Rescuing other crews is still a question (20.15).
 
-**20.6. How long you can play it. [Calculated]** A stage is 40–60 minutes and one wreck. The long frame needs ten, so it opens after ten stages, which is 7–10 hours. And almost every hour a new part appears in the garage. This list has exactly ten parts too (20.11), so there are no empty wrecks before the long car.
+**20.6. How long you can play it. [Calculated]** A stage is 40–60 minutes and one wreck. A new model needs five, two of them need ten ([15.46](15-finds-and-places.md)): that is ten stages, 7–10 hours. The first one opens after about 5–8 hours. And almost every hour a new part appears in the garage. This list has exactly ten parts too (20.11), so there are no empty wrecks.
 
 ## How to get there
 
@@ -85,7 +85,7 @@ With the cross road there are four ways from A to B, and eight if you count the 
 | Engine | One | 2 more |
 | Wheels | Two sizes | The biggest: 1 |
 
-The last part and the long car come together, with the tenth wreck.
+The last part and the second new model come together, with the tenth wreck.
 
 A snorkel is needed too. **[Proposal]** Let the second finished raid give it, as the first one gives the saw: by then the player knows what it is for.
 

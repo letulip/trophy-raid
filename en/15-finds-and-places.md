@@ -186,16 +186,17 @@ Both ways give the same amount. The difference is what you want: this thing now,
 
 ## Wrecks that open new cars
 
-**15.45. Find a wreck by ear. [The author's idea]** As in Test Drive Unlimited 2. The wreck is not on the map, and it does not glow. But when you are near, it hums, much like a meteorite in Over the Hill: the closer you are, the louder it gets. You find it and see: "3 of 10". There you got no parts for it, only the count went up. Here every wreck gives a part as well (15.52).
+**15.45. Find a wreck by ear. [The author's idea]** As in Test Drive Unlimited 2. The wreck is not on the map, and it does not glow. But when you are near, it hums, much like a meteorite in Over the Hill: the closer you are, the louder it gets. You find it and see: "3 of 5". There you got no parts for it, only the count went up. Here every wreck gives a part as well (15.52).
 
-**15.46. Enough of them open a car. [The author's idea: the order and 10–20 wrecks. Proposal: how many for which]** You get a new frame, and you build a car on it from the start. Each next one is longer and needs more wrecks.
+**15.46. Enough of them open a car. [The author's idea: the first model at once, the others 5 each. Open: the second map]** You get a new frame, and you build a car on it from the start.
 
-| Car | Like the Defender | Wrecks |
-|---|---|---|
-| Short | 90 | You have it from the start |
-| Long | 110 | 10 |
-| The longest | 130 | 14 |
-| Truck | – | 20 |
+| Car | Wrecks |
+|---|---|
+| The one you chose at the start (15.59), short and long | You have it from the start |
+| Every other model on the first map | 5 |
+| Cars of the second map: bigger and worth more | Perhaps 10 each |
+
+It used to say 10 for the long car, 14 for the longest and 20 for the truck. That is a lot for one small map: looking for the same car ten times is dull, and we have enough models.
 
 **15.47. Find it, strip it, tow it. [The author's idea; the count is a proposal]** Any wreck gives a part for the garage. But it counts towards the new car in different ways:
 
@@ -207,22 +208,20 @@ Both ways give the same amount. The difference is what you want: this thing now,
 
 If you drop the load on the way, you keep one point for the find, and the part. There is still one haul in a raid, two at most (15.43).
 
-**15.48. How many raids that is. [Decided: one wreck on each stage. Calculated]** For a raid of four stages:
+**15.48. How many raids that is. [Decided: one wreck on each stage. Calculated]** For a raid of four stages and the two models that open on the first map:
 
-| Car | Only finding, 4 a raid | With one haul, 5 a raid |
+| What has opened | Only finding, 4 a raid | With one haul, 5 a raid |
 |---|---|---|
-| Long, 10 | 2–3 raids | 2 |
-| The longest, 14 | 3–4 | 3 |
-| Truck, 20 | 5 | 4 |
-| All, 44 | 11, about 44 hours | 9, about 36 hours |
+| The first car | 2 raids | 2 |
+| Both, 10 wrecks | 3, about 12 hours | 2, about 8 hours |
 
-A driver needs about as long to learn everything ([18.11](18-the-driver.md)).
+**You meet the wrecks of only two models at a time. [Proposal]** Otherwise the count spreads too thin: with seven of them and any one turning up, the first car would open with the 17th wreck on average, which is more than four raids. This way it is about the eighth. Once a model is open, its wrecks are gone, and the next one takes their place.
 
-**15.49. In a group. [Proposal]** One finds it, and it counts for everybody, like a crate in Over the Hill (15.39). Each player has their own count: for a beginner the same wreck goes towards the long car, for an old hand towards the truck. And each gets a part that they do not have yet. So nobody has to argue about whose part it is.
+**15.49. In a group. [Proposal]** One finds it, and it counts for everybody, like a crate in Over the Hill (15.39). Each player has their own count: the same wreck may be the fifth for one and the first for another. And each gets a part that they do not have yet. So nobody has to argue about whose part it is.
 
 **15.50. Stop and listen. [Proposal]** The engine is noisy. Switch it off and stand for a while, and you hear the hum from further away. The drone cannot hear a wreck, but sometimes you can see one from the air. In every raid the wrecks are in new places ([16.27](16-a-raid-that-changes.md)), so a map from the internet will not help.
 
-**15.51. A raid does not give a car. [Decided]** A finished raid gives a plaque and a new route ([3.6](03-garage-and-rewards.md)), and wrecks open the cars. What somebody hunts for who already has the truck is **[Open]**.
+**15.51. A raid does not give a car. [Decided]** A finished raid gives a plaque and a new route ([3.6](03-garage-and-rewards.md)), and wrecks open the cars. What somebody hunts for who has opened every car is **[Open]**.
 
 **15.52. Every wreck gives a part. [The author's idea]** One gives a pickup bed, another a tray, a third a box, a fourth a suspension, a fifth an engine. And when the count is full, a whole new car opens. So every find changes something in the garage and does not just add one to a number.
 
@@ -231,11 +230,32 @@ A driver needs about as long to learn everything ([18.11](18-the-driver.md)).
 - **The part is always new to you,** with no repeats ([16.28](16-a-raid-that-changes.md)). Which one it is, you learn on the spot.
 - **It opens for good and for all your cars.** You found a box? You have both the short one and the long one.
 - **The first two are always for the rear:** a tray and a pickup bed. Then after the first raid you have something to put where you cut (15.54).
-- **There are not enough big parts for 44 wrecks.** After them come discs, lamps, guards, paint. Whether that is enough to keep searching is **[Open]**.
+- **The big parts are just enough for the first ten wrecks** ([20.11](20-first-version.md)). After them come discs, lamps, guards, paint. Whether that is enough to keep searching is **[Open]**.
 
 **15.54. A saw for the first raid. [The author's idea]** You cannot cut a car at once, only after you finish the first raid. This is the right order **[the AI helper's opinion]**: first you get to know the car whole, and then you decide what to cut off it for good ([2.13](02-build-your-own-4x4.md)). If you want everything at once, there is the open garage ([14.5](14-rewards.md)).
 
 **15.55. A new place every time, but you can always get there. [Decided: random and within reach. Proposal: how]** We choose the places by hand, five on each stage, and chance decides which one has the wreck today. Every place is tested on the short car without a single found part, in both directions. And from at least one point of the road you can hear the hum. The same place never comes up twice in a row. The first map also has hard places, for a prepared car: [20.21](20-first-version.md).
+
+**15.58. The wreck is that very car. [The author's idea; how it works is a proposal]** What lies in the forest is not just a rusty body but the very model that it opens: short, long, a pickup. One is crushed, one has burnt out, one has sunk into the ground and is overgrown. The outline alone tells you what you are collecting, before you see the garage.
+
+Five wrecks are five sheets of a drawing. Each one goes on the garage wall:
+
+| Sheet | What is left of this wreck |
+|---|---|
+| Frame | Almost no body, the frame is bare |
+| Cab | The roof and the doors are whole |
+| Rear | A tray or a bed |
+| Axles and suspension | It lies on its side and shows its underside |
+| Engine | The bonnet is open |
+
+So every wreck shows for itself which sheet it gives. With all five the drawing is complete, and you can build the car. The wreck still gives a part for the garage as well (15.52).
+
+**15.59. You choose the car you start with. [The author's idea; the conditions are a proposal]** At the start all the models of the first map stand there, and you can take any of them. The others are opened by wrecks. So the first car is your own at once, and friends can have different ones.
+
+- You get the whole model: both short and long, if it has both.
+- The cars differ in character, but any of them can finish the first raid. We check every place for a wreck on each of them, without a single part found (15.55).
+- Before you choose, there are a couple of lines about the character, with no numbers and no "best for beginners".
+- A wrong choice does no harm: the first new car opens after two raids (15.48).
 
 ## What is not on the map
 

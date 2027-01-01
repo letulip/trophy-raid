@@ -75,13 +75,13 @@ These are the points where an opinion helps most. Answer any of them; you do not
 ## Suspension, wrecks, bridges, sleep
 
 - **13.45.** Axles or independent suspension: which would you take for mud, and which for rocks? Why?
-- **13.46.** You find wrecks by ear: 10 for the long car, 14 for the longest, 20 for the truck. Right, too few or too many?
+- **13.46.** You find wrecks by ear, 5 for each new model, and on the second map perhaps 10. Right, too few or too many?
 - **13.47.** Fell a tree, drag it with the winch, lay the log: are twenty minutes for a bridge fun or too long?
 - **13.48.** The driver gets tired, and coffee helps only for a while. A reason to make camp, or one more annoying bar?
 
 ## The first version
 
-- **13.49.** One map with two roads, one car in two lengths, wrecks found by ear ([20](20-first-version.md)). Would you play that for ten hours?
+- **13.49.** One map with two roads, three cars: you choose one at once, wrecks that you find by ear open the other two ([20](20-first-version.md)). Would you play that for ten hours?
 - **13.50.** What is missing from this list, without which there is no point in playing? And what is too much?
 - **13.51.** You can cut a car only after the first raid, and every part comes from a wreck that you found. Is that a good goal, or would you rather build anything from the first minute?
 
