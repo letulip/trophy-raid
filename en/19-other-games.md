@@ -70,7 +70,7 @@ The store page plans co-op for four at launch, while the [studio's site](https:/
 | Game | When | How it is close | How it is not us |
 |---|---|---|---|
 | [LowRanger](https://store.steampowered.com/app/4825370/) | No date, early access first | Australia, friends, and getting stuck is a problem to solve. Weather softens the ground | Free roaming and a property to run instead of a raid. A single-player campaign is planned for the full release |
-| [Across the Wilds](https://store.steampowered.com/app/2284840/) | No date | Your own 4x4 and garage, rough country, co-op | You are a courier: a load for a reward |
+| [Across the Wilds](https://store.steampowered.com/app/2284840/) | No date, last news in June 2023 | Your own 4x4 and garage, rough country, co-op | You are a courier: a load for a reward |
 | [Up'N'Up: Mountain Express](https://store.steampowered.com/app/4470900/) | Fourth quarter of 2027 | Winches, helping each other, a car to take care of. Every player has their own level of realism | Deliveries up a mountain, in short runs |
 | [RutMaker](https://store.steampowered.com/app/3751820/) | Early access since 30 July 2026 | A vehicle built from parts, a crane and bridges | A sandbox without rules: even a plane on wheels. One player |
 | [Summit's Wrong](https://store.steampowered.com/app/5672650/) | Out since 24 December 2026 | Rescuing people in winter, chains, a shovel, a hand winch, up to six players | A lot on foot, a bear and avalanches. One van for everybody |
