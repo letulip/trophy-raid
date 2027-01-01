@@ -39,6 +39,12 @@ A good route is a pleasure to drive, but after a few times you know every stone.
 
 **16.16. One thing leads to another. [Proposal]** Events should not be a lottery. It rains in the second stage, so the river is high in the third, so everybody takes the old road, so a truck is stuck there in the clay. Players who understand the weather can see it coming. That is [1.5](01-vision.md): hard but predictable.
 
+**16.44. Segments and a deck of events. [The author's idea: we steer the chance by dividing the road into segments. Proposal: how]** The road is divided into pieces of 20–60 m. Each has its own traits: trees reach the road, a slope hangs above, there is a drop below, the ground is wet. That tells what can happen there: a fallen tree, a rolled boulder, a landslide, a flood. There are no fixed distances: the longer the road stays dull, the likelier something waits ahead. After a hard place it lets you rest.
+
+**16.45. Sometimes it happens in front of you. [The author's idea. Proposal: how to keep it fair]** A tree cracks and falls, a rock rolls onto the road. First you hear the crack or see pebbles fall, then a few seconds pass. Nothing is aimed at the car.
+
+**16.46. Weather and season change the deck. [The author's idea]** After wind trees lie across the road, after long rain a slope comes down, in spring the water is higher. A new trip brings new events. If you continue a saved one, everything stays in place (16.3).
+
 ## The raft
 
 **16.17. Build a raft and cross. [The author's idea]** When the water is too deep and the way round too long. Real crews did it, and the Range Rovers of the Darién Gap used their ladders as a deck ([7.13](07-recovery.md)).
