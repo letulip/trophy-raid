@@ -2,7 +2,7 @@
 
 [← Back to contents](../README.md)
 
-Who we will be compared with, what they have, what they lack, and what they promise next. Collected on 30 December 2026. We read the games' pages, news and reviews, but did not play these games for this chapter.
+Who we will be compared with, what they have, what they lack, and what they promise next. Collected on 30 December 2026; Beyond the Hill was added on 1 January 2027. We read the games' pages, news and reviews, but did not play these games for this chapter.
 
 ## In short
 
@@ -34,6 +34,19 @@ Who we will be compared with, what they have, what they lack, and what they prom
 | [Truck Mechanic: Dangerous Paths](https://store.steampowered.com/app/995680/) | Out since March 2026 | Repairs on the road, more than 1000 parts | Co-op |
 | [Drive Beyond Horizons](https://store.steampowered.com/app/2625420/) | Early access | A car from parts you find, up to four players | Off-road, stages |
 | [BeamNG.drive](https://store.steampowered.com/app/284160/) | Early access since 2015 | The best car physics | An expedition. Its official multiplayer is [still "far from" ready](https://beamng.com/game/news/announce/something-new-is-on-the-horizon/) |
+
+**19.16. Beyond the Hill: delivering and packing. [Reference]** [Coming soon, no date](https://store.steampowered.com/app/5898370/). Its first [trailer](https://www.youtube.com/watch?v=9HILgXaEQ0M) came out overnight into 1 January 2027. You pack the load into the truck yourself, take it through mud and fords, and open up closed outposts. From its store page:
+
+| They have | We plan | Their page does not mention |
+|---|---|---|
+| You turn the load and place it on a grid; there is a "load all" button | Packing before the raid: every thing has a weight and a place | How the place of the load changes the lean and the weight on the axles |
+| Four ready trucks and add-ons: a roof rack, tyres, chains, a winch | A car from a frame, a cab and a module | Building the car yourself |
+| Fragile cargo: a rough landing cuts the pay | The car itself breaks | Broken units and repair in the field |
+| Short trips; the last big one is stocking a mountain lodge for winter | One long raid in stages | Camps |
+| Six regions, 65 worlds by seed, seasons | One map where every raid is different | – |
+| The radio warns of a storm two minutes ahead | Weather and season | – |
+
+The store page plans co-op for four at launch, while the [studio's site](https://rabbytegames.com/beyond-the-hill) lists a single player only. We have a lot in common: a 4x4, mud, a winch, weight, fuel. But there you drive to deliver a load, and here you drive to finish a raid in a car you built yourself.
 
 **19.5. The Camel Trophy has been a game before. [Reference]** Two games came out in 1985, for the ZX Spectrum and the Commodore 64. [You can run them in a browser](https://github.com/mattcodesgames/camel-trophy-8bit). The ZX Spectrum one lets you choose Zaire, the Amazon or Borneo, ten stages each, with fords and bridges, and every morning you rebuild your Land Rover. And a fan is making ["Sabah '93"](https://github.com/andrewandjelic/camel-trophy): one day on Borneo, 1.3 km, a Defender 110, a winch, sand ladders and a co-driver.
 
@@ -96,7 +109,7 @@ Taken one by one, somebody has almost all of this. All of it together we found n
 | 11 March | [Road Kings](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842212951310481) from the makers of SnowRunner: trucks on ordinary roads |
 | Late winter or early spring | [Season 20 of SnowRunner](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302235370) |
 | First half of the year, if they manage | [Over the Hill](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737776): a free new region, a trail editor, two players on one screen, voice chat, New Game+, visible upgrades; versions for phones, later for consoles |
-| No date | Off Road Together, official multiplayer in BeamNG |
+| No date | Off Road Together, Beyond the Hill, official multiplayer in BeamNG |
 
 **19.13. What the plans do not show. [Reference]** We found no sequel to Expeditions. The plan of Over the Hill has neither damage, nor fuel, nor building a car. But if somebody is quietly preparing a trophy raid, we will not know about it.
 
