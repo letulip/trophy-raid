@@ -2,7 +2,7 @@
 
 [← Back to contents](../README.md)
 
-Who we will be compared with, what they have, what they lack, and what they promise next. Collected on 30 December 2026; Beyond the Hill was added on 1 January 2027. We read the games' pages, news and reviews, but did not play these games for this chapter.
+Who we will be compared with, what they have, what they lack, and what they promise next. Collected on 30 December 2026; Beyond the Hill and seven more games were added on 1 January 2027. We read the games' pages, news and reviews, but did not play these games for this chapter.
 
 ## In short
 
@@ -65,6 +65,20 @@ The store page plans co-op for four at launch, while the [studio's site](https:/
 
 **19.7. What people miss in Over the Hill. [Reference: players' opinions]** The [negative reviews](https://steamcommunity.com/app/2929250/negativereviews/?browsefilter=toprated) mostly say: there is little to do and it repeats, and the car slides on rock as if on ice. Fewer say that hits change nothing and all upgrades are alike. This is a small and unhappy part: 95% of the reviews are good. But it is exactly what we want to do differently.
 
+**19.17. Seven more neighbours. [Reference]** Found on 1 January 2027, when we went through the whole Offroad section of Steam. Only their store pages have been read.
+
+| Game | When | How it is close | How it is not us |
+|---|---|---|---|
+| [LowRanger](https://store.steampowered.com/app/4825370/) | No date, early access first | Australia, friends, and getting stuck is a problem to solve. Weather softens the ground | Free roaming and a property to run instead of a raid. A single-player campaign is planned for the full release |
+| [Across the Wilds](https://store.steampowered.com/app/2284840/) | No date | Your own 4x4 and garage, rough country, co-op | You are a courier: a load for a reward |
+| [Up'N'Up: Mountain Express](https://store.steampowered.com/app/4470900/) | Fourth quarter of 2027 | Winches, helping each other, a car to take care of. Every player has their own level of realism | Deliveries up a mountain, in short runs |
+| [RutMaker](https://store.steampowered.com/app/3751820/) | Early access since 30 July 2026 | A vehicle built from parts, a crane and bridges | A sandbox without rules: even a plane on wheels. One player |
+| [Summit's Wrong](https://store.steampowered.com/app/5672650/) | Out since 24 December 2026 | Rescuing people in winter, chains, a shovel, a hand winch, up to six players | A lot on foot, a bear and avalanches. One van for everybody |
+| [Unhappy Campers](https://store.steampowered.com/app/5673750/) | Second quarter of 2027 | Repairs by hand, a wheel change, a winch, a radio, up to four players | Cheerful chaos in a motorhome |
+| [Tandem Haul](https://store.steampowered.com/app/5825860/) | No date | One heavy load moved by several trucks, climbs and bridges | Road trucks and a company of your own |
+
+Most neighbours make deliveries or cheerful co-op. None of these pages describes a raid in stages, in a car you built yourself and repair with what you packed.
+
 **19.8. Expeditions is the most useful lesson. [Reference and our conclusion]** It has nearly our whole list: a camp, specialists, a limited stock of fuel and spares, a drone, anchors. And still only 57% like it. The [negative reviews](https://steamcommunity.com/app/2477340/negativereviews/?browsefilter=toprated) complain about missions picked from a menu instead of an open world, paid cars on the day of release, and less content than in SnowRunner. Co-op came only [more than four months](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5969041959964804882) after the release. Our conclusion: a list of features does not make an expedition. It needs one road, one car and consequences that travel on with you.
 
 ## What follows from this
@@ -88,6 +102,7 @@ Taken one by one, somebody has almost all of this. All of it together we found n
 | What one crew has built helps another | Death Stranding | Your little bridge will still serve people |
 | A friend can repair your car | Motor Town | This is exactly about our group |
 | Trails made by players | Over the Hill, planned for 2027 | Routes that we will never make ourselves |
+| You pack the load yourself. **We take it: [10.8](10-weight-and-balance.md)** | Beyond the Hill | The game is clear at first sight: here is the bed, here are the things |
 | A short and cheap first version | RV There Yet? | One good route with friends finds its people too |
 
 **19.11. What not to repeat. [Proposal]**
@@ -109,7 +124,9 @@ Taken one by one, somebody has almost all of this. All of it together we found n
 | 11 March | [Road Kings](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842212951310481) from the makers of SnowRunner: trucks on ordinary roads |
 | Late winter or early spring | [Season 20 of SnowRunner](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302235370) |
 | First half of the year, if they manage | [Over the Hill](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737776): a free new region, a trail editor, two players on one screen, voice chat, New Game+, visible upgrades; versions for phones, later for consoles |
-| No date | Off Road Together, Beyond the Hill, official multiplayer in BeamNG |
+| Second quarter | [Unhappy Campers](https://store.steampowered.com/app/5673750/) |
+| Fourth quarter | [Up'N'Up: Mountain Express](https://store.steampowered.com/app/4470900/) |
+| No date | Off Road Together, Beyond the Hill, LowRanger, Across the Wilds, Tandem Haul, official multiplayer in BeamNG |
 
 **19.13. What the plans do not show. [Reference]** We found no sequel to Expeditions. The plan of Over the Hill has neither damage, nor fuel, nor building a car. But if somebody is quietly preparing a trophy raid, we will not know about it.
 

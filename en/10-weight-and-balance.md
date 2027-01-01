@@ -54,3 +54,11 @@ We could not find the height of the centre of mass of any camper, so our calcula
 **10.6. High cargo is worse than a heavy box. [Calculated]** An ordinary 110 wagon with 540 kg of things, much of it high up, tips at about 36°. That is nearly as early as the 110 with a 520 kg tent box and 293 kg more. Where the weight sits matters as much as how much there is.
 
 **10.7. Springs. [Open]** In that drive we left the springs as they were on purpose, to feel the tail sag. Now they get stiffer while a box is fitted: at the rear by 40 % on the 110 and by 15 % on the 130. This has not been driven yet. In our own game, reinforced springs for a load could be a separate part, with a harsh ride when the car is empty.
+
+**10.8. You pack the things yourself. [Decided]** You take a thing, turn it and put it in the bed or on the roof. And you see at once what it did to the car: the weight on the front and rear axles, the lean, how far the springs sink. Jerrycans on the roof and jerrycans by the cab make two different cars.
+
+- Whoever does not want to bother presses "Pack everything", and the game does it.
+- If something does not fit, the game says why: no room, too high, the rack does not bear that much.
+- Packing by the game comes first, packing by hand right after it.
+
+The idea comes from [Beyond the Hill](19-other-games.md), where packing is the heart of the game. There weight is a limit in kilograms; here it changes the car.

@@ -31,7 +31,7 @@ Design notes for an off-road expedition game: you build your own 4x4, load it, a
 | 7 | [Recovery](en/07-recovery.md) | Winches, pulley blocks, boards, ladders, and a clay descent with no way back except on the winch |
 | 8 | [Ground and tyres](en/08-ground-and-tyres.md) | Mud, digging in, tyres, sixteen surfaces, what rain and sun do to them, who has it harder in a convoy, and which stones you can climb |
 | 9 | [Fuel and supplies](en/09-fuel-and-supplies.md) | Real consumption from our logs, how load and engine change it, what to pack |
-| 10 | [Weight and balance](en/10-weight-and-balance.md) | What modules weigh and what that does to the car |
+| 10 | [Weight and balance](en/10-weight-and-balance.md) | What modules weigh, what that does to the car, and packing the things yourself |
 | 11 | [What the mod already shows](en/11-what-the-mod-shows.md) | Rules that have been driven, and rules that have not |
 | 12 | [Real expeditions](en/12-real-expeditions.md) | How it goes in real life, with sources |
 | 13 | [Open questions](en/13-open-questions.md) | **Start here if you want to argue** |
