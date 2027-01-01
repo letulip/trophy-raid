@@ -208,12 +208,13 @@ It used to say 10 for the long car, 14 for the longest and 20 for the truck. Tha
 
 If you drop the load on the way, you keep one point for the find, and the part. There is still one haul in a raid, two at most (15.43).
 
-**15.48. How many raids that is. [Decided: one wreck on each stage. Calculated]** For a raid of four stages and the two models that open on the first map:
+**15.48. How many raids that is. [Decided: one wreck on each stage. Calculated]** There are five models on the first map, the fifth is being drawn now: you choose one (15.59), the other four open. For a raid of four stages:
 
 | What has opened | Only finding, 4 a raid | With one haul, 5 a raid |
 |---|---|---|
 | The first car | 2 raids | 2 |
-| Both, 10 wrecks | 3, about 12 hours | 2, about 8 hours |
+| Two, 10 wrecks | 3, about 12 hours | 2, about 8 hours |
+| All four, 20 wrecks | 5, about 20 hours | 4, about 16 hours |
 
 **You meet the wrecks of only two models at a time. [Proposal]** Otherwise the count spreads too thin: with seven of them and any one turning up, the first car would open with the 17th wreck on average, which is more than four raids. This way it is about the eighth. Once a model is open, its wrecks are gone, and the next one takes their place.
 
@@ -230,7 +231,7 @@ If you drop the load on the way, you keep one point for the find, and the part. 
 - **The part is always new to you,** with no repeats ([16.28](16-a-raid-that-changes.md)). Which one it is, you learn on the spot.
 - **It opens for good and for all your cars.** You found a box? You have both the short one and the long one.
 - **The first two are always for the rear:** a tray and a pickup bed. Then after the first raid you have something to put where you cut (15.54).
-- **The big parts are just enough for the first ten wrecks** ([20.11](20-first-version.md)). After them come discs, lamps, guards, paint. Whether that is enough to keep searching is **[Open]**.
+- **The big parts are just enough for the first ten wrecks** ([20.11](20-first-version.md)). The second ten give equipment: bumpers, a roof rack, sliders, rims. Whether that is enough to keep searching is **[Open]**.
 
 **15.54. A saw for the first raid. [The author's idea]** You cannot cut a car at once, only after you finish the first raid. This is the right order **[the AI helper's opinion]**: first you get to know the car whole, and then you decide what to cut off it for good ([2.13](02-build-your-own-4x4.md)). If you want everything at once, there is the open garage ([14.5](14-rewards.md)).
 
@@ -250,7 +251,7 @@ Five wrecks are five sheets of a drawing. Each one goes on the garage wall:
 
 So every wreck shows for itself which sheet it gives. With all five the drawing is complete, and you can build the car. The wreck still gives a part for the garage as well (15.52).
 
-**15.59. You choose the car you start with. [The author's idea; the conditions are a proposal]** At the start all the models of the first map stand there, and you can take any of them. The others are opened by wrecks. So the first car is your own at once, and friends can have different ones.
+**15.59. You choose the car you start with. [Decided: any of them. The conditions are a proposal]** At the start all the models of the first map stand there, and you can take any of them. The others are opened by wrecks. So the first car is your own at once, and friends can have different ones.
 
 - You get the whole model: both short and long, if it has both.
 - The cars differ in character, but any of them can finish the first raid. We check every place for a wreck on each of them, without a single part found (15.55).

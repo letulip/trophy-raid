@@ -81,7 +81,7 @@ These are the points where an opinion helps most. Answer any of them; you do not
 
 ## The first version
 
-- **13.49.** One map with two roads, three cars: you choose one at once, wrecks that you find by ear open the other two ([20](20-first-version.md)). Would you play that for ten hours?
+- **13.49.** One map with two roads, five cars: you choose any one at once, wrecks that you find by ear open the other four ([20](20-first-version.md)). Would you play that for fifteen hours?
 - **13.50.** What is missing from this list, without which there is no point in playing? And what is too much?
 - **13.51.** You can cut a car only after the first raid, and every part comes from a wreck that you found. Is that a good goal, or would you rather build anything from the first minute?
 
